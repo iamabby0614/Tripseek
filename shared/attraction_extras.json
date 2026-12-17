@@ -1,0 +1,142 @@
+{
+  "1": [
+    ["通天閣", "Tsutenkaku", "新世界街區的代表高塔，可搭配周邊商店與餐廳，感受大阪復古熱鬧的街景。", "A landmark tower in Shinsekai, surrounded by shops and restaurants with a nostalgic Osaka atmosphere."],
+    ["四天王寺", "Shitennō-ji", "大阪歷史悠久的佛寺，透過寺院建築與庭園，安排一段較安靜的文化散步。", "A historic Buddhist temple whose buildings and gardens offer a quieter cultural walk in Osaka."],
+    ["海遊館", "Osaka Aquarium Kaiyukan", "以環太平洋海洋生態為主題的水族館，適合搭配天保山周邊安排室內行程。", "An aquarium focused on Pacific marine environments, suitable for an indoor outing around Tempozan."]
+  ],
+  "2": [
+    ["昌德宮", "Changdeokgung", "朝鮮王朝宮殿與庭園順應地形布局，適合喜歡歷史建築的旅客；部分區域需確認預約。", "A Joseon palace whose buildings and gardens follow the terrain. Check reservation rules for restricted areas."],
+    ["明洞", "Myeong-dong", "首爾知名購物街區，餐廳、商店與街頭小吃集中，適合安排城市散步與用餐。", "A central shopping district with restaurants, shops and street food for an urban walk and meal."],
+    ["東大門設計廣場", "Dongdaemun Design Plaza", "以流線建築外觀與設計展覽聞名，可把建築觀察、展覽與周邊街區安排在一起。", "A design landmark known for flowing architecture, exhibitions and the surrounding Dongdaemun district."]
+  ],
+  "3": [
+    ["臥佛寺", "Wat Pho", "以大型臥佛與寺院建築著稱，可搭配老城區步行路線；參訪時需遵守寺廟服裝規範。", "A temple known for its reclining Buddha and historic buildings. Observe dress rules when visiting."],
+    ["恰圖恰週末市集", "Chatuchak Weekend Market", "規模龐大的市集，攤位涵蓋服飾、工藝與飲食；出發前應確認各區營業日。", "A large market for clothing, crafts and food. Check which sections operate on your travel dates."],
+    ["倫披尼公園", "Lumphini Park", "曼谷市中心的綠地與湖畔步道，適合在城市行程之間安排散步與休息。", "A central park with green spaces and lakeside paths for a break between Bangkok sightseeing stops."]
+  ],
+  "4": [
+    ["龍橋", "Dragon Bridge (Da Nang)", "橫跨韓江的龍形橋梁，是峴港市區地標，可結合兩岸步道欣賞河岸景觀。", "A dragon-shaped bridge across the Han River, easily combined with walks along Da Nang’s riverbanks."],
+    ["占婆雕刻博物館", "Museum of Cham Sculpture", "收藏占婆藝術與雕刻文物，可透過展品認識越南中部的歷史與文化。", "A collection of Cham art and sculpture introducing the history and culture of central Vietnam."],
+    ["會安古城（近郊）", "Hội An", "鄰近峴港的歷史城鎮，傳統建築與河岸街道適合步行探索，需另留往返交通時間。", "A historic town near Da Nang with traditional buildings and riverside streets. Allow time for the return journey."]
+  ],
+  "5": [
+    ["新加坡植物園", "Singapore Botanic Gardens", "結合熱帶植物、湖泊與步道的歷史花園，適合喜歡自然與慢步調的旅客。", "Historic tropical gardens with plant collections, lakes and paths for a slower nature-focused outing."],
+    ["聖淘沙", "Sentosa", "以海灘與休閒設施構成的島嶼旅遊區，可依預算選擇海邊散步或付費景點。", "An island leisure area with beaches and attractions, offering both coastal walks and paid activities."],
+    ["小印度", "Little India, Singapore", "色彩鮮明的街屋、商店與宗教建築交會，適合認識新加坡多元社區與飲食文化。", "A neighbourhood of colourful shophouses, shops and religious sites reflecting Singapore’s diverse communities."]
+  ],
+  "6": [
+    ["吉隆坡塔", "Kuala Lumpur Tower", "市區高塔與周邊城市景觀相映，是認識吉隆坡天際線的另一個經典地標。", "A city tower offering another perspective on Kuala Lumpur’s skyline and surrounding urban landscape."],
+    ["茨廠街", "Petaling Street", "吉隆坡唐人街的重要街道，聚集市場、餐館與街屋，可搭配附近歷史街區步行。", "A central Chinatown street of markets, restaurants and shophouses, close to other historic neighbourhoods."],
+    ["吉隆坡飛禽公園", "Kuala Lumpur Bird Park", "以鳥類與園林環境為特色的園區，適合喜歡自然觀察與戶外散步的旅客。", "A bird park set in landscaped grounds, suitable for nature observation and an outdoor walk."]
+  ],
+  "7": [
+    ["聖地牙哥堡", "Fort Santiago", "位於王城區的歷史堡壘，可透過城牆、庭院與紀念空間認識馬尼拉的歷史。", "A historic fortress in Intramuros with walls, courtyards and memorial spaces linked to Manila’s past."],
+    ["聖奧古斯丁教堂", "San Agustin Church (Manila)", "王城區的重要歷史教堂，以建築與宗教文化著稱；參觀需留意宗教活動安排。", "A historic Intramuros church known for its architecture and religious heritage. Respect ongoing services."],
+    ["馬尼拉灣", "Manila Bay", "海灣沿岸展現城市與海景，可安排濱海散步，並依天氣與現場狀況調整路線。", "A bay framing the city’s waterfront, suitable for a coastal walk adjusted to weather and local conditions."]
+  ],
+  "8": [
+    ["烏布猴林", "Ubud Monkey Forest", "結合森林步道、寺廟與獼猴生態的景點，參訪時應遵守園區規定並保管隨身物品。", "A forest sanctuary with paths, temples and macaques. Follow site rules and keep belongings secure."],
+    ["德哥拉朗梯田", "Tegallalang", "烏布周邊的梯田景觀，適合喜歡田園與自然風景的旅客；步道狀況依現場為準。", "Rice-terrace scenery near Ubud for travellers interested in rural landscapes. Check local path conditions."],
+    ["聖泉寺", "Tirta Empul", "以泉水與宗教儀式聞名的寺廟，可認識峇里島信仰文化，參訪時需尊重當地禮俗。", "A temple associated with spring water and religious rituals, offering an introduction to Balinese spiritual traditions."]
+  ],
+  "9": [
+    ["星光大道", "Avenue of Stars, Hong Kong", "尖沙咀海濱的電影主題步道，可一邊認識香港電影文化，一邊欣賞維多利亞港。", "A film-themed promenade in Tsim Sha Tsui combining Hong Kong cinema heritage with harbour views."],
+    ["香港歷史博物館", "Hong Kong Museum of History", "透過歷史文物與展覽認識香港發展，適合安排室內文化行程；展區內容需查看公告。", "Historical objects and exhibitions introduce Hong Kong’s development. Check current gallery arrangements before visiting."],
+    ["赤柱", "Stanley, Hong Kong", "港島南部的海濱街區，結合市集、海景與步道，適合安排較悠閒的半日行程。", "A southern Hong Kong Island neighbourhood with markets, waterfront scenery and relaxed walking routes."]
+  ],
+  "10": [
+    ["皇家植物園", "Royal Botanic Garden, Sydney", "位於港灣旁的植物園，以綠地與水岸景觀串連市中心地標，適合步行探索。", "Harbourside gardens whose paths and green spaces connect with central Sydney’s waterfront landmarks."],
+    ["岩石區", "The Rocks, New South Wales", "雪梨港旁的歷史街區，石造建築、巷道與商店構成特色，可搭配環形碼頭散步。", "A historic harbour district of stone buildings, lanes and shops, close to Circular Quay."],
+    ["塔朗加動物園", "Taronga Zoo", "位於港灣北岸的動物園，結合動物展示與城市海港景觀，需另留交通及參觀時間。", "A zoo on the harbour’s northern shore, combining animal exhibits with views across Sydney Harbour."]
+  ],
+  "11": [
+    ["奧賽博物館", "Musée d'Orsay", "由舊火車站改建的藝術博物館，以十九世紀藝術館藏與車站建築空間聞名。", "An art museum in a former railway station, known for nineteenth-century collections and its historic interior."],
+    ["巴黎聖母院", "Notre-Dame de Paris", "位於西堤島的哥德式教堂，是巴黎重要歷史地標；進入方式與開放區域請查官方公告。", "A Gothic cathedral on the Île de la Cité and a major Paris landmark. Check official access arrangements."],
+    ["盧森堡公園", "Jardin du Luxembourg", "結合庭園、池塘與林蔭步道的城市公園，適合在博物館與街區行程之間放鬆。", "A city garden with lawns, a pond and tree-lined paths for a pause between museums and neighbourhood walks."]
+  ],
+  "12": [
+    ["白金漢宮", "Buckingham Palace", "英國王室相關的代表建築，可從周邊廣場與公園欣賞；內部參觀需確認季節與預約。", "A royal landmark viewed from surrounding squares and parks. Interior access depends on seasonal bookings."],
+    ["倫敦眼", "London Eye", "泰晤士河南岸的大型觀景摩天輪，可與河岸步道及西敏周邊地標一同規劃。", "A large observation wheel on the South Bank, close to riverside paths and Westminster landmarks."],
+    ["海德公園", "Hyde Park, London", "倫敦市中心的大型綠地，湖泊與步道適合散步休息，可安排在城市觀光行程之間。", "A large central London park with lakeside scenery and paths for a break from city sightseeing."]
+  ],
+  "13": [
+    ["好萊塢星光大道", "Hollywood Walk of Fame", "以人行道上的名人星形標記著稱，可搭配好萊塢街區認識洛杉磯電影文化。", "A Hollywood streetscape of celebrity pavement stars, connected with Los Angeles’s entertainment heritage."],
+    ["布洛德美術館", "The Broad", "洛杉磯市中心的當代藝術美術館，以館藏與建築吸引旅客，出發前應確認入場安排。", "A downtown contemporary art museum known for its collection and architecture. Check admission arrangements."],
+    ["威尼斯海灘", "Venice, Los Angeles", "結合海灘、海濱步道與多元街頭文化的區域，適合喜歡戶外散步與海景的旅客。", "A coastal neighbourhood with beaches, a boardwalk and varied street culture for an outdoor visit."]
+  ],
+  "14": [
+    ["卡皮拉諾吊橋（近郊）", "Capilano Suspension Bridge", "位於北溫哥華的森林吊橋景點，可體驗高處步道與山林景觀，需另留往返時間。", "A forest suspension bridge in North Vancouver with elevated paths. Allow time for travel from the city."],
+    ["加拿大廣場", "Canada Place", "以白色帆形屋頂著稱的濱水地標，可搭配港灣步道欣賞船隻與山海景觀。", "A waterfront landmark with white sail-shaped roofs, linked to harbour walks and mountain views."],
+    ["伊莉莎白女王公園", "Queen Elizabeth Park, British Columbia", "位於市區較高地勢的花園公園，結合園藝景觀與城市視野，適合慢步調散步。", "A hilltop city park combining landscaped gardens with views across Vancouver for a relaxed walk."]
+  ],
+  "15": [
+    ["開羅薩拉丁城堡", "Cairo Citadel", "位於高處的歷史堡壘建築群，可欣賞城市景觀並了解開羅不同時期的歷史。", "A historic fortified complex on elevated ground, with city views and buildings from different periods."],
+    ["穆罕默德阿里清真寺", "Mosque of Muhammad Ali", "位於開羅城堡內的代表清真寺，以圓頂與宣禮塔構成特色，參訪需尊重宗教禮儀。", "A landmark mosque inside the Citadel, recognised for its domes and minarets. Observe religious etiquette."],
+    ["科普特開羅", "Coptic Cairo", "包含教堂與歷史街道的文化區域，可步行認識開羅的宗教多樣性與古老社區。", "A district of churches and historic streets introducing Cairo’s religious diversity and older communities."]
+  ],
+  "16": [
+    ["柯斯坦博斯植物園", "Kirstenbosch National Botanical Garden", "位於桌山山麓的植物園，以南非本土植物與山景著稱，適合喜歡自然與園藝的旅客。", "A botanical garden at the foot of Table Mountain, known for South African plants and mountain scenery."],
+    ["波卡普", "Bo-Kaap", "以彩色街屋與社區文化著稱的歷史街區，可透過散步欣賞建築並尊重居民日常。", "A historic neighbourhood of colourful houses and community heritage. Respect residents while walking its streets."],
+    ["羅本島", "Robben Island", "以歷史監獄與南非近代史聞名的島嶼，參訪涉及船班與導覽，需事先確認安排。", "An island associated with South Africa’s modern history and former prison. Check ferry and tour arrangements."]
+  ],
+  "17": [
+    ["法蘭克福大教堂", "Frankfurt Cathedral", "紅砂岩外觀的歷史教堂，與老城區地標相鄰，適合串連羅馬廣場步行探索。", "A historic red-sandstone church near the old town’s landmarks, easily combined with a Römerberg walk."],
+    ["美茵塔", "Main Tower", "法蘭克福天際線中的高樓地標，可從周邊街道欣賞金融區建築，登塔需確認開放。", "A high-rise landmark in Frankfurt’s skyline. Check observation-deck access before planning a tower visit."],
+    ["棕櫚園", "Palmengarten", "結合溫室與戶外園區的植物園，適合在城市行程之間安排植物觀察與散步。", "A botanical garden with greenhouses and outdoor grounds, offering a nature-focused break in the city."]
+  ],
+  "18": [
+    ["萬神殿", "Pantheon, Rome", "以圓頂與中央天窗聞名的古羅馬建築，是認識羅馬歷史與建築的重要景點。", "An ancient Roman building known for its dome and central oculus, important to the city’s architectural history."],
+    ["西班牙階梯", "Spanish Steps", "連接廣場與山丘教堂的階梯地標，可搭配周邊街道散步，停留時需遵守現場規定。", "A landmark staircase linking a square with a hilltop church. Follow local rules while visiting."],
+    ["納沃納廣場", "Piazza Navona", "以噴泉與巴洛克建築構成特色的廣場，適合步行感受羅馬歷史街區的公共空間。", "A square of fountains and Baroque buildings, offering a walk through Rome’s historic public spaces."]
+  ],
+  "19": [
+    ["太陽門廣場", "Puerta del Sol", "馬德里市中心的重要廣場，串連購物街與歷史街區，可作為城市步行的起點。", "A central Madrid square connecting shopping streets and historic neighbourhoods, useful as a walking starting point."],
+    ["馬約爾廣場", "Plaza Mayor, Madrid", "四周由連續拱廊建築圍繞的歷史廣場，可搭配老城區認識馬德里的城市風貌。", "A historic square enclosed by arcaded buildings, linked to Madrid’s old-town walking routes."],
+    ["麗池水晶宮", "Palacio de Cristal del Retiro", "位於麗池公園內的玻璃與鐵構建築，可搭配園內湖畔與步道欣賞外觀，開放情況需查核。", "A glass-and-iron pavilion in Retiro Park, near lakeside paths. Check current access before visiting."]
+  ],
+  "20": [
+    ["安妮之家", "Anne Frank House", "以安妮法蘭克的藏身處與歷史故事為核心的博物館，參觀通常需提前確認預約。", "A museum centred on Anne Frank’s hiding place and history. Check advance reservation requirements."],
+    ["水壩廣場", "Dam Square", "阿姆斯特丹市中心的歷史廣場，周圍有王宮與重要街道，適合城市步行探索。", "A historic central square near the Royal Palace and major streets, suitable for a city walking route."],
+    ["馮德爾公園", "Vondelpark", "市區知名的綠地與休閒公園，適合散步、休息，搭配博物館區行程放慢步調。", "A well-known urban park for walking and relaxing, easily combined with the nearby museum district."]
+  ],
+  "21": [
+    ["蘇黎世大教堂", "Grossmünster", "以雙塔外觀著稱的歷史教堂，鄰近利馬特河，可搭配老城巷道欣賞建築與河景。", "A historic twin-towered church beside the Limmat, close to old-town lanes and river views."],
+    ["聖母大教堂", "Fraumünster", "蘇黎世老城的重要教堂，以藝術玻璃與歷史建築吸引旅客，入內規範請查官方資訊。", "An old-town church known for stained glass and historic architecture. Check official visitor rules."],
+    ["蘇黎世美術館", "Kunsthaus Zürich", "館藏涵蓋不同時期的藝術作品，適合喜歡繪畫、雕塑與室內文化行程的旅客。", "An art museum with works from different periods, suited to travellers interested in painting and sculpture."]
+  ],
+  "22": [
+    ["霍夫堡皇宮", "Hofburg", "維也納市中心的大型宮殿建築群，反映哈布斯堡王朝歷史，可依興趣選擇參觀區域。", "A central palace complex associated with Habsburg history, with different visitor areas to choose from."],
+    ["維也納國家歌劇院", "Vienna State Opera", "維也納的重要表演藝術地標，可欣賞建築外觀，導覽或演出需依官方日程安排。", "A major performing-arts landmark. Tours and performances depend on the official programme."],
+    ["普拉特公園", "Prater", "結合綠地、步道與遊樂設施的休閒區，可依預算選擇散步或付費體驗。", "A leisure area of green spaces, paths and amusement rides, with both walking routes and paid activities."]
+  ],
+  "23": [
+    ["聖維特主教座堂", "St. Vitus Cathedral", "位於布拉格城堡區的哥德式教堂，以高塔、雕飾與彩繪玻璃呈現歷史建築特色。", "A Gothic cathedral in Prague Castle, known for its towers, carved details and stained glass."],
+    ["跳舞的房子", "Dancing House", "伏爾塔瓦河畔的現代建築地標，造型與周邊歷史街景形成鮮明對比。", "A modern architectural landmark beside the Vltava, contrasting with surrounding historic streets."],
+    ["佩特任山", "Petřín", "鄰近老城的山丘綠地，步道與城市景觀適合戶外散步，需依體力安排坡道行程。", "A green hill near the historic centre, with paths and city views. Plan slopes according to your fitness."]
+  ],
+  "24": [
+    ["伊甸山", "Mount Eden (volcano)", "奧克蘭的火山地形地標，可沿開放步道觀察火山口與城市景觀，需尊重文化保護規範。", "A volcanic landmark with crater scenery and city views. Stay on permitted paths and respect cultural protections."],
+    ["奧克蘭美術館", "Auckland Art Gallery", "透過紐西蘭與國際藝術館藏認識不同創作，適合搭配市中心安排室內文化行程。", "A city-centre gallery featuring New Zealand and international art for an indoor cultural outing."],
+    ["高架橋港", "Viaduct Harbour", "奧克蘭市中心的港灣區域，結合船隻、餐廳與水岸步道，適合悠閒散步。", "A central harbour precinct with boats, restaurants and waterfront paths for a relaxed city walk."]
+  ],
+  "25": [
+    ["紅堡", "Red Fort", "以紅砂岩城牆聞名的蒙兀兒時期建築群，可認識德里歷史與宮殿空間。", "A Mughal-era complex known for red-sandstone walls and palace spaces linked to Delhi’s history."],
+    ["蓮花寺", "Lotus Temple", "以白色花瓣造型著稱的宗教建築，參訪時可欣賞外觀與庭園，並遵守安靜參觀規範。", "A religious building known for white petal-shaped forms and gardens. Observe quiet visitor rules."],
+    ["賈瑪清真寺", "Jama Masjid, Delhi", "舊德里的代表清真寺，庭院與宣禮塔構成壯觀建築，參訪需留意禮拜及服裝規範。", "A major Old Delhi mosque with a large courtyard and minarets. Respect prayer times and dress requirements."]
+  ],
+  "26": [
+    ["藍色清真寺", "Blue Mosque, Istanbul", "以圓頂、宣禮塔與室內裝飾聞名，仍作宗教用途，需配合禮拜與參觀規定。", "A mosque known for domes, minarets and interior decoration. Visits must respect prayer schedules."],
+    ["地下水宮殿", "Basilica Cistern", "歷史蓄水空間以石柱與地下景觀形成特色，可搭配舊城區安排文化行程。", "A historic underground reservoir of stone columns, easily combined with an old-city cultural route."],
+    ["大巴扎", "Grand Bazaar, Istanbul", "歷史悠久的室內市集，巷道聚集工藝與各式商店，適合觀察伊斯坦堡商業文化。", "A historic covered market of lanes, crafts and shops, reflecting Istanbul’s trading traditions."]
+  ],
+  "27": [
+    ["杜拜購物中心", "Dubai Mall", "鄰近哈里發塔的大型商場，結合商店與餐飲，可依預算安排用餐、休息與室內行程。", "A large mall near Burj Khalifa with shops and dining, useful for indoor visits and breaks from the heat."],
+    ["朱美拉棕櫚島", "Palm Jumeirah", "以人工棕櫚形島嶼聞名，可從開放公共區域與水岸欣賞城市海岸開發景觀。", "A palm-shaped artificial island with public waterfront areas offering views of Dubai’s coastal development."],
+    ["杜拜河", "Dubai Creek", "串連老城商業與港口歷史的水道，可搭配兩岸街區，認識杜拜現代高樓以外的城市面貌。", "A waterway connected with the city’s older trade and port history, close to traditional neighbourhoods."]
+  ],
+  "28": [
+    ["聖喬治城堡", "São Jorge Castle", "位於里斯本山丘上的歷史城堡，可欣賞城牆與城市屋頂景觀，步行需留意坡道。", "A hilltop castle with historic walls and views across Lisbon’s rooftops. Expect sloping walking routes."],
+    ["商業廣場", "Praça do Comércio", "面向塔霍河的開闊廣場，拱廊與水岸構成經典里斯本景觀，可作為市中心步行起點。", "An open square facing the Tagus, framed by arcades and waterfront views, useful for a central walking route."],
+    ["里斯本海洋水族館", "Lisbon Oceanarium", "位於萬國公園區的海洋展示館，可認識海洋生態，適合搭配附近水岸安排室內行程。", "An ocean-themed aquarium in Parque das Nações, suited to an indoor visit combined with the nearby waterfront."]
+  ]
+}

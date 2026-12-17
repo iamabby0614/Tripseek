@@ -1,0 +1,128 @@
+[
+  {
+    "id":29,"flag":"🇲🇽","country":"墨西哥","country_en":"Mexico","city":"墨西哥城","city_en":"Mexico City","iata":"MEX","region":"北美洲","tagline":"歷史廣場與藝術文化之旅",
+    "daily":127,"currency":"USD","cost_source":"https://www.budgetyourtrip.com/mexico",
+    "attractions":[
+      ["憲法廣場","Zócalo","墨西哥城歷史中心的大型廣場，周邊匯集重要建築，可作為老城步行行程的起點。","A large square in Mexico City’s historic centre, surrounded by landmarks and useful as a starting point for a walking route."],
+      ["國立人類學博物館","National Museum of Anthropology (Mexico)","以考古文物與文化展覽介紹墨西哥不同文明，適合喜歡歷史與室內行程的旅客。","Archaeological objects and cultural exhibitions introduce Mexico’s civilisations, suitable for a history-focused indoor visit."],
+      ["美術宮","Palacio de Bellas Artes","以建築外觀、壁畫與表演藝術著稱的文化地標，可搭配市中心街區欣賞建築。","A cultural landmark known for architecture, murals and performing arts, close to central city walking routes."],
+      ["查普爾特佩克城堡","Chapultepec Castle","位於公園高處的歷史城堡，可認識墨西哥歷史並欣賞園區與城市景觀。","A historic hilltop castle in Chapultepec Park, combining Mexican history with views over the gardens and city."],
+      ["芙烈達卡蘿博物館","Frida Kahlo Museum","位於科約阿坎的藝術家故居，可認識芙烈達卡蘿的生活與創作；參觀需查預約。","An artist’s former home in Coyoacán introducing Frida Kahlo’s life and work. Check reservation arrangements."],
+      ["大神廟遺址","Templo Mayor","歷史中心的考古遺址，展示城市形成以前的宗教與建築歷史，可搭配附近博物館參觀。","An archaeological site in the historic centre introducing religious and architectural history predating the modern city."],
+      ["索奇米爾科","Xochimilco","以運河與傳統船隻聞名的地區，可依交通與時間安排水上文化體驗。","A district known for canals and traditional boats, offering a different cultural outing with transport planned in advance."],
+      ["特奧蒂瓦坎（近郊）","Teotihuacan","墨西哥城近郊的大型古城遺址，可欣賞金字塔與城市布局，需另留交通及步行時間。","A large archaeological city near Mexico City, known for pyramids and urban planning. Allow time for travel and walking."]
+    ]
+  },
+  {
+    "id":30,"flag":"🇨🇳","country":"中國","country_en":"China","city":"北京","city_en":"Beijing","iata":"PEK","region":"亞洲","tagline":"古都宮殿與城市歷史探索",
+    "daily":100.72,"currency":"USD","cost_source":"https://www.budgetyourtrip.com/asia/rankings",
+    "attractions":[
+      ["故宮","Forbidden City","北京中軸線上的歷史宮殿建築群，可透過庭院與展覽認識明清歷史，參觀需確認預約。","A historic palace complex on Beijing’s central axis, with courtyards and exhibitions on Ming and Qing history. Check bookings."],
+      ["天壇","Temple of Heaven","以祈年殿與祭祀建築著稱的歷史園區，可結合建築欣賞與公園散步。","A historic complex known for ceremonial buildings and the Hall of Prayer, combining architecture with park walks."],
+      ["頤和園","Summer Palace","結合昆明湖、園林與歷史建築的皇家園區，適合安排較長時間的步行行程。","An imperial garden of lakes, landscaped grounds and historic buildings, suited to a longer walking visit."],
+      ["慕田峪長城（近郊）","Mutianyu","北京近郊的長城段落，結合城牆與山地景觀，需依體力、天氣及交通規劃行程。","A section of the Great Wall near Beijing with mountain scenery. Plan around fitness, weather and transport."],
+      ["景山公園","Jingshan Park","位於故宮北側的公園，可沿階梯欣賞古都屋頂與城市中軸線景觀。","A park north of the Forbidden City with steps leading to views across historic rooftops and the central axis."],
+      ["北海公園","Beihai Park","以湖泊、白塔與園林建築構成特色的歷史公園，適合市中心的休閒散步。","A historic central park of lakes, gardens and a white pagoda, offering a relaxed walking route."],
+      ["雍和宮","Yonghe Temple","北京具代表性的佛教寺院，以殿宇與宗教藝術著稱，參觀時需尊重禮拜秩序。","A Buddhist temple known for its halls and religious art. Respect worshippers and visitor rules."],
+      ["什剎海","Shichahai","由湖面與周邊胡同構成的歷史街區，可透過步行感受北京的水岸與巷弄生活。","A historic area of lakes and hutong lanes, suited to exploring Beijing’s waterfront and neighbourhood streets."]
+    ]
+  },
+  {
+    "id":31,"flag":"🇬🇷","country":"希臘","country_en":"Greece","city":"雅典","city_en":"Athens","iata":"ATH","region":"歐洲","tagline":"古希臘遺跡與山城散步",
+    "daily":215.82,"currency":"EUR","cost_source":"https://www.budgetyourtrip.com/europe/rankings",
+    "attractions":[
+      ["雅典衛城","Acropolis of Athens","高處的古希臘建築遺址群，可認識雅典歷史並欣賞城市景觀，需留意坡道與日曬。","A hilltop group of ancient Greek monuments with city views. Plan for slopes and sun exposure."],
+      ["衛城博物館","Acropolis Museum","透過雕塑與考古展示認識衛城文化，適合搭配遺址安排較完整的歷史行程。","Sculptures and archaeological displays introduce the Acropolis, complementing a visit to the ancient site."],
+      ["普拉卡","Plaka","衛城山腳的歷史街區，以巷道、商店與餐館構成特色，適合步行探索。","A historic neighbourhood below the Acropolis, with lanes, shops and restaurants for an unhurried walk."],
+      ["雅典古市集","Ancient Agora of Athens","古雅典公共生活的重要遺址，可沿步道了解市場、政治與宗教空間的歷史。","An archaeological site associated with ancient Athens’s civic life, markets and religious spaces."],
+      ["帕那辛納克體育場","Panathenaic Stadium","以大理石看台著稱的歷史體育場，可認識現代奧運與古典競技的連結。","A historic marble stadium associated with the modern Olympic Games and classical sporting traditions."],
+      ["利卡維多斯山","Mount Lycabettus","雅典市區的山丘地標，可依體力安排步道或其他交通，欣賞城市延伸的景觀。","A hill within Athens with city views, reached by walking routes or other available transport."],
+      ["國家考古博物館","National Archaeological Museum, Athens","收藏多個時期的希臘考古文物，適合喜歡雕塑、工藝與古代文明的旅客。","Collections of Greek archaeological objects introduce sculpture, craftsmanship and ancient civilisations."],
+      ["憲法廣場","Syntagma Square","雅典市中心的交通與公共空間，可串連國會周邊及主要街道安排步行行程。","A central public square and transport hub, close to parliament and major walking routes."]
+    ]
+  },
+  {
+    "id":32,"flag":"🇸🇦","country":"沙烏地阿拉伯","country_en":"Saudi Arabia","city":"利雅德","city_en":"Riyadh","iata":"RUH","region":"中東","tagline":"沙漠城市與歷史文化之旅",
+    "daily":53,"currency":"USD","cost_source":"https://www.budgetyourtrip.com/saudi-arabia/trip-cost-sa",
+    "attractions":[
+      ["馬斯馬克堡","Masmak Fort","利雅德老城的重要歷史堡壘，可透過建築與展示認識城市及沙烏地歷史。","A historic fortress in old Riyadh, introducing the city and Saudi history through architecture and displays."],
+      ["沙烏地國家博物館","National Museum of Saudi Arabia","以歷史與文化展示介紹阿拉伯半島，適合安排較完整的室內文化行程。","Exhibitions introduce the history and culture of the Arabian Peninsula for an indoor cultural visit."],
+      ["王國中心","Kingdom Centre","以高樓輪廓與高處景觀著稱的城市地標，可搭配周邊商業街區安排行程。","A skyline landmark recognised for its tower profile and elevated views, close to commercial districts."],
+      ["阿圖賴夫（近郊）","At-Turaif District","德拉伊耶的歷史街區，以泥磚建築與地方歷史為特色，參訪需確認開放與票務。","A historic district in Diriyah with mud-brick architecture. Check current access and ticket arrangements."],
+      ["穆拉巴宮","Murabba Palace","利雅德的歷史宮殿建築，可搭配周邊文化設施認識城市發展與傳統建築。","A historic palace near cultural venues, introducing Riyadh’s development and traditional architecture."],
+      ["阿費薩利亞中心","Al Faisaliyah Center","市區高樓地標之一，以鮮明建築輪廓構成城市天際線，可欣賞周邊現代建築。","A high-rise landmark with a distinctive silhouette, suitable for exploring the city’s modern architecture."],
+      ["阿卜杜拉國王公園","King Abdullah Park (Riyadh)","結合綠地、步道與休閒空間的城市公園，適合在觀光行程中安排較輕鬆的散步。","An urban park with green spaces and paths, offering a relaxed break from city sightseeing."],
+      ["世界盡頭（近郊）","Jebel Fihrayn","利雅德近郊的峭壁與沙漠地形景觀，需安排合適交通與在地導覽，並依天氣評估。","A dramatic escarpment outside Riyadh. Arrange suitable transport and local guidance, and assess weather conditions."]
+    ]
+  },
+  {
+    "id":33,"flag":"🇵🇱","country":"波蘭","country_en":"Poland","city":"華沙","city_en":"Warsaw","iata":"WAW","region":"歐洲","tagline":"重建古城與音樂文化漫遊",
+    "daily":66.36,"currency":"EUR","cost_source":"https://www.budgetyourtrip.com/europe/rankings",
+    "attractions":[
+      ["華沙老城","Warsaw Old Town","重建後保留歷史風貌的街區，廣場與巷道適合步行認識華沙的城市故事。","A reconstructed historic district whose squares and lanes introduce Warsaw’s urban history."],
+      ["華沙皇家城堡","Royal Castle, Warsaw","位於老城旁的歷史宮殿，以室內空間與文化展示呈現波蘭王室及城市歷史。","A palace beside the old town with interiors and exhibits connected to Polish royal and urban history."],
+      ["瓦津基公園","Łazienki Park","結合湖泊、宮殿與林蔭步道的城市公園，適合慢步調散步與建築欣賞。","A landscaped city park of lakes, palaces and tree-lined paths for a relaxed walk."],
+      ["文化科學宮","Palace of Culture and Science","華沙市中心的高樓地標，可認識城市不同時期的建築，觀景安排需查核。","A central high-rise landmark reflecting Warsaw’s architectural history. Check observation access."],
+      ["華沙起義博物館","Warsaw Uprising Museum","透過歷史展示認識第二次世界大戰期間的城市經歷，適合安排較深入的文化行程。","Historical displays explore Warsaw’s wartime experience, suited to a more in-depth cultural visit."],
+      ["維拉諾宮","Wilanów Palace","位於市區南側的宮殿與園林，可欣賞巴洛克建築，需另留往返及參觀時間。","A palace and gardens south of the centre, known for Baroque architecture. Allow time for travel."],
+      ["波蘭猶太人歷史博物館","POLIN Museum of the History of Polish Jews","介紹波蘭猶太社群的長期歷史與文化，適合透過展覽理解城市多元背景。","A museum introducing the long history and culture of Jewish communities in Poland."],
+      ["哥白尼科學中心","Copernicus Science Centre","以科學展示與互動體驗著稱，可搭配維斯瓦河岸安排室內外行程。","A science centre with interactive exhibits, close to the Vistula waterfront for a combined outing."]
+    ]
+  },
+  {
+    "id":34,"flag":"🇩🇰","country":"丹麥","country_en":"Denmark","city":"哥本哈根","city_en":"Copenhagen","iata":"CPH","region":"歐洲","tagline":"彩色港灣與北歐城市散步",
+    "daily":212.04,"currency":"EUR","cost_source":"https://www.budgetyourtrip.com/europe/rankings",
+    "attractions":[
+      ["新港","Nyhavn","彩色街屋沿著港灣排列，是哥本哈根的代表水岸景觀，適合安排步行與用餐。","Colourful buildings line a historic harbour, offering a classic Copenhagen waterfront walk and dining area."],
+      ["蒂沃利花園","Tivoli Gardens","歷史悠久的遊樂花園，結合園藝與遊樂設施，營運季節及票種需查看官方公告。","A historic amusement garden combining landscaped grounds and rides. Check operating seasons and ticket options."],
+      ["小美人魚雕像","The Little Mermaid (statue)","位於海濱的城市地標，可搭配周邊步道與堡壘區散步，欣賞哥本哈根港灣景觀。","A small waterfront landmark, easily combined with harbour paths and the nearby fortress area."],
+      ["羅森堡城堡","Rosenborg Castle","位於國王花園旁的歷史城堡，以王室收藏與建築著稱，適合搭配園區散步。","A historic castle beside the King’s Garden, known for royal collections and architecture."],
+      ["阿馬林堡宮","Amalienborg","哥本哈根的王室宮殿廣場，可欣賞建築群，參觀安排需配合官方與王室活動。","A royal palace square with surrounding historic buildings. Visitor access depends on official arrangements."],
+      ["圓塔","Rundetaarn","以螺旋坡道與高處城市景觀著稱的歷史高塔，可搭配老城區步行行程。","A historic tower known for its spiral ramp and city views, close to old-town walking routes."],
+      ["克里斯蒂安堡宮","Christiansborg Palace","結合國家機關與王室歷史空間的宮殿建築，開放參觀區域需確認官方資訊。","A palace associated with government institutions and royal history. Check which visitor areas are open."],
+      ["丹麥國家博物館","National Museum of Denmark","透過考古與文化展覽認識丹麥歷史，適合在北歐城市行程中安排室內參觀。","Archaeological and cultural exhibitions introduce Danish history for an indoor visit in the capital."]
+    ]
+  },
+  {
+    "id":35,"flag":"🇲🇦","country":"摩洛哥","country_en":"Morocco","city":"馬拉喀什","city_en":"Marrakesh","iata":"RAK","region":"非洲","tagline":"紅色古城與庭園市集探索",
+    "daily":81.34,"currency":"USD","cost_source":"https://www.budgetyourtrip.com/africa/rankings",
+    "attractions":[
+      ["傑馬夫納廣場","Jemaa el-Fnaa","馬拉喀什老城的重要公共廣場，周邊市集與餐飲聚集，可觀察城市日常文化。","A major public square in the old city, surrounded by markets and dining reflecting everyday urban life."],
+      ["馬若雷勒花園","Majorelle Garden","結合植物、庭園與鮮明建築色彩的花園，參觀需確認票務與預約時段。","A garden of plants and vividly coloured architecture. Check tickets and reservation slots before visiting."],
+      ["巴伊亞宮","Bahia Palace","以庭院、花園與裝飾工藝著稱的歷史宮殿，可欣賞摩洛哥傳統建築細節。","A historic palace of courtyards, gardens and decorative craftsmanship, showcasing Moroccan architectural details."],
+      ["庫圖比亞清真寺","Kutubiyya Mosque","以宣禮塔構成老城地標的宗教建築，可在開放公共區域欣賞外觀並尊重宗教規範。","A mosque whose minaret defines the old-city skyline. View from permitted public areas and respect religious rules."],
+      ["本優素福神學院","Ben Youssef Madrasa","歷史宗教教育建築，以庭院、雕刻與幾何裝飾著稱，適合文化建築行程。","A historic educational building known for its courtyard, carved details and geometric decoration."],
+      ["薩阿德王朝陵墓","Saadian Tombs","歷史陵墓以裝飾與建築空間呈現王朝文化，參觀需尊重場所秩序。","Historic tombs whose architecture and decoration reflect the Saadian dynasty’s cultural heritage."],
+      ["巴迪宮","El Badi Palace","以庭院與遺構展現昔日宮殿規模的歷史遺址，適合結合老城文化散步。","Palace ruins with courtyards and surviving structures that illustrate the scale of a former royal complex."],
+      ["梅納拉花園","Menara Gardens","結合水池、涼亭與橄欖園的歷史園林，可安排較悠閒的戶外散步與觀景。","Historic gardens of a reservoir, pavilion and olive groves, suited to a relaxed outdoor walk."]
+    ]
+  },
+  {
+    "id":36,"flag":"🇭🇷","country":"克羅埃西亞","country_en":"Croatia","city":"杜布羅夫尼克","city_en":"Dubrovnik","iata":"DBV","region":"歐洲","tagline":"亞得里亞海岸與古城漫步",
+    "daily":148.17,"currency":"EUR","cost_source":"https://www.budgetyourtrip.com/europe/rankings",
+    "attractions":[
+      ["杜布羅夫尼克城牆","Walls of Dubrovnik","環繞歷史城區的城牆步道，可欣賞紅瓦屋頂與海岸景觀，需留意階梯和日曬。","Walls surrounding the historic centre offer rooftop and coastal views. Plan for steps and sun exposure."],
+      ["史特拉敦大道","Stradun (street)","老城的主要步行街道，串連廣場與歷史建築，適合作為古城散步起點。","The old town’s main pedestrian street connects squares and historic buildings for a city walk."],
+      ["洛克魯姆島","Lokrum","鄰近古城海岸的島嶼，可依船班與天氣安排自然散步，需確認回程交通。","An island near the old town for nature walks. Check ferry schedules, weather and return transport."],
+      ["洛夫里耶納克堡","Lovrijenac","位於海岸岩石上的歷史堡壘，可欣賞古城外觀與海灣景色，需依體力安排階梯。","A historic fortress on a coastal rock with views of the old town and sea. Expect stairs."],
+      ["總督宮","Rector's Palace, Dubrovnik","老城的重要公共建築，以庭院與歷史展示介紹城市政治和文化發展。","A historic civic palace with a courtyard and exhibits connected to the city’s political and cultural history."],
+      ["杜布羅夫尼克主教座堂","Dubrovnik Cathedral","老城內的歷史教堂，可欣賞建築與宗教藝術，參訪時需尊重禮拜安排。","A historic cathedral in the old town, featuring architecture and religious art. Respect ongoing services."],
+      ["斯爾季山","Srđ","古城後方的山地觀景區，可依開放交通及天氣安排，欣賞海岸與島嶼遠景。","A hill behind Dubrovnik with coastal and island views. Plan around available transport and weather."],
+      ["斯蓬扎宮","Sponza Palace","歷史廣場旁的宮殿建築，以拱廊與石造立面呈現古城的建築特色。","A historic palace beside the main square, known for its arcade and stone façade."]
+    ]
+  },
+  {
+    "id":37,"flag":"🇷🇺","country":"俄羅斯","country_en":"Russia","city":"莫斯科","city_en":"Moscow","iata":"SVO","region":"歐洲","tagline":"歷史廣場與藝術建築探索",
+    "daily":76.64,"currency":"EUR","cost_source":"https://www.budgetyourtrip.com/europe/rankings",
+    "attractions":[
+      ["紅場","Red Square","莫斯科市中心的歷史廣場，周邊匯集代表性建築，參觀需依現場管制安排。","A historic central square surrounded by major landmarks. Access depends on current local restrictions."],
+      ["聖瓦西里主教座堂","Saint Basil's Cathedral","以彩色洋蔥形圓頂著稱的歷史教堂，可欣賞建築外觀與宗教藝術特色。","A historic church recognised for colourful onion-shaped domes and distinctive religious architecture."],
+      ["莫斯科克里姆林宮","Moscow Kremlin","結合城牆、教堂與政治歷史的建築群，開放參觀區域及票務需查看官方公告。","A fortified complex associated with political history and churches. Check official visitor areas and ticket arrangements."],
+      ["特列季亞科夫畫廊","Tretyakov Gallery","以俄羅斯藝術館藏著稱的美術館，適合喜歡繪畫與文化展覽的旅客。","A gallery known for Russian art collections, suited to travellers interested in painting and cultural exhibitions."],
+      ["莫斯科大劇院","Bolshoi Theatre","重要的表演藝術建築，以歌劇與芭蕾文化著稱，演出和參訪安排需查核。","A performing-arts landmark associated with opera and ballet. Check current performance and visitor arrangements."],
+      ["普希金造型藝術博物館","Pushkin Museum","透過不同地區與時期的藝術館藏認識文化交流，可安排室內藝術行程。","Art collections from different regions and periods introduce cultural exchange through an indoor museum visit."],
+      ["高爾基公園","Gorky Park (Moscow)","莫斯科河旁的城市公園，結合步道與綠地，適合依季節安排戶外散步。","An urban park beside the Moscow River with paths and green spaces, suitable for a seasonal outdoor walk."],
+      ["察里津諾宮苑","Tsaritsyno Palace","位於市區南側的宮殿與園林建築群，可結合公園步行欣賞歷史建築外觀。","A palace and landscaped park south of the centre, combining historic architecture with walking routes."]
+    ]
+  }
+]

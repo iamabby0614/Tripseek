@@ -1,0 +1,65 @@
+@import "tailwindcss";
+@font-face {
+  font-family: "TripSeek English";
+  src: url("/fonts/quicksand-logo.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@theme {
+  --color-brand: #ac4800;
+  --color-brand-hover: #8c3900;
+  --color-logo: #f96900;
+  --color-action: #f96900;
+  --color-action-hover: #e75e00;
+  --color-accent: #ffbc8a;
+  --color-accent-hover: #ffa96b;
+  --color-accent-soft: #fff0e5;
+  --color-ink: #443026;
+  --color-muted: #806959;
+  --color-page: #ffffff;
+  --color-surface: #ffffff;
+  --color-soft: #fff3e9;
+  --color-line: #f3dac7;
+  --color-line-strong: #e4aa7d;
+  --font-sans:
+    Inter, "Noto Sans TC", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --shadow-card: 0 6px 20px rgb(249 105 0 / 8%);
+  --shadow-soft: 0 12px 35px rgb(249 105 0 / 14%);
+}
+@layer base {
+  #app {
+    @apply flex min-h-dvh flex-col;
+  }
+  body {
+    @apply m-0 bg-page font-sans text-ink;
+  }
+  button {
+    @apply cursor-pointer disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible {
+    @apply outline-2 outline-offset-4 outline-logo;
+  }
+}
+@layer components {
+  .brand-english {
+    font-family: "TripSeek English", system-ui, sans-serif;
+    font-size: clamp(2.1rem, 2.7vw, 2.55rem);
+    font-weight: 700;
+    letter-spacing: -0.055em;
+    line-height: 1.2;
+    color: var(--color-logo);
+  }
+  .panel {
+    @apply rounded-2xl border border-line bg-surface p-5 shadow-card;
+  }
+  .primary {
+    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-xl bg-action px-5 py-3 text-sm font-bold text-white transition-colors duration-200 hover:bg-action-hover;
+  }
+  .secondary {
+    @apply inline-flex min-h-11 items-center justify-center rounded-xl border border-line bg-surface px-4 py-2 text-sm font-bold transition-colors duration-200 hover:bg-accent-soft;
+  }
+}

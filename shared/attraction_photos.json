@@ -1,0 +1,2370 @@
+{
+  "1-0": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Osaka_Castle_03bs3200.jpg/960px-Osaka_Castle_03bs3200.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Osaka_Castle_03bs3200.jpg",
+    "artist": "663highland",
+    "license": "CC BY 2.5",
+    "license_url": "https://creativecommons.org/licenses/by/2.5",
+    "page": "https://en.wikipedia.org/wiki/Osaka_Castle"
+  },
+  "1-1": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Osaka_Dotonbori_Ebisu_Bridge.jpg/960px-Osaka_Dotonbori_Ebisu_Bridge.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Osaka_Dotonbori_Ebisu_Bridge.jpg",
+    "artist": "Type specimen",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://en.wikipedia.org/wiki/D%C5%8Dtonbori"
+  },
+  "1-3": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/New_Tsutenkaku%2C_Osaka.jpg/960px-New_Tsutenkaku%2C_Osaka.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:New_Tsutenkaku%2C_Osaka.jpg",
+    "artist": "Sakai Yayoi",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://en.wikipedia.org/wiki/Ts%C5%ABtenkaku"
+  },
+  "1-4": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Shitennoji_%26_Abeno_Harukas.jpg/960px-Shitennoji_%26_Abeno_Harukas.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Shitennoji_%26_Abeno_Harukas.jpg",
+    "artist": "名古屋太郎",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://en.wikipedia.org/wiki/Shitenn%C5%8D-ji"
+  },
+  "1-5": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Kaiy%C5%ABkan.jpg/960px-Kaiy%C5%ABkan.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kaiy%C5%ABkan.jpg",
+    "artist": "Sakai Yayoi",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://en.wikipedia.org/wiki/Osaka_Aquarium_Kaiyukan"
+  },
+  "2-0": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg/960px-%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg",
+    "artist": "서울관광 아카이브",
+    "license": "KOGL Type 1",
+    "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+    "page": "https://en.wikipedia.org/wiki/Gyeongbokgung"
+  },
+  "2-1": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Bukchon_Hanok_Village_01.jpg/960px-Bukchon_Hanok_Village_01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bukchon_Hanok_Village_01.jpg",
+    "artist": "Bgag",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://en.wikipedia.org/wiki/Bukchon_Hanok_Village"
+  },
+  "2-3": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/%EC%B0%BD%EB%8D%95%EA%B6%81_%EC%A0%84%EA%B2%BD_%282012%29.jpg/960px-%EC%B0%BD%EB%8D%95%EA%B6%81_%EC%A0%84%EA%B2%BD_%282012%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%EC%B0%BD%EB%8D%95%EA%B6%81_%EC%A0%84%EA%B2%BD_%282012%29.jpg",
+    "artist": "문화재청",
+    "license": "KOGL Type 1",
+    "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+    "page": "https://en.wikipedia.org/wiki/Changdeokgung"
+  },
+  "2-4": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/%EB%AA%85%EB%8F%998%EA%B8%B8_%EA%B1%B0%EB%A6%AC_%282020.03%29.jpg/960px-%EB%AA%85%EB%8F%998%EA%B8%B8_%EA%B1%B0%EB%A6%AC_%282020.03%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%EB%AA%85%EB%8F%998%EA%B8%B8_%EA%B1%B0%EB%A6%AC_%282020.03%29.jpg",
+    "artist": "서울연구데이터서비스",
+    "license": "KOGL Type 1",
+    "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+    "page": "https://en.wikipedia.org/wiki/Myeong-dong"
+  },
+  "2-5": {
+    "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/8f/Dongdaemun_Design_Plaza_at_night%2C_Seoul%2C_Korea.jpg/960px-Dongdaemun_Design_Plaza_at_night%2C_Seoul%2C_Korea.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Dongdaemun_Design_Plaza_at_night%2C_Seoul%2C_Korea.jpg",
+    "artist": "Eugene Lim",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://en.wikipedia.org/wiki/Dongdaemun_Design_Plaza"
+  },
+  "3-0": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/0005574_-_Wat_Phra_Kaew_006.jpg/960px-0005574_-_Wat_Phra_Kaew_006.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:0005574_-_Wat_Phra_Kaew_006.jpg",
+    "artist": "Preecha.MJ",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Grand_Palace"
+  },
+  "3-1": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B8%B8%E0%B8%932.jpg/960px-%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B8%B8%E0%B8%932.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B8%B8%E0%B8%932.jpg",
+    "artist": "Mastertongapollo",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Wat_Arun"
+  },
+  "3-2": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Chao_Phraya_River_-_Bangkok_-_northwards_-_from_King_Taksin_Bridge_-_2021.jpg/960px-Chao_Phraya_River_-_Bangkok_-_northwards_-_from_King_Taksin_Bridge_-_2021.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Chao_Phraya_River_-_Bangkok_-_northwards_-_from_King_Taksin_Bridge_-_2021.jpg",
+    "artist": "This Photo was taken by Supanut Arunoprayote.\n\nFeel free to use any of my images, but please mention me as the author and may send me a message.  (สามารถใช้ภาพได้อิสระ แต่กรุณาใส่เครดิตผู้ถ่ายและอาจส่งข้อความบอกกล่าวด้วย) \n\n\n\nPlease do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://en.wikipedia.org/wiki/Chao_Phraya_River"
+  },
+  "3-3": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%9E%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B9%84%E0%B8%AA%E0%B8%A2%E0%B8%B2%E0%B8%AA%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%8A%E0%B8%95%E0%B8%B8%E0%B8%9E%E0%B8%99.jpg/960px-%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%9E%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B9%84%E0%B8%AA%E0%B8%A2%E0%B8%B2%E0%B8%AA%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%8A%E0%B8%95%E0%B8%B8%E0%B8%9E%E0%B8%99.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%9E%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B9%84%E0%B8%AA%E0%B8%A2%E0%B8%B2%E0%B8%AA%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%8A%E0%B8%95%E0%B8%B8%E0%B8%9E%E0%B8%99.jpg",
+    "artist": "Mastertongapollo",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Wat_Pho"
+  },
+  "3-4": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Bangkok_-_Jatujak_Market_02.JPG/960px-Bangkok_-_Jatujak_Market_02.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Bangkok_-_Jatujak_Market_02.JPG",
+    "artist": "Azreey",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://en.wikipedia.org/wiki/Chatuchak_Weekend_Market"
+  },
+  "3-5": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Aerial_view_of_Lumphini_Park.jpg/960px-Aerial_view_of_Lumphini_Park.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Lumphini_Park.jpg",
+    "artist": "Terence Ong",
+    "license": "CC BY 2.5",
+    "license_url": "https://creativecommons.org/licenses/by/2.5",
+    "page": "https://en.wikipedia.org/wiki/Lumphini_Park"
+  },
+  "4-1": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Ngu_hanh_son_toan_canh.jpg/960px-Ngu_hanh_son_toan_canh.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ngu_hanh_son_toan_canh.jpg",
+    "artist": "Viethavvh at vi.wikipedia",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://en.wikipedia.org/wiki/Ng%C5%A9_H%C3%A0nh_S%C6%A1n"
+  },
+  "4-3": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/C%E1%BA%A7u_R%E1%BB%93ng.jpg/960px-C%E1%BA%A7u_R%E1%BB%93ng.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:C%E1%BA%A7u_R%E1%BB%93ng.jpg",
+    "artist": "Bùi Thụy Đào Nguyên",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://en.wikipedia.org/wiki/Dragon_Bridge_%28Da_Nang%29"
+  },
+  "4-4": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Ecole_Francaise_dExtreme_Orient_Section_des_Antiquites_Chames_en_Tourane..jpg/960px-Ecole_Francaise_dExtreme_Orient_Section_des_Antiquites_Chames_en_Tourane..jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ecole_Francaise_dExtreme_Orient_Section_des_Antiquites_Chames_en_Tourane..jpg",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://en.wikipedia.org/wiki/Museum_of_Cham_Sculpture"
+  },
+  "5-0": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Supertree_Grove%2C_Gardens_by_the_Bay%2C_Singapore_-_20120712-02.jpg/960px-Supertree_Grove%2C_Gardens_by_the_Bay%2C_Singapore_-_20120712-02.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Supertree_Grove%2C_Gardens_by_the_Bay%2C_Singapore_-_20120712-02.jpg",
+    "artist": "Shiny Things.",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://en.wikipedia.org/wiki/Gardens_by_the_Bay"
+  },
+  "5-1": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Singapore_Merlion_BCT.jpg/960px-Singapore_Merlion_BCT.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Singapore_Merlion_BCT.jpg",
+    "artist": "Bjørn Christian Tørrissen",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://en.wikipedia.org/wiki/Merlion_Park"
+  },
+  "5-2": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Aerial_perspective_of_Singapore%27s_Chinatown.jpg/960px-Aerial_perspective_of_Singapore%27s_Chinatown.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Aerial_perspective_of_Singapore%27s_Chinatown.jpg",
+    "artist": "Bob Tan",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Chinatown%2C_Singapore"
+  },
+  "5-3": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Symphony_Lake%2C_Singapore_Botanic_Gardens_-_20041025.jpg/960px-Symphony_Lake%2C_Singapore_Botanic_Gardens_-_20041025.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Symphony_Lake%2C_Singapore_Botanic_Gardens_-_20041025.jpg",
+    "artist": "Velela",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://en.wikipedia.org/wiki/Singapore_Botanic_Gardens"
+  },
+  "5-4": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/1_sentosa_aerial_2016.jpg/960px-1_sentosa_aerial_2016.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:1_sentosa_aerial_2016.jpg",
+    "artist": "Chensiyuan",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Sentosa"
+  },
+  "5-5": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Little_India_%284048444495%29.jpg/960px-Little_India_%284048444495%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Little_India_%284048444495%29.jpg",
+    "artist": "KimonBerlin",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://en.wikipedia.org/wiki/Little_India%2C_Singapore"
+  },
+  "6-0": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Petronas_Towers_Logo.svg/960px-Petronas_Towers_Logo.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Petronas_Towers_Logo.svg",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://en.wikipedia.org/wiki/Petronas_Towers"
+  },
+  "6-1": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Dataran_Merdeka_2.jpg/960px-Dataran_Merdeka_2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Dataran_Merdeka_2.jpg",
+    "artist": "Haakon S. Krohn",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://en.wikipedia.org/wiki/Independence_Square_%28Kuala_Lumpur%29"
+  },
+  "6-2": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Batu_Caves_stairs_2022-05.jpg/960px-Batu_Caves_stairs_2022-05.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Batu_Caves_stairs_2022-05.jpg",
+    "artist": "Chainwit.",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Batu_Caves"
+  },
+  "6-3": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Kuala_Lumpur_Tower_20250822_%281%29.jpg/960px-Kuala_Lumpur_Tower_20250822_%281%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kuala_Lumpur_Tower_20250822_%281%29.jpg",
+    "artist": "DvTor8303",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://en.wikipedia.org/wiki/Kuala_Lumpur_Tower"
+  },
+  "6-4": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Kuala_Lumpur._Jalan_Petaling._2019-12-07_15-24-49.jpg/960px-Kuala_Lumpur._Jalan_Petaling._2019-12-07_15-24-49.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kuala_Lumpur._Jalan_Petaling._2019-12-07_15-24-49.jpg",
+    "artist": "Shesmax",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Petaling_Street"
+  },
+  "6-5": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Kuala-Lumpur-Bird-Park-2012.JPG/960px-Kuala-Lumpur-Bird-Park-2012.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Kuala-Lumpur-Bird-Park-2012.JPG",
+    "artist": "Bjørn Christian Tørrissen",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://en.wikipedia.org/wiki/Kuala_Lumpur_Bird_Park"
+  },
+  "7-0": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Baluartillo_de_San_Jos%C3%A9%2C_Manila%2C_Filipinas%2C_2023-08-26%2C_DD_41.jpg/960px-Baluartillo_de_San_Jos%C3%A9%2C_Manila%2C_Filipinas%2C_2023-08-26%2C_DD_41.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Baluartillo_de_San_Jos%C3%A9%2C_Manila%2C_Filipinas%2C_2023-08-26%2C_DD_41.jpg",
+    "artist": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Intramuros"
+  },
+  "7-1": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Rizal_Monument_%28Manila%2C_2024%29.jpg/960px-Rizal_Monument_%28Manila%2C_2024%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Rizal_Monument_%28Manila%2C_2024%29.jpg",
+    "artist": "Ernest Malsin",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://en.wikipedia.org/wiki/Rizal_Park"
+  },
+  "7-2": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Seal_of_the_National_Museum_of_the_Philippines.png/960px-Seal_of_the_National_Museum_of_the_Philippines.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Seal_of_the_National_Museum_of_the_Philippines.png",
+    "artist": "National Museum of the Philippines",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://en.wikipedia.org/wiki/National_Museum_of_the_Philippines"
+  },
+  "7-3": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Fort_Santiago%2C_Intramuros.JPG/960px-Fort_Santiago%2C_Intramuros.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Fort_Santiago%2C_Intramuros.JPG",
+    "artist": "Elmer B. Domingo",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://en.wikipedia.org/wiki/Fort_Santiago"
+  },
+  "7-4": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/San_Agustin_Church%2C_Intramuros%2C_Manila_City.jpg/960px-San_Agustin_Church%2C_Intramuros%2C_Manila_City.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:San_Agustin_Church%2C_Intramuros%2C_Manila_City.jpg",
+    "artist": "Johngaje92",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/San_Agustin_Church_%28Manila%29"
+  },
+  "7-5": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Earth_from_Space_Manila_Bay%2C_Manila%2C_The_Philippines_%2829657831394%29.jpg/960px-Earth_from_Space_Manila_Bay%2C_Manila%2C_The_Philippines_%2829657831394%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Earth_from_Space_Manila_Bay%2C_Manila%2C_The_Philippines_%2829657831394%29.jpg",
+    "artist": "Pierre Markuse from Hamm, Germany",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://en.wikipedia.org/wiki/Manila_Bay"
+  },
+  "8-0": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Ubud_%2849818456887%29.jpg/960px-Ubud_%2849818456887%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ubud_%2849818456887%29.jpg",
+    "artist": "Jorge Franganillo",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://en.wikipedia.org/wiki/Ubud"
+  },
+  "8-1": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/TanahLot_2014.JPG/960px-TanahLot_2014.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:TanahLot_2014.JPG",
+    "artist": "Grayswoodsurrey",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Tanah_Lot"
+  },
+  "8-2": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Pura_Luhur_Uluwatu_2017-08-17_%2834%29.jpg/960px-Pura_Luhur_Uluwatu_2017-08-17_%2834%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pura_Luhur_Uluwatu_2017-08-17_%2834%29.jpg",
+    "artist": "Paskuu",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Uluwatu_Temple"
+  },
+  "8-3": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Monkey_Forest.jpg/960px-Monkey_Forest.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Monkey_Forest.jpg",
+    "artist": "Merbabu",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://en.wikipedia.org/wiki/Ubud_Monkey_Forest"
+  },
+  "8-4": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Indonesia_Gianyar_Tegallalang_district_location_map.svg/960px-Indonesia_Gianyar_Tegallalang_district_location_map.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Indonesia_Gianyar_Tegallalang_district_location_map.svg",
+    "artist": "Joseagush",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Tegallalang"
+  },
+  "8-5": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Bali_-_bathing_%28Melukat%29_at_Pura_Tirta_Empul_%282025%29_-_img_07.jpg/960px-Bali_-_bathing_%28Melukat%29_at_Pura_Tirta_Empul_%282025%29_-_img_07.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bali_-_bathing_%28Melukat%29_at_Pura_Tirta_Empul_%282025%29_-_img_07.jpg",
+    "artist": "Chainwit.",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://en.wikipedia.org/wiki/Tirta_Empul"
+  },
+  "9-0": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/High_West_and_Victoria_Peak_from_Victoria_Gap_%28crop1%29.jpg/960px-High_West_and_Victoria_Peak_from_Victoria_Gap_%28crop1%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:High_West_and_Victoria_Peak_from_Victoria_Gap_%28crop1%29.jpg",
+    "artist": "Daniel Case",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://en.wikipedia.org/wiki/Victoria_Peak"
+  },
+  "9-1": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/1957_map_of_Victoria_Harbour_by_the_British_War_Office.jpg/960px-1957_map_of_Victoria_Harbour_by_the_British_War_Office.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:1957_map_of_Victoria_Harbour_by_the_British_War_Office.jpg",
+    "artist": "War Office",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://en.wikipedia.org/wiki/Victoria_Harbour"
+  },
+  "9-2": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Ngong_Ping_2009.jpg/960px-Ngong_Ping_2009.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ngong_Ping_2009.jpg",
+    "artist": "Fitri Agung aka fitri.agung on Flickr.",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://en.wikipedia.org/wiki/Ngong_Ping"
+  },
+  "9-3": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Avenue_of_Stars_201901.jpg/960px-Avenue_of_Stars_201901.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Avenue_of_Stars_201901.jpg",
+    "artist": "Wpcpey",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Avenue_of_Stars%2C_Hong_Kong"
+  },
+  "9-4": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/HongKongMuseumOfHistory.png/960px-HongKongMuseumOfHistory.png",
+    "source": "https://commons.wikimedia.org/wiki/File:HongKongMuseumOfHistory.png",
+    "artist": "No machine-readable author provided. Alanmak~commonswiki assumed (based on copyright claims).",
+    "license": "CC BY 2.5",
+    "license_url": "https://creativecommons.org/licenses/by/2.5",
+    "page": "https://en.wikipedia.org/wiki/Hong_Kong_Museum_of_History"
+  },
+  "9-5": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Stanley_Peninsula.jpg/960px-Stanley_Peninsula.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Stanley_Peninsula.jpg",
+    "artist": "",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://en.wikipedia.org/wiki/Stanley%2C_Hong_Kong"
+  },
+  "10-0": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Sydney_Opera_House_2026.jpg/960px-Sydney_Opera_House_2026.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_2026.jpg",
+    "artist": "BAVhah",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Sydney_Opera_House"
+  },
+  "10-1": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Sydney_Harbour_Bridge-16_October_2025.jpg/960px-Sydney_Harbour_Bridge-16_October_2025.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sydney_Harbour_Bridge-16_October_2025.jpg",
+    "artist": "Servite et contribuere",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://en.wikipedia.org/wiki/Sydney_Harbour_Bridge"
+  },
+  "10-2": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Bondi_from_above.jpg/960px-Bondi_from_above.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bondi_from_above.jpg",
+    "artist": "Nick Ang",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Bondi_Beach"
+  },
+  "10-3": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Gates_at_Royal_Botanic_Gardens_viewed_from_Art_Gallery_Road.jpg/960px-Gates_at_Royal_Botanic_Gardens_viewed_from_Art_Gallery_Road.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Gates_at_Royal_Botanic_Gardens_viewed_from_Art_Gallery_Road.jpg",
+    "artist": "Bidgee",
+    "license": "CC BY-SA 3.0 au",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/au/deed.en",
+    "page": "https://en.wikipedia.org/wiki/Royal_Botanic_Garden%2C_Sydney"
+  },
+  "10-4": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Sydney_%28AU%29%2C_The_Rocks_--_2019_--_2133.jpg/960px-Sydney_%28AU%29%2C_The_Rocks_--_2019_--_2133.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sydney_%28AU%29%2C_The_Rocks_--_2019_--_2133.jpg",
+    "artist": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/The_Rocks%2C_New_South_Wales"
+  },
+  "10-5": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Taronga_Zoo%2C_New_South_Wales_Australia.jpg/960px-Taronga_Zoo%2C_New_South_Wales_Australia.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Taronga_Zoo%2C_New_South_Wales_Australia.jpg",
+    "artist": "Coekon",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Taronga_Zoo"
+  },
+  "11-0": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Tour_Eiffel_Wikimedia_Commons_%28cropped%29.jpg/960px-Tour_Eiffel_Wikimedia_Commons_%28cropped%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tour_Eiffel_Wikimedia_Commons_%28cropped%29.jpg",
+    "artist": "Benh LIEU SONG",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://en.wikipedia.org/wiki/Eiffel_Tower"
+  },
+  "11-1": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Louvre_Museum_Wikimedia_Commons.jpg/960px-Louvre_Museum_Wikimedia_Commons.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Louvre_Museum_Wikimedia_Commons.jpg",
+    "artist": "Benh LIEU SONG (Flickr)",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://en.wikipedia.org/wiki/Louvre"
+  },
+  "11-2": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/View_from_Notre-Dame_de_Paris%2C_24_June_2014_004.jpg/960px-View_from_Notre-Dame_de_Paris%2C_24_June_2014_004.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:View_from_Notre-Dame_de_Paris%2C_24_June_2014_004.jpg",
+    "artist": "Navin75",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://en.wikipedia.org/wiki/Montmartre"
+  },
+  "11-3": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Mus%C3%A9e_d%27Orsay%2C_North-West_view%2C_Paris_7e_140402.jpg/960px-Mus%C3%A9e_d%27Orsay%2C_North-West_view%2C_Paris_7e_140402.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_d%27Orsay%2C_North-West_view%2C_Paris_7e_140402.jpg",
+    "artist": "DXR",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://en.wikipedia.org/wiki/Mus%C3%A9e_d%27Orsay"
+  },
+  "11-4": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Notre-Dame_de_Paris%2C_4_October_2017.jpg/960px-Notre-Dame_de_Paris%2C_4_October_2017.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Notre-Dame_de_Paris%2C_4_October_2017.jpg",
+    "artist": "Ali Sabbagh",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris"
+  },
+  "11-5": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/LuxembourgMontparnasse.JPG/960px-LuxembourgMontparnasse.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:LuxembourgMontparnasse.JPG",
+    "artist": "Kirua",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://en.wikipedia.org/wiki/Jardin_du_Luxembourg"
+  },
+  "12-0": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/British_Museum_from_NE_2.JPG/960px-British_Museum_from_NE_2.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:British_Museum_from_NE_2.JPG",
+    "artist": "Ham",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://en.wikipedia.org/wiki/British_Museum"
+  },
+  "12-1": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Westminster_Abbey%2C_Westminster.jpg/960px-Westminster_Abbey%2C_Westminster.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Westminster_Abbey%2C_Westminster.jpg",
+    "artist": "Antiquary",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://en.wikipedia.org/wiki/Westminster_Abbey"
+  },
+  "12-2": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Tower_Bridge_at_Dawn.jpg/960px-Tower_Bridge_at_Dawn.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_at_Dawn.jpg",
+    "artist": "Fuzzypiggy",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://en.wikipedia.org/wiki/Tower_Bridge"
+  },
+  "12-3": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Buckingham_Palace_London_Morning_2020_01_%28cropped%29.jpg/960px-Buckingham_Palace_London_Morning_2020_01_%28cropped%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Buckingham_Palace_London_Morning_2020_01_%28cropped%29.jpg",
+    "artist": "Julian Herzog (Website)",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://en.wikipedia.org/wiki/Buckingham_Palace"
+  },
+  "12-4": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/London-Eye-2009.JPG/960px-London-Eye-2009.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:London-Eye-2009.JPG",
+    "artist": "Khamtran",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://en.wikipedia.org/wiki/London_Eye"
+  },
+  "12-5": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Hyde_Park_London_from_the_air.jpg/960px-Hyde_Park_London_from_the_air.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hyde_Park_London_from_the_air.jpg",
+    "artist": "@LondonNPC #NationalParkCity",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://en.wikipedia.org/wiki/Hyde_Park%2C_London"
+  },
+  "13-0": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Griffith_observatory_2006.jpg/960px-Griffith_observatory_2006.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Griffith_observatory_2006.jpg",
+    "artist": "Matthew Field",
+    "license": "CC BY 2.5",
+    "license_url": "https://creativecommons.org/licenses/by/2.5",
+    "page": "https://en.wikipedia.org/wiki/Griffith_Observatory"
+  },
+  "13-1": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Santa_Monica_State_Beach.jpg/960px-Santa_Monica_State_Beach.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Santa_Monica_State_Beach.jpg",
+    "artist": "Andrija12345678",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Santa_Monica_State_Beach"
+  },
+  "13-2": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Getty_new_logo.png/960px-Getty_new_logo.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Getty_new_logo.png",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://en.wikipedia.org/wiki/Getty_Center"
+  },
+  "13-3": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Walk_of_Fame%2C_Hollywood_%2820986072759%29.jpg/960px-Walk_of_Fame%2C_Hollywood_%2820986072759%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Walk_of_Fame%2C_Hollywood_%2820986072759%29.jpg",
+    "artist": "Fabio Achilli from Milano, Italy",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://en.wikipedia.org/wiki/Hollywood_Walk_of_Fame"
+  },
+  "13-4": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Nighttime_view_of_the_Broad_in_LA%2C_corner_dllu.jpg/960px-Nighttime_view_of_the_Broad_in_LA%2C_corner_dllu.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Nighttime_view_of_the_Broad_in_LA%2C_corner_dllu.jpg",
+    "artist": "Dllu",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/The_Broad"
+  },
+  "13-5": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Ocean_Front_Walk%2C_Venice_LA.jpg/960px-Ocean_Front_Walk%2C_Venice_LA.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ocean_Front_Walk%2C_Venice_LA.jpg",
+    "artist": "DanielMichaelPerry",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://en.wikipedia.org/wiki/Venice%2C_Los_Angeles"
+  },
+  "14-0": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Stanley_Park_Labeled_Aerial_Map.png/960px-Stanley_Park_Labeled_Aerial_Map.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Stanley_Park_Labeled_Aerial_Map.png",
+    "artist": "The original uploader was Soggybread at English Wikipedia.",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://en.wikipedia.org/wiki/Stanley_Park"
+  },
+  "14-1": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Granville_Island_view_from_Granville_Bridge_in_2010.jpg/960px-Granville_Island_view_from_Granville_Bridge_in_2010.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Granville_Island_view_from_Granville_Bridge_in_2010.jpg",
+    "artist": "Joe Mabel",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://en.wikipedia.org/wiki/Granville_Island"
+  },
+  "14-2": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Vancouver_2018-20180422-2108_%2842138196834%29.jpg/960px-Vancouver_2018-20180422-2108_%2842138196834%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Vancouver_2018-20180422-2108_%2842138196834%29.jpg",
+    "artist": "Lee Coursey from Decatur, GA",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://en.wikipedia.org/wiki/Gastown"
+  },
+  "14-3": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Capilano_Suspension_Bridge%2C_Vancouver%2C_Canada_%28July_2016%29_1.jpg/960px-Capilano_Suspension_Bridge%2C_Vancouver%2C_Canada_%28July_2016%29_1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Capilano_Suspension_Bridge%2C_Vancouver%2C_Canada_%28July_2016%29_1.jpg",
+    "artist": "Markus Säynevirta",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Capilano_Suspension_Bridge"
+  },
+  "14-4": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Canada_Place_Landing.jpg/960px-Canada_Place_Landing.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Canada_Place_Landing.jpg",
+    "artist": "Nicolas Untz",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://en.wikipedia.org/wiki/Canada_Place"
+  },
+  "14-5": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Queen_Elizabeth_Park.jpg/960px-Queen_Elizabeth_Park.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Queen_Elizabeth_Park.jpg",
+    "artist": "Craig Nagy from Vancouver, Canada",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://en.wikipedia.org/wiki/Queen_Elizabeth_Park%2C_British_Columbia"
+  },
+  "15-0": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Pyramids_of_the_Giza_Necropolis.jpg/960px-Pyramids_of_the_Giza_Necropolis.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pyramids_of_the_Giza_Necropolis.jpg",
+    "artist": "KennyOMG",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Giza_pyramid_complex"
+  },
+  "15-1": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/1897_bis_1902_wurde_das_%C3%84gyptische_Museum_in_Kairo_gebaut._04.jpg/960px-1897_bis_1902_wurde_das_%C3%84gyptische_Museum_in_Kairo_gebaut._04.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:1897_bis_1902_wurde_das_%C3%84gyptische_Museum_in_Kairo_gebaut._04.jpg",
+    "artist": "Holger Uwe Schmitt",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Egyptian_Museum"
+  },
+  "15-2": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/%D8%AE%D8%A7%D9%86_%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D9%84%D9%8A_1.jpg/960px-%D8%AE%D8%A7%D9%86_%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D9%84%D9%8A_1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%D8%AE%D8%A7%D9%86_%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D9%84%D9%8A_1.jpg",
+    "artist": "Heba otefy",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Khan_el-Khalili"
+  },
+  "15-3": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Flickr_-_HuTect_ShOts_-_Citadel_of_Salah_El.Din_and_Masjid_Muhammad_Ali_%D9%82%D9%84%D8%B9%D8%A9_%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D8%A3%D9%8A%D9%88%D8%A8%D9%8A_%D9%88%D9%85%D8%B3%D8%AC%D8%AF_%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D9%84%D9%8A_-_Cairo_-_Egypt_-_17_04_2010_%284%29.jpg/960px-thumbnail.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_HuTect_ShOts_-_Citadel_of_Salah_El.Din_and_Masjid_Muhammad_Ali_%D9%82%D9%84%D8%B9%D8%A9_%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D8%A3%D9%8A%D9%88%D8%A8%D9%8A_%D9%88%D9%85%D8%B3%D8%AC%D8%AF_%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D9%84%D9%8A_-_Cairo_-_Egypt_-_17_04_2010_%284%29.jpg",
+    "artist": "Ahmed Al.Badawy from Cairo, Egypt",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://en.wikipedia.org/wiki/Cairo_Citadel"
+  },
+  "15-4": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/%D8%AC%D8%A7%D9%85%D8%B9_%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D9%84%D9%8A.JPG/960px-%D8%AC%D8%A7%D9%85%D8%B9_%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D9%84%D9%8A.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:%D8%AC%D8%A7%D9%85%D8%B9_%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D9%84%D9%8A.JPG",
+    "artist": "Ahmed Ragheb 97",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://en.wikipedia.org/wiki/Muhammad_Ali_Mosque"
+  },
+  "15-5": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Kairo_Hanging_Church_BW_1.jpg/960px-Kairo_Hanging_Church_BW_1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kairo_Hanging_Church_BW_1.jpg",
+    "artist": "Berthold Werner",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://en.wikipedia.org/wiki/Coptic_Cairo"
+  },
+  "16-0": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Table_Mountain_DanieVDM.jpg/960px-Table_Mountain_DanieVDM.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Table_Mountain_DanieVDM.jpg",
+    "artist": "Danie van der Merwe from Cape Town, South Africa",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://en.wikipedia.org/wiki/Table_Mountain"
+  },
+  "16-1": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Signal_Hill_and_Ferris_wheel_from_Victoria_Wharf_balcony%2C_Cape_Town.jpg/960px-Signal_Hill_and_Ferris_wheel_from_Victoria_Wharf_balcony%2C_Cape_Town.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Signal_Hill_and_Ferris_wheel_from_Victoria_Wharf_balcony%2C_Cape_Town.jpg",
+    "artist": "Daniel Case",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://en.wikipedia.org/wiki/V%26A_Waterfront"
+  },
+  "16-2": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Rt_dobre_nade%2C_najjugozapadnija_to%C4%8Dka_afri%C4%8Dkog_kontinenta.jpg/960px-Rt_dobre_nade%2C_najjugozapadnija_to%C4%8Dka_afri%C4%8Dkog_kontinenta.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Rt_dobre_nade%2C_najjugozapadnija_to%C4%8Dka_afri%C4%8Dkog_kontinenta.jpg",
+    "artist": "August Dominus",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://en.wikipedia.org/wiki/Cape_of_Good_Hope"
+  },
+  "16-3": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Kirstenbosch_National_Botanical_Garden_2024_7th_batch_09.jpg/960px-Kirstenbosch_National_Botanical_Garden_2024_7th_batch_09.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kirstenbosch_National_Botanical_Garden_2024_7th_batch_09.jpg",
+    "artist": "Discott",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Kirstenbosch_National_Botanical_Garden"
+  },
+  "16-4": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Boe-Kaap.jpg/960px-Boe-Kaap.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Boe-Kaap.jpg",
+    "artist": "SkyPixels",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Bo-Kaap"
+  },
+  "16-5": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Robben_Island_-_Cape_Town%2C_South_Africa_%283883849594%29.jpg/960px-Robben_Island_-_Cape_Town%2C_South_Africa_%283883849594%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Robben_Island_-_Cape_Town%2C_South_Africa_%283883849594%29.jpg",
+    "artist": "South African Tourism from South Africa",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://en.wikipedia.org/wiki/Robben_Island"
+  },
+  "17-0": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Heiligenstein_Sankt_Sigismund_20110320.jpg/960px-Heiligenstein_Sankt_Sigismund_20110320.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Heiligenstein_Sankt_Sigismund_20110320.jpg",
+    "artist": "Rudolf Stricker",
+    "license": "Attribution",
+    "license_url": "",
+    "page": "https://en.wikipedia.org/wiki/R%C3%B6merberg"
+  },
+  "17-1": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b0/W%C3%BCrzburg_L%C3%B6wenbr%C3%BCcke.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:W%C3%BCrzburg_L%C3%B6wenbr%C3%BCcke.jpg",
+    "artist": "Roland Bergmann Dipl. Ing. (FH) Architekt",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://en.wikipedia.org/wiki/Main_%28river%29"
+  },
+  "17-2": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/St%C3%A4del-Museum.svg/960px-St%C3%A4del-Museum.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:St%C3%A4del-Museum.svg",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://en.wikipedia.org/wiki/St%C3%A4del"
+  },
+  "17-3": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Frankfurt_Am_Main-St_Bartholomaeus-Ansicht_vom_Nextower-20110812.jpg/960px-Frankfurt_Am_Main-St_Bartholomaeus-Ansicht_vom_Nextower-20110812.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Frankfurt_Am_Main-St_Bartholomaeus-Ansicht_vom_Nextower-20110812.jpg",
+    "artist": "Mylius",
+    "license": "GFDL 1.2",
+    "license_url": "https://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+    "page": "https://en.wikipedia.org/wiki/Frankfurt_Cathedral"
+  },
+  "17-4": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Maintower_Frankfurt.jpg/960px-Maintower_Frankfurt.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Maintower_Frankfurt.jpg",
+    "artist": "Thomas Wolf, www.foto-tw.de",
+    "license": "CC BY-SA 3.0 de",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "page": "https://en.wikipedia.org/wiki/Main_Tower"
+  },
+  "17-5": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Eingang_Palmengarten_Frankfurt.JPG/960px-Eingang_Palmengarten_Frankfurt.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Eingang_Palmengarten_Frankfurt.JPG",
+    "artist": "Anna16",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://en.wikipedia.org/wiki/Palmengarten"
+  },
+  "18-0": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Colosseo_2020.jpg/960px-Colosseo_2020.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg",
+    "artist": "FeaturedPics",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Colosseum"
+  },
+  "18-1": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Foro_Romano_Musei_Capitolini_Roma.jpg/960px-Foro_Romano_Musei_Capitolini_Roma.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Foro_Romano_Musei_Capitolini_Roma.jpg",
+    "artist": "This Photo was taken by Wolfgang Moroder.  \n\nFeel free to use my photos, but please mention me as the author and send me a  message. \n\n\n\nThis image is not in the public domain. Please respect the copyright protection. It may only be used according to the rules mentioned here. This specifically excludes use in social media, if applicable terms of the licenses listed here are not appropriate.\n\n\n\nPlease do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://en.wikipedia.org/wiki/Roman_Forum"
+  },
+  "18-2": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Trevi_Fountain_-_Roma.jpg/960px-Trevi_Fountain_-_Roma.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Trevi_Fountain_-_Roma.jpg",
+    "artist": "NikonZ7II",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Trevi_Fountain"
+  },
+  "18-3": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Pantheon_%28Rome%29_-_Right_side_and_front.jpg/960px-Pantheon_%28Rome%29_-_Right_side_and_front.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pantheon_%28Rome%29_-_Right_side_and_front.jpg",
+    "artist": "NikonZ7II",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Pantheon%2C_Rome"
+  },
+  "18-4": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Piazza_di_Spagna_%28Rome%29_0004.jpg/960px-Piazza_di_Spagna_%28Rome%29_0004.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Piazza_di_Spagna_%28Rome%29_0004.jpg",
+    "artist": "Arnaud 25",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://en.wikipedia.org/wiki/Spanish_Steps"
+  },
+  "18-5": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Piazza_Navona_%28Rome%29_at_night.jpg/960px-Piazza_Navona_%28Rome%29_at_night.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Piazza_Navona_%28Rome%29_at_night.jpg",
+    "artist": "NikonZ7II",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Piazza_Navona"
+  },
+  "19-0": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Museo_del_Prado_2016_%2825185969599%29.jpg/960px-Museo_del_Prado_2016_%2825185969599%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Museo_del_Prado_2016_%2825185969599%29.jpg",
+    "artist": "Emilio J. Rodríguez Posada",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://en.wikipedia.org/wiki/Museo_del_Prado"
+  },
+  "19-1": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/MADRID_051116_MXALX_041.jpg/960px-MADRID_051116_MXALX_041.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:MADRID_051116_MXALX_041.jpg",
+    "artist": "Max Alexander / PromoMadrid",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://en.wikipedia.org/wiki/Parque_del_Buen_Retiro"
+  },
+  "19-2": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Palacio_Real_de_Madrid_Julio_2016_%28cropped%29.jpg/960px-Palacio_Real_de_Madrid_Julio_2016_%28cropped%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Palacio_Real_de_Madrid_Julio_2016_%28cropped%29.jpg",
+    "artist": "Tim Adams",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Royal_Palace_of_Madrid"
+  },
+  "19-3": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/2026-09-03_-_Puerta_del_Sol_in_Madrid_Spain.jpg/960px-2026-09-03_-_Puerta_del_Sol_in_Madrid_Spain.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:2026-09-03_-_Puerta_del_Sol_in_Madrid_Spain.jpg",
+    "artist": "Matt Joseph",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Puerta_del_Sol"
+  },
+  "19-4": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Madrid_Plaza_Mayor_%2848733706273%29.jpg/960px-Madrid_Plaza_Mayor_%2848733706273%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Madrid_Plaza_Mayor_%2848733706273%29.jpg",
+    "artist": "Jorge Franganillo",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://en.wikipedia.org/wiki/Plaza_Mayor%2C_Madrid"
+  },
+  "19-5": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Palacio_de_Cristal%2C_Retiro%2C_Madrid.jpg/960px-Palacio_de_Cristal%2C_Retiro%2C_Madrid.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Palacio_de_Cristal%2C_Retiro%2C_Madrid.jpg",
+    "artist": "vpogarcia",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://en.wikipedia.org/wiki/Palacio_de_Cristal_del_Retiro"
+  },
+  "20-0": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Imagen_de_los_canales_conc%C3%A9ntricos_en_%C3%81msterdam.png/960px-Imagen_de_los_canales_conc%C3%A9ntricos_en_%C3%81msterdam.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Imagen_de_los_canales_conc%C3%A9ntricos_en_%C3%81msterdam.png",
+    "artist": "Andrés Barrios",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Canals_of_Amsterdam"
+  },
+  "20-1": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/South_facade_of_the_Rijksmuseum_Amsterdam_%28DSCF0528%29.jpg/960px-South_facade_of_the_Rijksmuseum_Amsterdam_%28DSCF0528%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:South_facade_of_the_Rijksmuseum_Amsterdam_%28DSCF0528%29.jpg",
+    "artist": "Trougnouf (Benoit Brummer)",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://en.wikipedia.org/wiki/Rijksmuseum"
+  },
+  "20-2": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Logo_-_Van_Gogh_Museum.png/960px-Logo_-_Van_Gogh_Museum.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Logo_-_Van_Gogh_Museum.png",
+    "artist": "Koeweiden Postma[1]",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://en.wikipedia.org/wiki/Van_Gogh_Museum"
+  },
+  "20-3": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Amsterdam_%28NL%29%2C_Anne-Frank-Huis_--_2015_--_7185.jpg/960px-Amsterdam_%28NL%29%2C_Anne-Frank-Huis_--_2015_--_7185.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Amsterdam_%28NL%29%2C_Anne-Frank-Huis_--_2015_--_7185.jpg",
+    "artist": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Anne_Frank_House"
+  },
+  "20-4": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Dam_Square_2026.jpg/960px-Dam_Square_2026.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Dam_Square_2026.jpg",
+    "artist": "Deerpeter",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Dam_Square"
+  },
+  "20-5": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Amsterdam%2C_Vondelpark%2C_at_the_pond-2.jpg/960px-Amsterdam%2C_Vondelpark%2C_at_the_pond-2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Amsterdam%2C_Vondelpark%2C_at_the_pond-2.jpg",
+    "artist": "Dguendel",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://en.wikipedia.org/wiki/Vondelpark"
+  },
+  "21-0": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Pfannenstiel_-_Z%C3%BCrichsee_-_Sihltal_-_Albis_Baldern_IMG_5316.jpg/960px-Pfannenstiel_-_Z%C3%BCrichsee_-_Sihltal_-_Albis_Baldern_IMG_5316.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pfannenstiel_-_Z%C3%BCrichsee_-_Sihltal_-_Albis_Baldern_IMG_5316.jpg",
+    "artist": "Roland zh",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://en.wikipedia.org/wiki/Lake_Zurich"
+  },
+  "21-1": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Karte_Z%C3%BCrcher_Stadtkreis_1.png/960px-Karte_Z%C3%BCrcher_Stadtkreis_1.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Karte_Z%C3%BCrcher_Stadtkreis_1.png",
+    "artist": "Tschubby",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://en.wikipedia.org/wiki/Altstadt_%28Zurich%29"
+  },
+  "21-2": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/K%C3%A4ferberg_-_Lindenhof_-_Schipfe_-_Limmat_-_Sicht_vom_Grossm%C3%BCnster_Karlsturm_IMG_6425.JPG/960px-K%C3%A4ferberg_-_Lindenhof_-_Schipfe_-_Limmat_-_Sicht_vom_Grossm%C3%BCnster_Karlsturm_IMG_6425.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:K%C3%A4ferberg_-_Lindenhof_-_Schipfe_-_Limmat_-_Sicht_vom_Grossm%C3%BCnster_Karlsturm_IMG_6425.JPG",
+    "artist": "Roland zh",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://en.wikipedia.org/wiki/Lindenhof_hill"
+  },
+  "21-3": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Grossm%C3%BCnster_-_M%C3%BCnsterhof_2014-05-23_12-08-43.JPG/960px-Grossm%C3%BCnster_-_M%C3%BCnsterhof_2014-05-23_12-08-43.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Grossm%C3%BCnster_-_M%C3%BCnsterhof_2014-05-23_12-08-43.JPG",
+    "artist": "Roland zh",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://en.wikipedia.org/wiki/Grossm%C3%BCnster"
+  },
+  "21-4": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Z%C3%BCrich_Switzerland-M%C3%BCnsterbr%C3%BCcke-and-Fraum%C3%BCnster-01_%28cropped%29.jpg/960px-Z%C3%BCrich_Switzerland-M%C3%BCnsterbr%C3%BCcke-and-Fraum%C3%BCnster-01_%28cropped%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Z%C3%BCrich_Switzerland-M%C3%BCnsterbr%C3%BCcke-and-Fraum%C3%BCnster-01_%28cropped%29.jpg",
+    "artist": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://en.wikipedia.org/wiki/Fraum%C3%BCnster"
+  },
+  "21-5": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Kunsthaus_Z%C3%BCrich_2011-08-06_17-33-46.jpg/960px-Kunsthaus_Z%C3%BCrich_2011-08-06_17-33-46.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kunsthaus_Z%C3%BCrich_2011-08-06_17-33-46.jpg",
+    "artist": "Roland zh",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://en.wikipedia.org/wiki/Kunsthaus_Z%C3%BCrich"
+  },
+  "22-0": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Wien_-_Schloss_Sch%C3%B6nbrunn.JPG/960px-Wien_-_Schloss_Sch%C3%B6nbrunn.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Wien_-_Schloss_Sch%C3%B6nbrunn.JPG",
+    "artist": "C.Stadler/Bwag",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Sch%C3%B6nbrunn_Palace"
+  },
+  "22-1": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Wien_-_Stephansdom_%281%29.JPG/960px-Wien_-_Stephansdom_%281%29.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Wien_-_Stephansdom_%281%29.JPG",
+    "artist": "C.Stadler/Bwag",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/St._Stephen%27s_Cathedral%2C_Vienna"
+  },
+  "22-2": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Palacio_Belvedere%2C_Viena%2C_Austria%2C_2020-02-01%2C_DD_93-95_HDR.jpg/960px-Palacio_Belvedere%2C_Viena%2C_Austria%2C_2020-02-01%2C_DD_93-95_HDR.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Palacio_Belvedere%2C_Viena%2C_Austria%2C_2020-02-01%2C_DD_93-95_HDR.jpg",
+    "artist": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Belvedere%2C_Vienna"
+  },
+  "22-3": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Wien_-_Neue_Hofburg.JPG/960px-Wien_-_Neue_Hofburg.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Wien_-_Neue_Hofburg.JPG",
+    "artist": "C.Stadler/Bwag",
+    "license": "CC BY-SA 3.0 at",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+    "page": "https://en.wikipedia.org/wiki/Hofburg"
+  },
+  "22-4": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Wiener_Staatsoper_Front.jpg/960px-Wiener_Staatsoper_Front.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Wiener_Staatsoper_Front.jpg",
+    "artist": "Wiener Staatsoper GmbH",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Vienna_State_Opera"
+  },
+  "22-5": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Wien_02_Prater_a.jpg/960px-Wien_02_Prater_a.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Wien_02_Prater_a.jpg",
+    "artist": "Gugerell",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://en.wikipedia.org/wiki/Prater"
+  },
+  "23-0": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Prague_07-2016_view_from_Lesser_Town_Tower_of_Charles_Bridge_img3.jpg/960px-Prague_07-2016_view_from_Lesser_Town_Tower_of_Charles_Bridge_img3.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Prague_07-2016_view_from_Lesser_Town_Tower_of_Charles_Bridge_img3.jpg",
+    "artist": "A.Savin",
+    "license": "FAL",
+    "license_url": "https://artlibre.org/licence/lal/en",
+    "page": "https://en.wikipedia.org/wiki/Charles_Bridge"
+  },
+  "23-1": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Karl%C5%AFv_most_Praha%2C_Star%C3%A9_M%C4%9Bsto_20170810_007.jpg/960px-Karl%C5%AFv_most_Praha%2C_Star%C3%A9_M%C4%9Bsto_20170810_007.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Karl%C5%AFv_most_Praha%2C_Star%C3%A9_M%C4%9Bsto_20170810_007.jpg",
+    "artist": "Tilman2007",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Prague_Castle"
+  },
+  "23-2": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Prague_07-2016_View_from_Old_Town_Hall_Tower_img3.jpg/960px-Prague_07-2016_View_from_Old_Town_Hall_Tower_img3.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Prague_07-2016_View_from_Old_Town_Hall_Tower_img3.jpg",
+    "artist": "A.Savin",
+    "license": "FAL",
+    "license_url": "https://artlibre.org/licence/lal/en",
+    "page": "https://en.wikipedia.org/wiki/Old_Town_Square"
+  },
+  "23-3": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/PragueCathedral03.jpg/960px-PragueCathedral03.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:PragueCathedral03.jpg",
+    "artist": "MathKnight   and Zachi Evenor",
+    "license": "CC BY 2.5",
+    "license_url": "https://creativecommons.org/licenses/by/2.5",
+    "page": "https://en.wikipedia.org/wiki/St._Vitus_Cathedral"
+  },
+  "23-4": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Tanzendes_Haus_2023.jpg/960px-Tanzendes_Haus_2023.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tanzendes_Haus_2023.jpg",
+    "artist": "Danny Alexander Lettkemann, Architekt",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Dancing_House"
+  },
+  "23-5": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Petrin_Praha.jpg/960px-Petrin_Praha.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Petrin_Praha.jpg",
+    "artist": "Ludek",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://en.wikipedia.org/wiki/Pet%C5%99%C3%ADn"
+  },
+  "24-0": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Sky_Tower%2C_Auckland_-_0206_%28cropped%29.jpg/960px-Sky_Tower%2C_Auckland_-_0206_%28cropped%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sky_Tower%2C_Auckland_-_0206_%28cropped%29.jpg",
+    "artist": "Jorge Royan",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://en.wikipedia.org/wiki/Sky_Tower_%28Auckland%29"
+  },
+  "24-1": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Auckland_War_Memorial_Museum_Front_View_2023.jpg/960px-Auckland_War_Memorial_Museum_Front_View_2023.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Auckland_War_Memorial_Museum_Front_View_2023.jpg",
+    "artist": "Iswzo",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Auckland_War_Memorial_Museum"
+  },
+  "24-2": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Waiheke_landsat_7_27_August_2002.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Waiheke_landsat_7_27_August_2002.JPG",
+    "artist": "NASA image created by Jesse Allen, using Landsat data provided by the United States Geological Survey.",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://en.wikipedia.org/wiki/Waiheke_Island"
+  },
+  "24-4": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/AAG_Clock_Tower_2013.jpg/960px-AAG_Clock_Tower_2013.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:AAG_Clock_Tower_2013.jpg",
+    "artist": "Amyaag",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://en.wikipedia.org/wiki/Auckland_Art_Gallery"
+  },
+  "24-5": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Viaduct_Basin_Auckland_01.jpg/960px-Viaduct_Basin_Auckland_01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Viaduct_Basin_Auckland_01.jpg",
+    "artist": "Ingolfson at English Wikipedia\n\n(Original text: Uploader.)",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://en.wikipedia.org/wiki/Viaduct_Harbour"
+  },
+  "25-0": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Tomb_of_Humayun%2C_Delhi.jpg/960px-Tomb_of_Humayun%2C_Delhi.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tomb_of_Humayun%2C_Delhi.jpg",
+    "artist": "Muhammad Mahdi Karim",
+    "license": "GFDL 1.2",
+    "license_url": "https://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+    "page": "https://en.wikipedia.org/wiki/Humayun%27s_tomb"
+  },
+  "25-1": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Qutb_Minar_2022.jpg/960px-Qutb_Minar_2022.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Qutb_Minar_2022.jpg",
+    "artist": "Wasir kasab",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://en.wikipedia.org/wiki/Qutb_Minar"
+  },
+  "25-2": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/India_Gate_front.jpg/960px-India_Gate_front.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:India_Gate_front.jpg",
+    "artist": "AKS.9955",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/India_Gate"
+  },
+  "25-3": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Delhi_fort.jpg/960px-Delhi_fort.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Delhi_fort.jpg",
+    "artist": "PerSona77",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://en.wikipedia.org/wiki/Red_Fort"
+  },
+  "25-4": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/LotusDelhi.jpg/960px-LotusDelhi.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:LotusDelhi.jpg",
+    "artist": "Vandelizer",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://en.wikipedia.org/wiki/Lotus_Temple"
+  },
+  "25-5": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Jama_Masjid_-_In_the_Noon.jpg/960px-Jama_Masjid_-_In_the_Noon.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Jama_Masjid_-_In_the_Noon.jpg",
+    "artist": "Bikashrd",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Jama_Masjid%2C_Delhi"
+  },
+  "26-0": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Hagia_Sophia_%28228968325%29.jpeg/960px-Hagia_Sophia_%28228968325%29.jpeg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_%28228968325%29.jpeg",
+    "artist": "Adli Wahid",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://en.wikipedia.org/wiki/Hagia_Sophia"
+  },
+  "26-1": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Topkap%C4%B1_-_01.jpg/960px-Topkap%C4%B1_-_01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Topkap%C4%B1_-_01.jpg",
+    "artist": "Carlos Delgado",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://en.wikipedia.org/wiki/Topkap%C4%B1_Palace"
+  },
+  "26-2": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Turkish_Strait_disambig.svg/960px-Turkish_Strait_disambig.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Turkish_Strait_disambig.svg",
+    "artist": "User:Interiot",
+    "license": "CC BY-SA 2.5",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+    "page": "https://en.wikipedia.org/wiki/Bosporus"
+  },
+  "26-3": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Istanbul_%2834223582516%29_%28cropped%29.jpg/960px-Istanbul_%2834223582516%29_%28cropped%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Istanbul_%2834223582516%29_%28cropped%29.jpg",
+    "artist": "Pedro Szekely from Los Angeles, USA",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://en.wikipedia.org/wiki/Blue_Mosque%2C_Istanbul"
+  },
+  "26-4": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Cisterna_Bas%C3%ADlica%2C_Estambul%2C_Turqu%C3%ADa%2C_2024-09-28%2C_DD_58-60_HDR.jpg/960px-Cisterna_Bas%C3%ADlica%2C_Estambul%2C_Turqu%C3%ADa%2C_2024-09-28%2C_DD_58-60_HDR.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cisterna_Bas%C3%ADlica%2C_Estambul%2C_Turqu%C3%ADa%2C_2024-09-28%2C_DD_58-60_HDR.jpg",
+    "artist": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Basilica_Cistern"
+  },
+  "26-5": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Istanbul_asv2021-11_img41_Grand_Bazaar.jpg/960px-Istanbul_asv2021-11_img41_Grand_Bazaar.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Istanbul_asv2021-11_img41_Grand_Bazaar.jpg",
+    "artist": "A.Savin",
+    "license": "FAL",
+    "license_url": "https://artlibre.org/licence/lal/en",
+    "page": "https://en.wikipedia.org/wiki/Grand_Bazaar%2C_Istanbul"
+  },
+  "27-0": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Burj_Khalifa_%28worlds_tallest_building%29_and_the_Dubai_skyline_%2825781049892%29.jpg/960px-Burj_Khalifa_%28worlds_tallest_building%29_and_the_Dubai_skyline_%2825781049892%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Burj_Khalifa_%28worlds_tallest_building%29_and_the_Dubai_skyline_%2825781049892%29.jpg",
+    "artist": "imran shahabuddin",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://en.wikipedia.org/wiki/Burj_Khalifa"
+  },
+  "27-2": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Beach_%40_Jumeirah_Beach_Residence_%40_Dubai_Marina_%2815852332215%29.jpg/960px-Beach_%40_Jumeirah_Beach_Residence_%40_Dubai_Marina_%2815852332215%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Beach_%40_Jumeirah_Beach_Residence_%40_Dubai_Marina_%2815852332215%29.jpg",
+    "artist": "Guilhem Vellut",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://en.wikipedia.org/wiki/Jumeirah_Beach"
+  },
+  "27-4": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Artificial_Archipelagos%2C_Dubai%2C_United_Arab_Emirates_ISS022-E-024940_lrg_%28cropped%29.jpg/960px-Artificial_Archipelagos%2C_Dubai%2C_United_Arab_Emirates_ISS022-E-024940_lrg_%28cropped%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Artificial_Archipelagos%2C_Dubai%2C_United_Arab_Emirates_ISS022-E-024940_lrg_%28cropped%29.jpg",
+    "artist": "Member of the Expedition 22 crew.",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://en.wikipedia.org/wiki/Palm_Jumeirah"
+  },
+  "27-5": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/The_view_of_Dubai_Creek.jpg/960px-The_view_of_Dubai_Creek.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_view_of_Dubai_Creek.jpg",
+    "artist": "Phil6007",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Dubai_Creek"
+  },
+  "28-0": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Torre_Bel%C3%A9m_April_2009-4a.jpg/960px-Torre_Bel%C3%A9m_April_2009-4a.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Torre_Bel%C3%A9m_April_2009-4a.jpg",
+    "artist": "Alvesgaspar",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://en.wikipedia.org/wiki/Bel%C3%A9m_Tower"
+  },
+  "28-1": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/1502_legte_K%C3%B6nig_Manuel_I._den_Grundstein_f%C3%BCr_das_Hieronymus_Kloster_in_Lissabon._06.jpg/960px-1502_legte_K%C3%B6nig_Manuel_I._den_Grundstein_f%C3%BCr_das_Hieronymus_Kloster_in_Lissabon._06.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:1502_legte_K%C3%B6nig_Manuel_I._den_Grundstein_f%C3%BCr_das_Hieronymus_Kloster_in_Lissabon._06.jpg",
+    "artist": "Holger Uwe Schmitt",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Jer%C3%B3nimos_Monastery"
+  },
+  "28-2": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Lisbon_alfalma.jpg/960px-Lisbon_alfalma.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lisbon_alfalma.jpg",
+    "artist": "Arne Müseler",
+    "license": "CC BY-SA 3.0 de",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "page": "https://en.wikipedia.org/wiki/Alfama"
+  },
+  "28-3": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/Castelo_Sao_Jorge_Lisboa_1.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Castelo_Sao_Jorge_Lisboa_1.JPG",
+    "artist": "",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://en.wikipedia.org/wiki/S%C3%A3o_Jorge_Castle"
+  },
+  "28-5": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Lisboa_June_2014-8a.jpg/960px-Lisboa_June_2014-8a.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lisboa_June_2014-8a.jpg",
+    "artist": "Alvesgaspar",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://en.wikipedia.org/wiki/Lisbon_Oceanarium"
+  },
+  "2-2": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/N_Seoul_Tower_complex_staircase.jpg/960px-N_Seoul_Tower_complex_staircase.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:N_Seoul_Tower_complex_staircase.jpg",
+    "artist": "Kanishk0001",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:N_Seoul_Tower_complex_staircase.jpg"
+  },
+  "4-0": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/My_Khe_Beach_Danang_Highrises.jpg/960px-My_Khe_Beach_Danang_Highrises.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:My_Khe_Beach_Danang_Highrises.jpg",
+    "artist": "Jpatokal",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:My_Khe_Beach_Danang_Highrises.jpg"
+  },
+  "4-2": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Son-Tra-Peninsula_Da-Nang_Vietnam_Statue-of-the-Bodhisattva-of-Mercy-01.jpg/960px-Son-Tra-Peninsula_Da-Nang_Vietnam_Statue-of-the-Bodhisattva-of-Mercy-01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Son-Tra-Peninsula_Da-Nang_Vietnam_Statue-of-the-Bodhisattva-of-Mercy-01.jpg",
+    "artist": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Son-Tra-Peninsula_Da-Nang_Vietnam_Statue-of-the-Bodhisattva-of-Mercy-01.jpg"
+  },
+  "4-5": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/H%E1%BB%99i_An%2C_Ancient_Town%2C_2020-01_CN-10.jpg/960px-H%E1%BB%99i_An%2C_Ancient_Town%2C_2020-01_CN-10.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:H%E1%BB%99i_An,_Ancient_Town,_2020-01_CN-10.jpg",
+    "artist": "Steffen Schmitz (more photos)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:H%E1%BB%99i_An,_Ancient_Town,_2020-01_CN-10.jpg"
+  },
+  "24-3": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Mount_Eden_crater_with_Auckland_CBD_and_Rangitoto_skyline.jpg/960px-Mount_Eden_crater_with_Auckland_CBD_and_Rangitoto_skyline.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mount_Eden_crater_with_Auckland_CBD_and_Rangitoto_skyline.jpg",
+    "artist": "Avenue",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mount_Eden_crater_with_Auckland_CBD_and_Rangitoto_skyline.jpg"
+  },
+  "27-1": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Camello_y_campamento%2C_Al_Bastakiya%2C_Dubai%2C_2009-11-23%2C_DD_8878.jpg/960px-Camello_y_campamento%2C_Al_Bastakiya%2C_Dubai%2C_2009-11-23%2C_DD_8878.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Camello_y_campamento,_Al_Bastakiya,_Dubai,_2009-11-23,_DD_8878.jpg",
+    "artist": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Camello_y_campamento,_Al_Bastakiya,_Dubai,_2009-11-23,_DD_8878.jpg"
+  },
+  "27-3": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/13_Dubai_Mall_night_view_exterior.jpg/960px-13_Dubai_Mall_night_view_exterior.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:13_Dubai_Mall_night_view_exterior.jpg",
+    "artist": "Marek Ślusarczyk (Tupungato) Photo portfolio",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:13_Dubai_Mall_night_view_exterior.jpg"
+  },
+  "28-4": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Arco_Triunfal_da_Rua_Augusta%2C_Plaza_del_Comercio%2C_Lisboa%2C_Portugal%2C_2012-05-12%2C_DD_02.JPG/960px-Arco_Triunfal_da_Rua_Augusta%2C_Plaza_del_Comercio%2C_Lisboa%2C_Portugal%2C_2012-05-12%2C_DD_02.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Arco_Triunfal_da_Rua_Augusta,_Plaza_del_Comercio,_Lisboa,_Portugal,_2012-05-12,_DD_02.JPG",
+    "artist": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Arco_Triunfal_da_Rua_Augusta,_Plaza_del_Comercio,_Lisboa,_Portugal,_2012-05-12,_DD_02.JPG"
+  },
+  "1-2": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Kuromon-ichiba_in_201408.JPG/960px-Kuromon-ichiba_in_201408.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Kuromon-ichiba_in_201408.JPG",
+    "artist": "Mc681",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kuromon-ichiba_in_201408.JPG"
+  },
+  "1-6": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/2018_Umeda_Sky_Building.jpg/960px-2018_Umeda_Sky_Building.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:2018_Umeda_Sky_Building.jpg",
+    "artist": "Kakidai",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Umeda_Sky_Building"
+  },
+  "1-7": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Sumiyoshi-taisha%2C_keidai-2.jpg/960px-Sumiyoshi-taisha%2C_keidai-2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sumiyoshi-taisha%2C_keidai-2.jpg",
+    "artist": "Saigen Jiro",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://en.wikipedia.org/wiki/Sumiyoshi-taisha"
+  },
+  "2-6": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Cheonggyecheon_stream_at_sunrise_with_trees_in_Seoul.jpg/960px-Cheonggyecheon_stream_at_sunrise_with_trees_in_Seoul.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cheonggyecheon_stream_at_sunrise_with_trees_in_Seoul.jpg",
+    "artist": "Basile Morin",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Cheonggyecheon"
+  },
+  "2-7": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Insa-dong_%EC%9D%B8%EC%82%AC%EB%8F%99_October_1_2020_20.jpg/960px-Insa-dong_%EC%9D%B8%EC%82%AC%EB%8F%99_October_1_2020_20.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Insa-dong_%EC%9D%B8%EC%82%AC%EB%8F%99_October_1_2020_20.jpg",
+    "artist": "S h y numis",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Insa-dong"
+  },
+  "3-6": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AA%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%81%E0%B8%A8-2.jpg/960px-%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AA%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%81%E0%B8%A8-2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AA%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%81%E0%B8%A8-2.jpg",
+    "artist": "BerryJ",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Wat_Saket"
+  },
+  "3-7": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Main_House_of_Jim_Thompson_photo_Don_Ramey_Logan.jpg/960px-Main_House_of_Jim_Thompson_photo_Don_Ramey_Logan.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Main_House_of_Jim_Thompson_photo_Don_Ramey_Logan.jpg",
+    "artist": "Don Ramey Logan",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://en.wikipedia.org/wiki/Jim_Thompson_House"
+  },
+  "4-6": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Da_Nang_Bridge.JPG/960px-Da_Nang_Bridge.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Da_Nang_Bridge.JPG",
+    "artist": "Angcr",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://en.wikipedia.org/wiki/H%C3%A0n_River_Bridge"
+  },
+  "4-7": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/91/Linh_Ung_Pagoda.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Linh_Ung_Pagoda.jpg",
+    "artist": "Thevu69",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://en.wikipedia.org/wiki/B%C3%A0_N%C3%A0_Hills"
+  },
+  "5-6": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Interior_of_the_National_Gallery_Singapore.jpg/960px-Interior_of_the_National_Gallery_Singapore.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Interior_of_the_National_Gallery_Singapore.jpg",
+    "artist": "Basile Morin",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/National_Gallery_Singapore"
+  },
+  "5-7": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/The_Esplanade_%E2%80%93_Theatres_on_the_Bay.jpg/960px-The_Esplanade_%E2%80%93_Theatres_on_the_Bay.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Esplanade_%E2%80%93_Theatres_on_the_Bay.jpg",
+    "artist": "William Cho",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://en.wikipedia.org/wiki/Esplanade_%E2%80%93_Theatres_on_the_Bay"
+  },
+  "6-6": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Islamic_Arts_Museum_Malaysia_Exterior_%28May_2022%29_-_img_02.jpg/960px-Islamic_Arts_Museum_Malaysia_Exterior_%28May_2022%29_-_img_02.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Islamic_Arts_Museum_Malaysia_Exterior_%28May_2022%29_-_img_02.jpg",
+    "artist": "Chainwit.",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Islamic_Arts_Museum_Malaysia"
+  },
+  "6-7": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Thean_Hou_Temple%2C_Kuala_Lumpur-1.jpg/960px-Thean_Hou_Temple%2C_Kuala_Lumpur-1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Thean_Hou_Temple%2C_Kuala_Lumpur-1.jpg",
+    "artist": "Alexey Komarov",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Thean_Hou_Temple"
+  },
+  "7-6": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Catedral_de_la_Inmaculada_Concepci%C3%B3n%2C_Manila%2C_Filipinas%2C_2023-08-26%2C_DD_21.jpg/960px-Catedral_de_la_Inmaculada_Concepci%C3%B3n%2C_Manila%2C_Filipinas%2C_2023-08-26%2C_DD_21.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Catedral_de_la_Inmaculada_Concepci%C3%B3n%2C_Manila%2C_Filipinas%2C_2023-08-26%2C_DD_21.jpg",
+    "artist": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Manila_Cathedral"
+  },
+  "7-7": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Binondo_Skyline_and_Mapua_University%2C_Manila%2C_May_2025.jpg/960px-Binondo_Skyline_and_Mapua_University%2C_Manila%2C_May_2025.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Binondo_Skyline_and_Mapua_University%2C_Manila%2C_May_2025.jpg",
+    "artist": "Ralff Nestor Nacor",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Binondo"
+  },
+  "8-7": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Bali_-_Goa_Gajah_%282022%29_-_img_20.jpg/960px-Bali_-_Goa_Gajah_%282022%29_-_img_20.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bali_-_Goa_Gajah_%282022%29_-_img_20.jpg",
+    "artist": "Chainwit.",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://en.wikipedia.org/wiki/Goa_Gajah"
+  },
+  "9-7": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Nan_Lian_Garden_Overview_201807.jpg/960px-Nan_Lian_Garden_Overview_201807.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Nan_Lian_Garden_Overview_201807.jpg",
+    "artist": "Wpcpey",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Nan_Lian_Garden"
+  },
+  "10-6": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Summer_days_at_Manly_Beach.jpg/960px-Summer_days_at_Manly_Beach.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Summer_days_at_Manly_Beach.jpg",
+    "artist": "Hardlinerr",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Manly_Beach"
+  },
+  "10-7": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/2019-04-10_Sydney_CBD_view_from_Pyrmont_at_sunset.jpg/960px-2019-04-10_Sydney_CBD_view_from_Pyrmont_at_sunset.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:2019-04-10_Sydney_CBD_view_from_Pyrmont_at_sunset.jpg",
+    "artist": "Maksym Kozlenko",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Darling_Harbour"
+  },
+  "11-6": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Arc_de_Triomphe_-_Ao%C3%BBt_2026.jpg/960px-Arc_de_Triomphe_-_Ao%C3%BBt_2026.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Arc_de_Triomphe_-_Ao%C3%BBt_2026.jpg",
+    "artist": "ZeusUpsistos",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Arc_de_Triomphe"
+  },
+  "11-7": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Sainte_Chapelle_-_Upper_level_1.jpg/960px-Sainte_Chapelle_-_Upper_level_1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sainte_Chapelle_-_Upper_level_1.jpg",
+    "artist": "Didier B (Sam67fr)",
+    "license": "CC BY-SA 2.5",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+    "page": "https://en.wikipedia.org/wiki/Sainte-Chapelle"
+  },
+  "12-6": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Tower_of_London_from_the_Shard_%288515883950%29.jpg/960px-Tower_of_London_from_the_Shard_%288515883950%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tower_of_London_from_the_Shard_%288515883950%29.jpg",
+    "artist": "[Duncan] from Nottingham, UK",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://en.wikipedia.org/wiki/Tower_of_London"
+  },
+  "12-7": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Galer%C3%ADa_Nacional%2C_Londres%2C_Inglaterra%2C_2014-08-07%2C_DD_036.JPG/960px-Galer%C3%ADa_Nacional%2C_Londres%2C_Inglaterra%2C_2014-08-07%2C_DD_036.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Galer%C3%ADa_Nacional%2C_Londres%2C_Inglaterra%2C_2014-08-07%2C_DD_036.JPG",
+    "artist": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/National_Gallery"
+  },
+  "13-6": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Walt_Disney_Concert_Hall%2C_LA%2C_CA%2C_jjron_22.03.2012.jpg/960px-Walt_Disney_Concert_Hall%2C_LA%2C_CA%2C_jjron_22.03.2012.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Walt_Disney_Concert_Hall%2C_LA%2C_CA%2C_jjron_22.03.2012.jpg",
+    "artist": "jjron",
+    "license": "GFDL 1.2",
+    "license_url": "https://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+    "page": "https://en.wikipedia.org/wiki/Walt_Disney_Concert_Hall"
+  },
+  "13-7": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/LACMA-Los-Angeles-County-Museum-of-Art-04-2014.jpg/960px-LACMA-Los-Angeles-County-Museum-of-Art-04-2014.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:LACMA-Los-Angeles-County-Museum-of-Art-04-2014.jpg",
+    "artist": "Gunnar Klack",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Los_Angeles_County_Museum_of_Art"
+  },
+  "14-6": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Grouse_Mountain_Gondola.JPG/960px-Grouse_Mountain_Gondola.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Grouse_Mountain_Gondola.JPG",
+    "artist": "Pburka at English Wikipedia",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://en.wikipedia.org/wiki/Grouse_Mountain"
+  },
+  "14-7": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/English_Bay%2C_Vancouver%2C_BC.jpg/960px-English_Bay%2C_Vancouver%2C_BC.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:English_Bay%2C_Vancouver%2C_BC.jpg",
+    "artist": "No real name given",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://en.wikipedia.org/wiki/English_Bay%2C_Vancouver"
+  },
+  "15-6": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Cairo_Tower_%2814795997855%29.jpg/960px-Cairo_Tower_%2814795997855%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cairo_Tower_%2814795997855%29.jpg",
+    "artist": "Jorge Láscar from Melbourne, Australia",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://en.wikipedia.org/wiki/Cairo_Tower"
+  },
+  "16-6": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Boulders_Beach_Suedafrika.jpg/960px-Boulders_Beach_Suedafrika.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Boulders_Beach_Suedafrika.jpg",
+    "artist": "Olga Ernst",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Boulders_Beach"
+  },
+  "16-7": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/View_of_Camps_Bay.jpg/960px-View_of_Camps_Bay.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:View_of_Camps_Bay.jpg",
+    "artist": "Andrew Massyn",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://en.wikipedia.org/wiki/Camps_Bay"
+  },
+  "17-6": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Frankfurt_Am_Main-Goethe-Haus-Ansicht_am_Grossen_Hirschgraben.jpg/960px-Frankfurt_Am_Main-Goethe-Haus-Ansicht_am_Grossen_Hirschgraben.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Frankfurt_Am_Main-Goethe-Haus-Ansicht_am_Grossen_Hirschgraben.jpg",
+    "artist": "Mylius",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://en.wikipedia.org/wiki/Goethe_House"
+  },
+  "17-7": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Frankfurt_Am_Main-Eiserner_Steg-Ansicht_vom_Domturm-20101024.jpg/960px-Frankfurt_Am_Main-Eiserner_Steg-Ansicht_vom_Domturm-20101024.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Frankfurt_Am_Main-Eiserner_Steg-Ansicht_vom_Domturm-20101024.jpg",
+    "artist": "Mylius",
+    "license": "GFDL 1.2",
+    "license_url": "https://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+    "page": "https://en.wikipedia.org/wiki/Eiserner_Steg"
+  },
+  "18-6": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Castel_Sant%27Angelo_at_Night.jpg/960px-Castel_Sant%27Angelo_at_Night.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Castel_Sant%27Angelo_at_Night.jpg",
+    "artist": "Livioandronico2013",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Castel_Sant%27Angelo"
+  },
+  "18-7": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Ingresso_monumentale_di_Villa_Borghese_a_Roma_su_piazzale_Flaminio_2018-02.jpg/960px-Ingresso_monumentale_di_Villa_Borghese_a_Roma_su_piazzale_Flaminio_2018-02.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ingresso_monumentale_di_Villa_Borghese_a_Roma_su_piazzale_Flaminio_2018-02.jpg",
+    "artist": "Oursana",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://en.wikipedia.org/wiki/Villa_Borghese_gardens"
+  },
+  "19-6": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Museo_Nacional_Centro_de_Arte_Reina_Sof%C3%ADa_logo.svg/960px-Museo_Nacional_Centro_de_Arte_Reina_Sof%C3%ADa_logo.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Museo_Nacional_Centro_de_Arte_Reina_Sof%C3%ADa_logo.svg",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://en.wikipedia.org/wiki/Museo_Nacional_Centro_de_Arte_Reina_Sof%C3%ADa"
+  },
+  "19-7": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/2026-09-03_-_Temple_of_Debod_in_Madrid_Spain_01.jpg/960px-2026-09-03_-_Temple_of_Debod_in_Madrid_Spain_01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:2026-09-03_-_Temple_of_Debod_in_Madrid_Spain_01.jpg",
+    "artist": "Matt Joseph",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Temple_of_Debod"
+  },
+  "20-6": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Armsterdam_-_panoramio.jpg/960px-Armsterdam_-_panoramio.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Armsterdam_-_panoramio.jpg",
+    "artist": "pj soans",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://en.wikipedia.org/wiki/NEMO_%28museum%29"
+  },
+  "20-7": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Eerste_Leliedwarsstraat.jpg/960px-Eerste_Leliedwarsstraat.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Eerste_Leliedwarsstraat.jpg",
+    "artist": "Jvhertum",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://en.wikipedia.org/wiki/Jordaan"
+  },
+  "21-6": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/2026-04-26_-_Landesmuseum_Z%C3%BCrich_Schweiz.jpg/960px-2026-04-26_-_Landesmuseum_Z%C3%BCrich_Schweiz.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:2026-04-26_-_Landesmuseum_Z%C3%BCrich_Schweiz.jpg",
+    "artist": "Matt Joseph",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Swiss_National_Museum"
+  },
+  "21-7": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Uetliberg_-_Wollishofen_-_Z%C3%BCrichhorn_2012-09-27_16-15-12.JPG/960px-Uetliberg_-_Wollishofen_-_Z%C3%BCrichhorn_2012-09-27_16-15-12.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Uetliberg_-_Wollishofen_-_Z%C3%BCrichhorn_2012-09-27_16-15-12.JPG",
+    "artist": "roland zh",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://en.wikipedia.org/wiki/Uetliberg"
+  },
+  "22-6": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Wien_Rathaus_hochaufl%C3%B6send.jpg/960px-Wien_Rathaus_hochaufl%C3%B6send.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Wien_Rathaus_hochaufl%C3%B6send.jpg",
+    "artist": "Thomas Ledl",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Vienna_City_Hall"
+  },
+  "22-7": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Wien_-_Naschmarkt.JPG/960px-Wien_-_Naschmarkt.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Wien_-_Naschmarkt.JPG",
+    "artist": "C.Stadler/Bwag",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Naschmarkt"
+  },
+  "23-6": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Parn%C3%ADk_Vy%C5%A1ehrad_pod_Vy%C5%A1ehradem.jpg/960px-Parn%C3%ADk_Vy%C5%A1ehrad_pod_Vy%C5%A1ehradem.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Parn%C3%ADk_Vy%C5%A1ehrad_pod_Vy%C5%A1ehradem.jpg",
+    "artist": "Stanislav Jelen",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://en.wikipedia.org/wiki/Vy%C5%A1ehrad"
+  },
+  "23-7": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Astronomical_Clock_%288341899828%29.jpg/960px-Astronomical_Clock_%288341899828%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Astronomical_Clock_%288341899828%29.jpg",
+    "artist": "Steve Collis from Melbourne, Australia",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://en.wikipedia.org/wiki/Prague_astronomical_clock"
+  },
+  "24-6": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Rangitoto09f.jpg/960px-Rangitoto09f.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Rangitoto09f.jpg",
+    "artist": "Bruce Hayward",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Rangitoto_Island"
+  },
+  "25-6": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Lodhi_Gardens_on_a_sunny_day.jpg/960px-Lodhi_Gardens_on_a_sunny_day.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lodhi_Gardens_on_a_sunny_day.jpg",
+    "artist": "Amaninder",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://en.wikipedia.org/wiki/Lodi_Gardens"
+  },
+  "25-7": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c2/New_Delhi_Temple.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:New_Delhi_Temple.jpg",
+    "artist": "Swaminarayan Sanstha",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://en.wikipedia.org/wiki/Swaminarayan_Akshardham_%28Delhi%29"
+  },
+  "26-6": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Istanbul_asv2020-02_img48_Galata_Tower.jpg/960px-Istanbul_asv2020-02_img48_Galata_Tower.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Istanbul_asv2020-02_img48_Galata_Tower.jpg",
+    "artist": "A.Savin",
+    "license": "FAL",
+    "license_url": "https://artlibre.org/licence/lal/en",
+    "page": "https://en.wikipedia.org/wiki/Galata_Tower"
+  },
+  "26-7": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Dolmabahce_Istanbul_Turkey.jpg/960px-Dolmabahce_Istanbul_Turkey.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Dolmabahce_Istanbul_Turkey.jpg",
+    "artist": "flowcomm",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://en.wikipedia.org/wiki/Dolmabah%C3%A7e_Palace"
+  },
+  "27-7": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Jumeira_Mosque_Dubai.jpg/960px-Jumeira_Mosque_Dubai.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Jumeira_Mosque_Dubai.jpg",
+    "artist": "Vicharam",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://en.wikipedia.org/wiki/Jumeirah_Mosque"
+  },
+  "28-6": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Padr%C3%A3o_Descobrimentos_April_2009-3c.jpg/960px-Padr%C3%A3o_Descobrimentos_April_2009-3c.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Padr%C3%A3o_Descobrimentos_April_2009-3c.jpg",
+    "artist": "Alvesgaspar",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://en.wikipedia.org/wiki/Monument_of_the_Discoveries"
+  },
+  "28-7": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Elevador_de_Santa_Justa_from_Rua_de_Santa_Justa.jpg/960px-Elevador_de_Santa_Justa_from_Rua_de_Santa_Justa.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Elevador_de_Santa_Justa_from_Rua_de_Santa_Justa.jpg",
+    "artist": "Dicklyon",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Santa_Justa_Lift"
+  },
+  "8-6": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/db/Pura_Ulun_Danu_Beratan_in_bali.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pura_Ulun_Danu_Beratan_in_bali.jpg",
+    "artist": "Abizar Al Ghifari",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pura_Ulun_Danu_Beratan_in_bali.jpg"
+  },
+  "9-6": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Hong_Kong_China_Wong-Tai-Sin-Temple-01.jpg/960px-Hong_Kong_China_Wong-Tai-Sin-Temple-01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hong_Kong_China_Wong-Tai-Sin-Temple-01.jpg",
+    "artist": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_China_Wong-Tai-Sin-Temple-01.jpg"
+  },
+  "15-7": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Al-Azhar-Park_2016-03-28l.jpg/960px-Al-Azhar-Park_2016-03-28l.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Al-Azhar-Park_2016-03-28l.jpg",
+    "artist": "Djehouty",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Al-Azhar-Park_2016-03-28l.jpg"
+  },
+  "24-7": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Entrance_to_Kelly_Tarlton%27s_Sea_Life_Aquarium.jpg/960px-Entrance_to_Kelly_Tarlton%27s_Sea_Life_Aquarium.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Entrance_to_Kelly_Tarlton%27s_Sea_Life_Aquarium.jpg",
+    "artist": "Jonathan Harker",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Entrance_to_Kelly_Tarlton%27s_Sea_Life_Aquarium.jpg"
+  },
+  "27-6": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/DONIS_Dubai_Frame_Nighttime.jpg/960px-DONIS_Dubai_Frame_Nighttime.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:DONIS_Dubai_Frame_Nighttime.jpg",
+    "artist": "Sachimo",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:DONIS_Dubai_Frame_Nighttime.jpg"
+  },
+  "29-0": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Z%C3%B3calo%2C_Ciudad_de_M%C3%A9xico_%2832846556446%29_%28cropped%29.jpg/960px-Z%C3%B3calo%2C_Ciudad_de_M%C3%A9xico_%2832846556446%29_%28cropped%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Z%C3%B3calo%2C_Ciudad_de_M%C3%A9xico_%2832846556446%29_%28cropped%29.jpg",
+    "artist": "Comisión Mexicana de Filmaciones from México D. F., México",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://en.wikipedia.org/wiki/Z%C3%B3calo"
+  },
+  "29-1": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/94/Musee_National_Anthropologie-Entree.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Musee_National_Anthropologie-Entree.jpg",
+    "artist": "kornemuz",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://en.wikipedia.org/wiki/National_Museum_of_Anthropology_%28Mexico%29"
+  },
+  "29-2": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Bellas_Artes_01.jpg/960px-Bellas_Artes_01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bellas_Artes_01.jpg",
+    "artist": "Xavier Quetzalcoatl Contreras Castillo",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://en.wikipedia.org/wiki/Palacio_de_Bellas_Artes"
+  },
+  "29-3": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Chapultepec_Castle_Mexico_City.webp/960px-Chapultepec_Castle_Mexico_City.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Chapultepec_Castle_Mexico_City.webp",
+    "artist": "Sisgeo",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Chapultepec_Castle"
+  },
+  "29-4": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Museo_Frida_Kahlo.JPG/960px-Museo_Frida_Kahlo.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Museo_Frida_Kahlo.JPG",
+    "artist": "No machine-readable author provided. Nachtwächter assumed (based on copyright claims).",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://en.wikipedia.org/wiki/Frida_Kahlo_Museum"
+  },
+  "29-5": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Model_of_Tenochtitlan_Ceremonial_Center_Great_Temple_%289755406755%29.jpg/960px-Model_of_Tenochtitlan_Ceremonial_Center_Great_Temple_%289755406755%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Model_of_Tenochtitlan_Ceremonial_Center_Great_Temple_%289755406755%29.jpg",
+    "artist": "Gary Todd from Xinzheng, China",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://en.wikipedia.org/wiki/Templo_Mayor"
+  },
+  "29-6": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Trajinera_en_canal_Nativitas.jpg/960px-Trajinera_en_canal_Nativitas.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Trajinera_en_canal_Nativitas.jpg",
+    "artist": "ProtoplasmaKid",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Xochimilco"
+  },
+  "29-7": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/ZA77_Teotihuac%C3%A1n_edo_de_mex_Herberto_de_la_rosa.jpg/960px-ZA77_Teotihuac%C3%A1n_edo_de_mex_Herberto_de_la_rosa.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:ZA77_Teotihuac%C3%A1n_edo_de_mex_Herberto_de_la_rosa.jpg",
+    "artist": "Hdlrosa",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Teotihuacan"
+  },
+  "30-0": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/The_Forbidden_City_-_View_from_Coal_Hill.jpg/960px-The_Forbidden_City_-_View_from_Coal_Hill.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Forbidden_City_-_View_from_Coal_Hill.jpg",
+    "artist": "Pixelflake",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://en.wikipedia.org/wiki/Forbidden_City"
+  },
+  "30-1": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Temple_of_Heaven_20160323_01.jpg/960px-Temple_of_Heaven_20160323_01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Temple_of_Heaven_20160323_01.jpg",
+    "artist": "Shujianyang",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Temple_of_Heaven"
+  },
+  "30-2": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Longevity_Hill_of_the_Summer_Palace.jpg/960px-Longevity_Hill_of_the_Summer_Palace.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Longevity_Hill_of_the_Summer_Palace.jpg",
+    "artist": "xiquinhosilva",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://en.wikipedia.org/wiki/Summer_Palace"
+  },
+  "30-3": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Great_Wall_of_China_July_2006.JPG/960px-Great_Wall_of_China_July_2006.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Great_Wall_of_China_July_2006.JPG",
+    "artist": "Velatrix",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://en.wikipedia.org/wiki/Mutianyu"
+  },
+  "30-4": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Jingshan_park.jpg/960px-Jingshan_park.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Jingshan_park.jpg",
+    "artist": "Charlie fong冯成",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://en.wikipedia.org/wiki/Jingshan_Park"
+  },
+  "30-5": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Beihai_Park_65414.jpg/960px-Beihai_Park_65414.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Beihai_Park_65414.jpg",
+    "artist": "xiquinhosilva",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://en.wikipedia.org/wiki/Beihai_Park"
+  },
+  "30-6": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/65618-Beijing-Lama-Temple_%2828098480603%29.jpg/960px-65618-Beijing-Lama-Temple_%2828098480603%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:65618-Beijing-Lama-Temple_%2828098480603%29.jpg",
+    "artist": "xiquinhosilva",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://en.wikipedia.org/wiki/Yonghe_Temple"
+  },
+  "31-0": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/1029_Acropolis_of_Athens_in_Greece_at_night_Photo_by_Giles_Laurent.jpg/960px-1029_Acropolis_of_Athens_in_Greece_at_night_Photo_by_Giles_Laurent.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:1029_Acropolis_of_Athens_in_Greece_at_night_Photo_by_Giles_Laurent.jpg",
+    "artist": "Giles Laurent",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Acropolis_of_Athens"
+  },
+  "31-1": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Acropolis_Museum_Logo_%282011%29.svg/960px-Acropolis_Museum_Logo_%282011%29.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Acropolis_Museum_Logo_%282011%29.svg",
+    "artist": "Acropolis Museum",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://en.wikipedia.org/wiki/Acropolis_Museum"
+  },
+  "31-2": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Carrer_del_barri_de_Plaka%2C_Atenes.JPG/960px-Carrer_del_barri_de_Plaka%2C_Atenes.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Carrer_del_barri_de_Plaka%2C_Atenes.JPG",
+    "artist": "Joanbanjo",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://en.wikipedia.org/wiki/Plaka"
+  },
+  "31-3": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Agora_-_Ath%C3%A8nes_%28GRA1%29_-_2022-03-26_-_97.jpg/960px-Agora_-_Ath%C3%A8nes_%28GRA1%29_-_2022-03-26_-_97.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Agora_-_Ath%C3%A8nes_%28GRA1%29_-_2022-03-26_-_97.jpg",
+    "artist": "Chabe01",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Ancient_Agora_of_Athens"
+  },
+  "31-4": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Panathenaic_Stadium_-_panoramio_%281%29.jpg/960px-Panathenaic_Stadium_-_panoramio_%281%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Panathenaic_Stadium_-_panoramio_%281%29.jpg",
+    "artist": "Mister No",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://en.wikipedia.org/wiki/Panathenaic_Stadium"
+  },
+  "31-5": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/%CE%9B%CF%85%CE%BA%CE%B1%CE%B2%CE%B7%CF%84%CF%84%CF%8C%CF%82_-_Mount_Lycabettus.jpg/960px-%CE%9B%CF%85%CE%BA%CE%B1%CE%B2%CE%B7%CF%84%CF%84%CF%8C%CF%82_-_Mount_Lycabettus.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%CE%9B%CF%85%CE%BA%CE%B1%CE%B2%CE%B7%CF%84%CF%84%CF%8C%CF%82_-_Mount_Lycabettus.jpg",
+    "artist": "Apaleutos25",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Mount_Lycabettus"
+  },
+  "31-6": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Arch%C3%A4ologisches_Nationalmuseum_Athen.jpg/960px-Arch%C3%A4ologisches_Nationalmuseum_Athen.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Arch%C3%A4ologisches_Nationalmuseum_Athen.jpg",
+    "artist": "Thomas Wolf, www.foto-tw.de",
+    "license": "CC BY-SA 3.0 de",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "page": "https://en.wikipedia.org/wiki/National_Archaeological_Museum%2C_Athens"
+  },
+  "31-7": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/%CE%A0%CE%BB%CE%B1%CF%84%CE%B5%CE%AF%CE%B1_%CE%A3%CF%85%CE%BD%CF%84%CE%AC%CE%B3%CE%BC%CE%B1%CF%84%CE%BF%CF%82_6386.jpg/960px-%CE%A0%CE%BB%CE%B1%CF%84%CE%B5%CE%AF%CE%B1_%CE%A3%CF%85%CE%BD%CF%84%CE%AC%CE%B3%CE%BC%CE%B1%CF%84%CE%BF%CF%82_6386.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%CE%A0%CE%BB%CE%B1%CF%84%CE%B5%CE%AF%CE%B1_%CE%A3%CF%85%CE%BD%CF%84%CE%AC%CE%B3%CE%BC%CE%B1%CF%84%CE%BF%CF%82_6386.jpg",
+    "artist": "C messier",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Syntagma_Square"
+  },
+  "32-0": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Masmak_Fort_%2812753717253%29.jpg/960px-Masmak_Fort_%2812753717253%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Masmak_Fort_%2812753717253%29.jpg",
+    "artist": "Francisco Anzola",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://en.wikipedia.org/wiki/Al_Masmak_Palace"
+  },
+  "32-1": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/National_Museum_Riyadh_%286781666263%29.jpg/960px-National_Museum_Riyadh_%286781666263%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:National_Museum_Riyadh_%286781666263%29.jpg",
+    "artist": "Sammy Six",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://en.wikipedia.org/wiki/National_Museum_of_Saudi_Arabia"
+  },
+  "32-2": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Kingdom_Centre_Riyadh_2024.jpeg/960px-Kingdom_Centre_Riyadh_2024.jpeg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kingdom_Centre_Riyadh_2024.jpeg",
+    "artist": "Hamza A. Durrani",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Kingdom_Centre"
+  },
+  "32-4": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Murabba_Palace_%281%29.jpg/960px-Murabba_Palace_%281%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Murabba_Palace_%281%29.jpg",
+    "artist": "Radosław Botev",
+    "license": "CC BY 3.0 pl",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/pl/deed.en",
+    "page": "https://en.wikipedia.org/wiki/Murabba_Palace"
+  },
+  "32-5": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/All_Faisaliah_Tower_Riyadh%2C_2023.jpeg/960px-All_Faisaliah_Tower_Riyadh%2C_2023.jpeg",
+    "source": "https://commons.wikimedia.org/wiki/File:All_Faisaliah_Tower_Riyadh%2C_2023.jpeg",
+    "artist": "Hamza A. Durrani",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Al_Faisaliah_Tower"
+  },
+  "32-6": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/King_Abdullah_Park_Riyadh_entrance.jpg/960px-King_Abdullah_Park_Riyadh_entrance.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:King_Abdullah_Park_Riyadh_entrance.jpg",
+    "artist": "Derivator2017",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/King_Abdullah_Park"
+  },
+  "33-0": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/PL_Warsaw_stare_miasto_location.svg/960px-PL_Warsaw_stare_miasto_location.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:PL_Warsaw_stare_miasto_location.svg",
+    "artist": "Hiuppo",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://en.wikipedia.org/wiki/Old_Town%2C_Warsaw"
+  },
+  "33-1": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Royal_Castle_in_Warsaw%2C_Poland%2C_2022%2C_03.jpg/960px-Royal_Castle_in_Warsaw%2C_Poland%2C_2022%2C_03.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Royal_Castle_in_Warsaw%2C_Poland%2C_2022%2C_03.jpg",
+    "artist": "Chris Olszewski",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Royal_Castle%2C_Warsaw"
+  },
+  "33-2": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/ff/4_Warszawa-Lazienki_Krolewskie_107.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:4_Warszawa-Lazienki_Krolewskie_107.jpg",
+    "artist": "Marek and Ewa Wojciechowscy",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://en.wikipedia.org/wiki/%C5%81azienki_Park"
+  },
+  "33-3": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Pa%C5%82ac_Kultury_i_Nauki_24-05-2026.jpg/960px-Pa%C5%82ac_Kultury_i_Nauki_24-05-2026.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pa%C5%82ac_Kultury_i_Nauki_24-05-2026.jpg",
+    "artist": "Maciurella",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Palace_of_Culture_and_Science"
+  },
+  "33-4": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Muzeum_Powstania_Warszawskiego_2023.jpg/960px-Muzeum_Powstania_Warszawskiego_2023.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Muzeum_Powstania_Warszawskiego_2023.jpg",
+    "artist": "Adrian Grycuk",
+    "license": "CC BY 3.0 pl",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/pl/deed.en",
+    "page": "https://en.wikipedia.org/wiki/Warsaw_Rising_Museum"
+  },
+  "33-5": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Garden_facade_of_the_Wilan%C3%B3w_Palace%2C_2019%2C_02.jpg/960px-Garden_facade_of_the_Wilan%C3%B3w_Palace%2C_2019%2C_02.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Garden_facade_of_the_Wilan%C3%B3w_Palace%2C_2019%2C_02.jpg",
+    "artist": "Chris Olszewski",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Wilan%C3%B3w_Palace"
+  },
+  "33-6": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Muzeum_Historii_%C5%BByd%C3%B3w_Polskich.png/960px-Muzeum_Historii_%C5%BByd%C3%B3w_Polskich.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Muzeum_Historii_%C5%BByd%C3%B3w_Polskich.png",
+    "artist": "Muzeum Historii Żydów Polskich",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://en.wikipedia.org/wiki/POLIN_Museum_of_the_History_of_Polish_Jews"
+  },
+  "33-7": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Warszawa_Centrum_Nauki_Kopernik_%28dron%29.jpg/960px-Warszawa_Centrum_Nauki_Kopernik_%28dron%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Warszawa_Centrum_Nauki_Kopernik_%28dron%29.jpg",
+    "artist": "Kapitel",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Copernicus_Science_Centre"
+  },
+  "34-0": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/The_Nyhavn_Canal_3.jpg/960px-The_Nyhavn_Canal_3.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Nyhavn_Canal_3.jpg",
+    "artist": "European Commission",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://en.wikipedia.org/wiki/Nyhavn"
+  },
+  "34-1": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Tivoli_Gardens_4.jpg/960px-Tivoli_Gardens_4.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tivoli_Gardens_4.jpg",
+    "artist": "European Commission",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://en.wikipedia.org/wiki/Tivoli_Gardens"
+  },
+  "34-3": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/I12_174_Schloss_Rosenborg.jpg/960px-I12_174_Schloss_Rosenborg.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:I12_174_Schloss_Rosenborg.jpg",
+    "artist": "Falk2",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Rosenborg_Castle"
+  },
+  "34-4": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Amalienborg_Palace_%28cropped%29.jpg/960px-Amalienborg_Palace_%28cropped%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Amalienborg_Palace_%28cropped%29.jpg",
+    "artist": "European Commission / Joshua Andrew Gross",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://en.wikipedia.org/wiki/Amalienborg"
+  },
+  "34-5": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Copenhagen_-_Rundet%C3%A5rn_-_2013.jpg/960px-Copenhagen_-_Rundet%C3%A5rn_-_2013.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Copenhagen_-_Rundet%C3%A5rn_-_2013.jpg",
+    "artist": "Avda",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://en.wikipedia.org/wiki/Rundetaarn"
+  },
+  "34-6": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Christiansborg_Slot_Copenhagen_2014_01.jpg/960px-Christiansborg_Slot_Copenhagen_2014_01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Christiansborg_Slot_Copenhagen_2014_01.jpg",
+    "artist": "Julian Herzog (Website)",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://en.wikipedia.org/wiki/Christiansborg_Palace"
+  },
+  "34-7": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Nationalmuseet_logo.svg/960px-Nationalmuseet_logo.svg.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Nationalmuseet_logo.svg",
+    "artist": "Skjoldbro",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://en.wikipedia.org/wiki/National_Museum_of_Denmark"
+  },
+  "35-0": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Djemaa_el_Fna.jpg/960px-Djemaa_el_Fna.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Djemaa_el_Fna.jpg",
+    "artist": "Boris Macek",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://en.wikipedia.org/wiki/Jemaa_el-Fnaa"
+  },
+  "35-1": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Le_jardin_des_majorelle_40.JPG/960px-Le_jardin_des_majorelle_40.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Le_jardin_des_majorelle_40.JPG",
+    "artist": "Viault",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://en.wikipedia.org/wiki/Majorelle_Garden"
+  },
+  "35-2": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Bahia_Palace_large_court.jpg/960px-Bahia_Palace_large_court.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bahia_Palace_large_court.jpg",
+    "artist": "Val Traveler",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Bahia_Palace"
+  },
+  "35-3": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Marokko0112_%28retouched%29.jpg/960px-Marokko0112_%28retouched%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Marokko0112_%28retouched%29.jpg",
+    "artist": "Rol1000",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Kutubiyya_Mosque"
+  },
+  "35-4": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Coranic_School_%28106589859%29.jpeg/960px-Coranic_School_%28106589859%29.jpeg",
+    "source": "https://commons.wikimedia.org/wiki/File:Coranic_School_%28106589859%29.jpeg",
+    "artist": "Wolfgang B",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://en.wikipedia.org/wiki/Ben_Youssef_Madrasa"
+  },
+  "35-5": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Saadian_Tombs_1044-HDR.jpg/960px-Saadian_Tombs_1044-HDR.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Saadian_Tombs_1044-HDR.jpg",
+    "artist": "C messier",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Saadian_Tombs"
+  },
+  "35-6": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/%CE%9A%CE%B5%CE%BD%CF%84%CF%81%CE%B9%CE%BA%CE%AE_%CE%B1%CF%85%CE%BB%CE%AE_%CE%95%CE%BB_%CE%9C%CF%80%CE%B1%CE%BD%CF%84%CE%AF_1127.jpg/960px-%CE%9A%CE%B5%CE%BD%CF%84%CF%81%CE%B9%CE%BA%CE%AE_%CE%B1%CF%85%CE%BB%CE%AE_%CE%95%CE%BB_%CE%9C%CF%80%CE%B1%CE%BD%CF%84%CE%AF_1127.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%CE%9A%CE%B5%CE%BD%CF%84%CF%81%CE%B9%CE%BA%CE%AE_%CE%B1%CF%85%CE%BB%CE%AE_%CE%95%CE%BB_%CE%9C%CF%80%CE%B1%CE%BD%CF%84%CE%AF_1127.jpg",
+    "artist": "C messier",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/El_Badi_Palace"
+  },
+  "35-7": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Pavillon_Menarag%C3%A4rten.jpg/960px-Pavillon_Menarag%C3%A4rten.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pavillon_Menarag%C3%A4rten.jpg",
+    "artist": "Acp",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://en.wikipedia.org/wiki/Menara_Gardens"
+  },
+  "36-0": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Dubrovnik_s_24.jpg/960px-Dubrovnik_s_24.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Dubrovnik_s_24.jpg",
+    "artist": "Miroslav.vajdic",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Walls_of_Dubrovnik"
+  },
+  "36-1": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Shopping_street_Stradun_in_the_historical_center_of_Dubrovnik%2C_Croatia_%2848613019536%29.jpg/960px-Shopping_street_Stradun_in_the_historical_center_of_Dubrovnik%2C_Croatia_%2848613019536%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Shopping_street_Stradun_in_the_historical_center_of_Dubrovnik%2C_Croatia_%2848613019536%29.jpg",
+    "artist": "dronepicr",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://en.wikipedia.org/wiki/Stradun_%28street%29"
+  },
+  "36-2": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Isla_de_Lokrum%2C_Croacia%2C_2014-04-14%2C_DD_01.JPG/960px-Isla_de_Lokrum%2C_Croacia%2C_2014-04-14%2C_DD_01.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Isla_de_Lokrum%2C_Croacia%2C_2014-04-14%2C_DD_01.JPG",
+    "artist": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://en.wikipedia.org/wiki/Lokrum"
+  },
+  "36-3": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/City_Walls_-_panoramio_-_Raki_Man.jpg/960px-City_Walls_-_panoramio_-_Raki_Man.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:City_Walls_-_panoramio_-_Raki_Man.jpg",
+    "artist": "Raki_Man",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://en.wikipedia.org/wiki/Lovrijenac"
+  },
+  "36-4": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Museo_Cultural_Hist%C3%B3rico_de_Dubrovnik_-_Exterior_-_001.jpg/960px-Museo_Cultural_Hist%C3%B3rico_de_Dubrovnik_-_Exterior_-_001.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Museo_Cultural_Hist%C3%B3rico_de_Dubrovnik_-_Exterior_-_001.jpg",
+    "artist": "Américo Toledano",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Rector%27s_Palace%2C_Dubrovnik"
+  },
+  "36-5": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Cattedrale_di_dubrovnik%2C_ext._01.JPG/960px-Cattedrale_di_dubrovnik%2C_ext._01.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Cattedrale_di_dubrovnik%2C_ext._01.JPG",
+    "artist": "Sailko",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://en.wikipedia.org/wiki/Dubrovnik_Cathedral"
+  },
+  "36-6": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/View_of_Dubrovnik_from_atop_the_city_walls_%2843%29_%2830084998281%29.jpg/960px-View_of_Dubrovnik_from_atop_the_city_walls_%2843%29_%2830084998281%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:View_of_Dubrovnik_from_atop_the_city_walls_%2843%29_%2830084998281%29.jpg",
+    "artist": "Richard Mortel from Riyadh, Saudi Arabia",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://en.wikipedia.org/wiki/Sr%C4%91"
+  },
+  "36-7": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/2011_Dubrownik%2C_Pa%C5%82ac_Sponza_%2801%29.jpg/960px-2011_Dubrownik%2C_Pa%C5%82ac_Sponza_%2801%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:2011_Dubrownik%2C_Pa%C5%82ac_Sponza_%2801%29.jpg",
+    "artist": "Marcin Konsek",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Sponza_Palace"
+  },
+  "37-0": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Kremlin_and_Red_Square.1.jpg/960px-Kremlin_and_Red_Square.1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kremlin_and_Red_Square.1.jpg",
+    "artist": "mos.ru",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://en.wikipedia.org/wiki/Red_Square"
+  },
+  "37-1": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Saint_Basil%27s_Cathedral_in_Moscow.jpg/960px-Saint_Basil%27s_Cathedral_in_Moscow.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Saint_Basil%27s_Cathedral_in_Moscow.jpg",
+    "artist": "Tsy1980",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://en.wikipedia.org/wiki/Saint_Basil%27s_Cathedral"
+  },
+  "37-2": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Moscow_Kremlin_%288281675670%29.jpg/960px-Moscow_Kremlin_%288281675670%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Moscow_Kremlin_%288281675670%29.jpg",
+    "artist": "Pavel Kazachkov from Moscow, Russia",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://en.wikipedia.org/wiki/Kremlin"
+  },
+  "37-3": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Moscow_05-2012_TretyakovGallery.jpg/960px-Moscow_05-2012_TretyakovGallery.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Moscow_05-2012_TretyakovGallery.jpg",
+    "artist": "A.Savin",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://en.wikipedia.org/wiki/Tretyakov_Gallery"
+  },
+  "37-4": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Moscow-Bolshoi-Theare-1.jpg/960px-Moscow-Bolshoi-Theare-1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Moscow-Bolshoi-Theare-1.jpg",
+    "artist": "DmitriyGuryanov",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://en.wikipedia.org/wiki/Bolshoi_Theatre"
+  },
+  "37-5": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Gmii.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Gmii.jpg",
+    "artist": "user:Ghirlandajo",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://en.wikipedia.org/wiki/Pushkin_Museum"
+  },
+  "37-6": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Moscow_Gorky_Park_main_portal_08-2016_img1.jpg/960px-Moscow_Gorky_Park_main_portal_08-2016_img1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Moscow_Gorky_Park_main_portal_08-2016_img1.jpg",
+    "artist": "A.Savin",
+    "license": "FAL",
+    "license_url": "https://artlibre.org/licence/lal/en",
+    "page": "https://en.wikipedia.org/wiki/Gorky_Park_%28Moscow%29"
+  },
+  "37-7": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Tsaritsino_from_helicopter-1.jpg/960px-Tsaritsino_from_helicopter-1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tsaritsino_from_helicopter-1.jpg",
+    "artist": "Marina Lystseva",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://en.wikipedia.org/wiki/Tsaritsyno_Palace"
+  },
+  "30-7": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Beijing_Shichahai_1.jpg/960px-Beijing_Shichahai_1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Beijing_Shichahai_1.jpg",
+    "artist": "FANG Chen",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Beijing_Shichahai_1.jpg"
+  },
+  "32-3": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/At-Turaif_District_in_ad-Dir%27iyah_%289%29.jpg/960px-At-Turaif_District_in_ad-Dir%27iyah_%289%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:At-Turaif_District_in_ad-Dir%27iyah_(9).jpg",
+    "artist": "Radosław Botev",
+    "license": "CC BY 3.0 pl",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/pl/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:At-Turaif_District_in_ad-Dir%27iyah_(9).jpg"
+  },
+  "32-7": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Edge_of_the_World.jpg/960px-Edge_of_the_World.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Edge_of_the_World.jpg",
+    "artist": "S0lL0 TRAVELER",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Edge_of_the_World.jpg"
+  },
+  "34-2": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Den_lille_Havfrue.jpg/960px-Den_lille_Havfrue.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Den_lille_Havfrue.jpg",
+    "artist": "Olivier Bruchez",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Den_lille_Havfrue.jpg"
+  }
+}

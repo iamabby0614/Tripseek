@@ -1,0 +1,2148 @@
+{
+  "1": [
+    {
+      "name": "大阪城公園",
+      "name_en": "Osaka Castle Park",
+      "description": "以城郭、護城河與公園綠地為特色，適合認識大阪歷史，也能沿步道欣賞城市中的庭園景觀。",
+      "description_en": "Explore castle walls, moats and parkland for an introduction to Osaka’s history and urban gardens.",
+      "url": "https://osaka-info.jp/en/osaka/basic/popular-spot/"
+    },
+    {
+      "name": "道頓堀",
+      "name_en": "Dotonbori",
+      "description": "沿運河聚集招牌、餐廳與商店，是感受大阪熱鬧街景、尋找在地美食的代表街區。",
+      "description_en": "A lively canal-side district of bold signs, restaurants and shops, known for Osaka’s food culture.",
+      "url": "https://www.dotonbori.or.jp/en/"
+    },
+    {
+      "name": "黑門市場",
+      "name_en": "Kuromon Market",
+      "description": "以海鮮、生鮮與各式食物攤位聞名，可透過市場街道觀察大阪的飲食日常。",
+      "description_en": "A covered market known for seafood, fresh produce and food stalls, offering a look at Osaka’s everyday food culture.",
+      "url": "https://www.japan.travel/en/spot/1103/"
+    },
+    {
+      "name": "通天閣",
+      "name_en": "Tsutenkaku",
+      "description": "新世界街區的代表高塔，可搭配周邊商店與餐廳，感受大阪復古熱鬧的街景。",
+      "description_en": "A landmark tower in Shinsekai, surrounded by shops and restaurants with a nostalgic Osaka atmosphere.",
+      "url": "https://en.wikipedia.org/wiki/Tsutenkaku"
+    },
+    {
+      "name": "四天王寺",
+      "name_en": "Shitennō-ji",
+      "description": "大阪歷史悠久的佛寺，透過寺院建築與庭園，安排一段較安靜的文化散步。",
+      "description_en": "A historic Buddhist temple whose buildings and gardens offer a quieter cultural walk in Osaka.",
+      "url": "https://en.wikipedia.org/wiki/Shitenn%C5%8D-ji"
+    },
+    {
+      "name": "海遊館",
+      "name_en": "Osaka Aquarium Kaiyukan",
+      "description": "以環太平洋海洋生態為主題的水族館，適合搭配天保山周邊安排室內行程。",
+      "description_en": "An aquarium focused on Pacific marine environments, suitable for an indoor outing around Tempozan.",
+      "url": "https://en.wikipedia.org/wiki/Osaka_Aquarium_Kaiyukan"
+    },
+    {
+      "name": "梅田藍天大廈",
+      "name_en": "Umeda Sky Building",
+      "description": "以連接雙塔的空中庭園展望台著稱，可欣賞大阪市區建築與天際線，登台安排需查官方資訊。",
+      "description_en": "Twin towers linked by an observation deck offer views over Osaka’s skyline. Check official visitor arrangements.",
+      "url": "https://en.wikipedia.org/wiki/Umeda_Sky_Building"
+    },
+    {
+      "name": "住吉大社",
+      "name_en": "Sumiyoshi Taisha",
+      "description": "大阪具代表性的神社，朱紅橋梁與傳統建築形成特色，可安排一段認識在地信仰的散步。",
+      "description_en": "An important Osaka shrine with a red bridge and traditional buildings, suited to a cultural walk.",
+      "url": "https://en.wikipedia.org/wiki/Sumiyoshi_Taisha"
+    }
+  ],
+  "2": [
+    {
+      "name": "景福宮",
+      "name_en": "Gyeongbokgung Palace",
+      "description": "朝鮮王朝的代表宮殿之一，可欣賞宮門、殿宇與庭院，了解首爾的歷史建築。",
+      "description_en": "A major Joseon-era palace with ceremonial gates, halls and courtyards that introduce Seoul’s royal history.",
+      "url": "https://english.visitseoul.net/AboutSeoul"
+    },
+    {
+      "name": "北村韓屋村",
+      "name_en": "Bukchon Hanok Village",
+      "description": "傳統韓屋與坡道巷弄構成特色街景。這裡也有居民生活，走訪時應降低音量並遵守現場規範。",
+      "description_en": "Traditional hanok houses line hillside lanes. It is also a residential area, so keep noise down and respect local rules.",
+      "url": "https://english.visitseoul.net/AboutSeoul"
+    },
+    {
+      "name": "南山首爾塔",
+      "name_en": "N Seoul Tower",
+      "description": "位於南山上的城市地標，可將山林散步與首爾市景安排在同一段旅程中。",
+      "description_en": "A landmark on Namsan hill, combining wooded surroundings with views across Seoul.",
+      "url": "https://english.visitseoul.net/AboutSeoul"
+    },
+    {
+      "name": "昌德宮",
+      "name_en": "Changdeokgung",
+      "description": "朝鮮王朝宮殿與庭園順應地形布局，適合喜歡歷史建築的旅客；部分區域需確認預約。",
+      "description_en": "A Joseon palace whose buildings and gardens follow the terrain. Check reservation rules for restricted areas.",
+      "url": "https://en.wikipedia.org/wiki/Changdeokgung"
+    },
+    {
+      "name": "明洞",
+      "name_en": "Myeong-dong",
+      "description": "首爾知名購物街區，餐廳、商店與街頭小吃集中，適合安排城市散步與用餐。",
+      "description_en": "A central shopping district with restaurants, shops and street food for an urban walk and meal.",
+      "url": "https://en.wikipedia.org/wiki/Myeong-dong"
+    },
+    {
+      "name": "東大門設計廣場",
+      "name_en": "Dongdaemun Design Plaza",
+      "description": "以流線建築外觀與設計展覽聞名，可把建築觀察、展覽與周邊街區安排在一起。",
+      "description_en": "A design landmark known for flowing architecture, exhibitions and the surrounding Dongdaemun district.",
+      "url": "https://en.wikipedia.org/wiki/Dongdaemun_Design_Plaza"
+    },
+    {
+      "name": "清溪川",
+      "name_en": "Cheonggyecheon",
+      "description": "穿越首爾市中心的水岸步道，可沿溪散步，搭配附近商圈與歷史街區安排城市行程。",
+      "description_en": "A streamside walking route through central Seoul, close to shopping districts and historic neighbourhoods.",
+      "url": "https://en.wikipedia.org/wiki/Cheonggyecheon"
+    },
+    {
+      "name": "仁寺洞",
+      "name_en": "Insa-dong",
+      "description": "以藝廊、工藝商店與傳統茶館著稱的街區，適合步行尋找韓國文化與生活風格。",
+      "description_en": "A district of galleries, craft shops and traditional teahouses for exploring Korean culture on foot.",
+      "url": "https://en.wikipedia.org/wiki/Insa-dong"
+    }
+  ],
+  "3": [
+    {
+      "name": "大皇宮",
+      "name_en": "The Grand Palace",
+      "description": "曼谷的重要王室建築群，以宮殿與泰式裝飾展現歷史文化；入內前需確認服裝與參觀規範。",
+      "description_en": "Bangkok’s historic royal complex showcases Thai architecture and decoration. Check dress and visitor rules before entering.",
+      "url": "https://www.royalgrandpalace.th/en/home"
+    },
+    {
+      "name": "鄭王廟",
+      "name_en": "Wat Arun",
+      "description": "矗立在昭披耶河畔，以高聳佛塔和精緻裝飾著稱，可搭配河岸景觀一同欣賞。",
+      "description_en": "A riverside temple recognised for its tall central prang and detailed decoration along the Chao Phraya.",
+      "url": "https://www.tourismthailand.org/Attraction/wat-arun-ratchawararam-ratchawaramahawihan"
+    },
+    {
+      "name": "昭披耶河沿岸",
+      "name_en": "Chao Phraya riverside",
+      "description": "河岸串連寺廟、社區與城市景觀，可用河畔散步或水上交通觀察曼谷不同面貌。",
+      "description_en": "The river links temples, neighbourhoods and city views, offering a different perspective on Bangkok from its banks and boats.",
+      "url": "https://www.tourismthailand.org/"
+    },
+    {
+      "name": "臥佛寺",
+      "name_en": "Wat Pho",
+      "description": "以大型臥佛與寺院建築著稱，可搭配老城區步行路線；參訪時需遵守寺廟服裝規範。",
+      "description_en": "A temple known for its reclining Buddha and historic buildings. Observe dress rules when visiting.",
+      "url": "https://en.wikipedia.org/wiki/Wat_Pho"
+    },
+    {
+      "name": "恰圖恰週末市集",
+      "name_en": "Chatuchak Weekend Market",
+      "description": "規模龐大的市集，攤位涵蓋服飾、工藝與飲食；出發前應確認各區營業日。",
+      "description_en": "A large market for clothing, crafts and food. Check which sections operate on your travel dates.",
+      "url": "https://en.wikipedia.org/wiki/Chatuchak_Weekend_Market"
+    },
+    {
+      "name": "倫披尼公園",
+      "name_en": "Lumphini Park",
+      "description": "曼谷市中心的綠地與湖畔步道，適合在城市行程之間安排散步與休息。",
+      "description_en": "A central park with green spaces and lakeside paths for a break between Bangkok sightseeing stops.",
+      "url": "https://en.wikipedia.org/wiki/Lumphini_Park"
+    },
+    {
+      "name": "金山寺",
+      "name_en": "Wat Saket",
+      "description": "以金色佛塔與高處視野著稱，可沿階梯認識寺廟建築，參訪時需配合宗教場所規範。",
+      "description_en": "A temple known for its golden mount and elevated views. Expect stairs and respect religious visitor rules.",
+      "url": "https://en.wikipedia.org/wiki/Wat_Saket"
+    },
+    {
+      "name": "金湯普森故居",
+      "name_en": "Jim Thompson House",
+      "description": "由傳統泰式木屋構成的博物館，可透過建築與收藏認識泰國藝術及絲綢文化。",
+      "description_en": "A museum of traditional Thai wooden houses and art collections associated with Thailand’s silk heritage.",
+      "url": "https://en.wikipedia.org/wiki/Jim_Thompson_House"
+    }
+  ],
+  "4": [
+    {
+      "name": "美溪沙灘",
+      "name_en": "My Khe Beach",
+      "description": "峴港的代表海灘之一，以寬闊沙岸與海景吸引旅客，適合海邊散步與放鬆。",
+      "description_en": "One of Da Nang’s best-known beaches, with a broad sandy shore for coastal walks and relaxed sea views.",
+      "url": "https://danangfantasticity.com/en"
+    },
+    {
+      "name": "五行山",
+      "name_en": "Marble Mountains",
+      "description": "由石灰岩山丘、洞穴與寺廟構成，兼具自然與宗教景觀；部分路段需要走階梯。",
+      "description_en": "A group of limestone hills with caves and temples. Some routes involve stairs through natural and religious settings.",
+      "url": "https://danangfantasticity.com/en"
+    },
+    {
+      "name": "山茶半島",
+      "name_en": "Son Tra Peninsula",
+      "description": "鄰近市區的半島，結合山林、海岸與寺廟景觀，適合安排自然風景路線。",
+      "description_en": "A peninsula near the city with forested hills, coastal scenery and temples for a nature-focused outing.",
+      "url": "https://danangfantasticity.com/en"
+    },
+    {
+      "name": "龍橋",
+      "name_en": "Dragon Bridge (Da Nang)",
+      "description": "橫跨韓江的龍形橋梁，是峴港市區地標，可結合兩岸步道欣賞河岸景觀。",
+      "description_en": "A dragon-shaped bridge across the Han River, easily combined with walks along Da Nang’s riverbanks.",
+      "url": "https://en.wikipedia.org/wiki/Dragon_Bridge_(Da_Nang)"
+    },
+    {
+      "name": "占婆雕刻博物館",
+      "name_en": "Museum of Cham Sculpture",
+      "description": "收藏占婆藝術與雕刻文物，可透過展品認識越南中部的歷史與文化。",
+      "description_en": "A collection of Cham art and sculpture introducing the history and culture of central Vietnam.",
+      "url": "https://en.wikipedia.org/wiki/Museum_of_Cham_Sculpture"
+    },
+    {
+      "name": "會安古城（近郊）",
+      "name_en": "Hội An",
+      "description": "鄰近峴港的歷史城鎮，傳統建築與河岸街道適合步行探索，需另留往返交通時間。",
+      "description_en": "A historic town near Da Nang with traditional buildings and riverside streets. Allow time for the return journey.",
+      "url": "https://en.wikipedia.org/wiki/H%E1%BB%99i_An"
+    },
+    {
+      "name": "韓江橋",
+      "name_en": "Hàn River Bridge",
+      "description": "峴港韓江上的城市橋梁地標，可搭配兩岸步道與市區餐飲安排輕鬆的河畔行程。",
+      "description_en": "A bridge across Da Nang’s Han River, easily combined with riverside walks and nearby dining.",
+      "url": "https://en.wikipedia.org/wiki/H%C3%A0n_River_Bridge"
+    },
+    {
+      "name": "巴拿山（近郊）",
+      "name_en": "Bà Nà Hills",
+      "description": "峴港近郊的山區旅遊地，以纜車與高處景觀吸引旅客，需另留往返交通與園區費用。",
+      "description_en": "A mountain resort near Da Nang known for cable cars and elevated scenery. Allow for travel time and admission costs.",
+      "url": "https://en.wikipedia.org/wiki/B%C3%A0_N%C3%A0_Hills"
+    }
+  ],
+  "5": [
+    {
+      "name": "濱海灣花園",
+      "name_en": "Gardens by the Bay",
+      "description": "結合植物景觀、溫室與擎天樹的濱海花園，是探索新加坡城市綠化與園藝設計的代表地點。",
+      "description_en": "A waterfront garden combining plant collections, conservatories and Supertrees, highlighting Singapore’s garden-city design.",
+      "url": "https://www.gardensbythebay.com.sg/"
+    },
+    {
+      "name": "魚尾獅公園",
+      "name_en": "Merlion Park",
+      "description": "魚尾獅雕像面向濱海灣，周邊步道可欣賞城市天際線，是認識新加坡地標的經典起點。",
+      "description_en": "The Merlion faces Marina Bay, with waterfront paths and skyline views that introduce Singapore’s familiar landmarks.",
+      "url": "https://www.visitsingapore.com/see-do-singapore/recreation-leisure/viewpoints/merlion-park/"
+    },
+    {
+      "name": "牛車水",
+      "name_en": "Chinatown",
+      "description": "傳統街屋、宗教建築與飲食文化交會的街區，適合步行認識新加坡多元的城市歷史。",
+      "description_en": "A neighbourhood of historic shophouses, religious sites and food culture, reflecting Singapore’s diverse urban history.",
+      "url": "https://www.visitsingapore.com/"
+    },
+    {
+      "name": "新加坡植物園",
+      "name_en": "Singapore Botanic Gardens",
+      "description": "結合熱帶植物、湖泊與步道的歷史花園，適合喜歡自然與慢步調的旅客。",
+      "description_en": "Historic tropical gardens with plant collections, lakes and paths for a slower nature-focused outing.",
+      "url": "https://en.wikipedia.org/wiki/Singapore_Botanic_Gardens"
+    },
+    {
+      "name": "聖淘沙",
+      "name_en": "Sentosa",
+      "description": "以海灘與休閒設施構成的島嶼旅遊區，可依預算選擇海邊散步或付費景點。",
+      "description_en": "An island leisure area with beaches and attractions, offering both coastal walks and paid activities.",
+      "url": "https://en.wikipedia.org/wiki/Sentosa"
+    },
+    {
+      "name": "小印度",
+      "name_en": "Little India, Singapore",
+      "description": "色彩鮮明的街屋、商店與宗教建築交會，適合認識新加坡多元社區與飲食文化。",
+      "description_en": "A neighbourhood of colourful shophouses, shops and religious sites reflecting Singapore’s diverse communities.",
+      "url": "https://en.wikipedia.org/wiki/Little_India%2C_Singapore"
+    },
+    {
+      "name": "新加坡國家美術館",
+      "name_en": "National Gallery Singapore",
+      "description": "由歷史公共建築改建的美術館，以新加坡與東南亞藝術館藏為特色，適合室內文化行程。",
+      "description_en": "A gallery in historic civic buildings, featuring Singaporean and Southeast Asian art for a cultural indoor visit.",
+      "url": "https://en.wikipedia.org/wiki/National_Gallery_Singapore"
+    },
+    {
+      "name": "濱海藝術中心",
+      "name_en": "Esplanade – Theatres on the Bay",
+      "description": "濱海灣旁的表演藝術建築，以獨特外觀與水岸空間著稱，可搭配周邊步道欣賞城市景觀。",
+      "description_en": "A waterfront performing-arts complex recognised for its distinctive exterior, close to Marina Bay walking routes.",
+      "url": "https://en.wikipedia.org/wiki/Esplanade_%E2%80%93_Theatres_on_the_Bay"
+    }
+  ],
+  "6": [
+    {
+      "name": "雙峰塔",
+      "name_en": "Petronas Twin Towers",
+      "description": "吉隆坡的代表高樓地標，雙塔造型與周邊城市公園形成鮮明景觀，適合認識城市天際線。",
+      "description_en": "Kuala Lumpur’s signature twin towers form a distinctive skyline alongside the surrounding urban park.",
+      "url": "https://www.malaysia.travel/explore/top-places-to-visit-in-kuala-lumpur"
+    },
+    {
+      "name": "獨立廣場",
+      "name_en": "Merdeka Square",
+      "description": "具歷史意義的市中心廣場，周圍可見殖民時期建築，適合以散步方式認識吉隆坡。",
+      "description_en": "A historic central square surrounded by colonial-era buildings, suitable for exploring Kuala Lumpur on foot.",
+      "url": "https://www.malaysia.travel/explore/top-places-to-visit-in-kuala-lumpur"
+    },
+    {
+      "name": "黑風洞（近郊）",
+      "name_en": "Batu Caves (nearby)",
+      "description": "位於吉隆坡近郊的石灰岩洞穴與印度教聖地，以階梯、洞穴和宗教建築構成特色景觀。",
+      "description_en": "Limestone caves and a Hindu religious complex outside Kuala Lumpur, known for its staircase and cave setting.",
+      "url": "https://www.malaysia.travel/explore/top-places-to-visit-in-kuala-lumpur"
+    },
+    {
+      "name": "吉隆坡塔",
+      "name_en": "Kuala Lumpur Tower",
+      "description": "市區高塔與周邊城市景觀相映，是認識吉隆坡天際線的另一個經典地標。",
+      "description_en": "A city tower offering another perspective on Kuala Lumpur’s skyline and surrounding urban landscape.",
+      "url": "https://en.wikipedia.org/wiki/Kuala_Lumpur_Tower"
+    },
+    {
+      "name": "茨廠街",
+      "name_en": "Petaling Street",
+      "description": "吉隆坡唐人街的重要街道，聚集市場、餐館與街屋，可搭配附近歷史街區步行。",
+      "description_en": "A central Chinatown street of markets, restaurants and shophouses, close to other historic neighbourhoods.",
+      "url": "https://en.wikipedia.org/wiki/Petaling_Street"
+    },
+    {
+      "name": "吉隆坡飛禽公園",
+      "name_en": "Kuala Lumpur Bird Park",
+      "description": "以鳥類與園林環境為特色的園區，適合喜歡自然觀察與戶外散步的旅客。",
+      "description_en": "A bird park set in landscaped grounds, suitable for nature observation and an outdoor walk.",
+      "url": "https://en.wikipedia.org/wiki/Kuala_Lumpur_Bird_Park"
+    },
+    {
+      "name": "伊斯蘭藝術博物館",
+      "name_en": "Islamic Arts Museum Malaysia",
+      "description": "展示伊斯蘭藝術、工藝與建築模型的博物館，可透過館藏認識不同地區的文化。",
+      "description_en": "A museum of Islamic art, craftsmanship and architectural models introducing cultural traditions from different regions.",
+      "url": "https://en.wikipedia.org/wiki/Islamic_Arts_Museum_Malaysia"
+    },
+    {
+      "name": "天后宮",
+      "name_en": "Thean Hou Temple",
+      "description": "以中式建築、庭院與宗教文化為特色的寺廟，可搭配城市景觀認識吉隆坡多元信仰。",
+      "description_en": "A temple of Chinese architectural forms and courtyards, reflecting Kuala Lumpur’s diverse religious heritage.",
+      "url": "https://en.wikipedia.org/wiki/Thean_Hou_Temple"
+    }
+  ],
+  "7": [
+    {
+      "name": "王城區",
+      "name_en": "Intramuros",
+      "description": "馬尼拉歷史悠久的城牆區，可沿街道探索教堂、城門與廣場，了解城市的殖民時期歷史。",
+      "description_en": "Manila’s historic walled district contains churches, gates and squares linked to the city’s colonial past.",
+      "url": "https://intramuros.gov.ph/"
+    },
+    {
+      "name": "黎剎公園",
+      "name_en": "Rizal Park",
+      "description": "以菲律賓民族英雄黎剎命名的城市公園，結合紀念設施、草地與步道。",
+      "description_en": "An urban park named for national hero José Rizal, featuring monuments, lawns and walking paths.",
+      "url": "https://npdc.gov.ph/rizal-park/"
+    },
+    {
+      "name": "菲律賓國家博物館",
+      "name_en": "National Museum of the Philippines",
+      "description": "透過藝術、考古與自然歷史等館藏，認識菲律賓文化與環境，適合喜歡室內文化行程的旅客。",
+      "description_en": "Museum collections introduce Philippine art, archaeology and natural history, offering a cultural indoor itinerary.",
+      "url": "https://www.nationalmuseum.gov.ph/"
+    },
+    {
+      "name": "聖地牙哥堡",
+      "name_en": "Fort Santiago",
+      "description": "位於王城區的歷史堡壘，可透過城牆、庭院與紀念空間認識馬尼拉的歷史。",
+      "description_en": "A historic fortress in Intramuros with walls, courtyards and memorial spaces linked to Manila’s past.",
+      "url": "https://en.wikipedia.org/wiki/Fort_Santiago"
+    },
+    {
+      "name": "聖奧古斯丁教堂",
+      "name_en": "San Agustin Church (Manila)",
+      "description": "王城區的重要歷史教堂，以建築與宗教文化著稱；參觀需留意宗教活動安排。",
+      "description_en": "A historic Intramuros church known for its architecture and religious heritage. Respect ongoing services.",
+      "url": "https://en.wikipedia.org/wiki/San_Agustin_Church_(Manila)"
+    },
+    {
+      "name": "馬尼拉灣",
+      "name_en": "Manila Bay",
+      "description": "海灣沿岸展現城市與海景，可安排濱海散步，並依天氣與現場狀況調整路線。",
+      "description_en": "A bay framing the city’s waterfront, suitable for a coastal walk adjusted to weather and local conditions.",
+      "url": "https://en.wikipedia.org/wiki/Manila_Bay"
+    },
+    {
+      "name": "馬尼拉主教座堂",
+      "name_en": "Manila Cathedral",
+      "description": "位於王城區的代表教堂，可搭配附近廣場與歷史街道參訪，應尊重宗教活動安排。",
+      "description_en": "A landmark cathedral in Intramuros, near historic streets and squares. Respect ongoing religious services.",
+      "url": "https://en.wikipedia.org/wiki/Manila_Cathedral"
+    },
+    {
+      "name": "岷倫洛",
+      "name_en": "Binondo",
+      "description": "馬尼拉歷史悠久的唐人街，商店、餐館與宗教建築交會，適合步行探索城市飲食文化。",
+      "description_en": "Manila’s historic Chinatown combines shops, restaurants and religious buildings for a food-focused neighbourhood walk.",
+      "url": "https://en.wikipedia.org/wiki/Binondo"
+    }
+  ],
+  "8": [
+    {
+      "name": "烏布",
+      "name_en": "Ubud",
+      "description": "以藝術、傳統文化與周邊田園景觀著稱，可把街區散步、工藝與自然風景串成旅程。",
+      "description_en": "Known for arts, traditional culture and surrounding rural scenery, Ubud combines craft, neighbourhood walks and nature.",
+      "url": "https://www.indonesia.travel/us/en"
+    },
+    {
+      "name": "海神廟",
+      "name_en": "Tanah Lot",
+      "description": "坐落於海岸岩石上的寺廟景觀，寺廟與海浪相映；參觀範圍需依潮汐與現場規定確認。",
+      "description_en": "A temple setting on a coastal rock, framed by the sea. Access depends on tides and site rules.",
+      "url": "https://www.indonesia.travel/us/en"
+    },
+    {
+      "name": "烏魯瓦圖",
+      "name_en": "Uluwatu",
+      "description": "以海崖與寺廟景觀聞名的地區，可感受峇里島南端的海岸風貌與宗教文化。",
+      "description_en": "A southern Bali area known for clifftop temple scenery and dramatic coastal landscapes.",
+      "url": "https://www.indonesia.travel/us/en"
+    },
+    {
+      "name": "烏布猴林",
+      "name_en": "Ubud Monkey Forest",
+      "description": "結合森林步道、寺廟與獼猴生態的景點，參訪時應遵守園區規定並保管隨身物品。",
+      "description_en": "A forest sanctuary with paths, temples and macaques. Follow site rules and keep belongings secure.",
+      "url": "https://en.wikipedia.org/wiki/Ubud_Monkey_Forest"
+    },
+    {
+      "name": "德哥拉朗梯田",
+      "name_en": "Tegallalang",
+      "description": "烏布周邊的梯田景觀，適合喜歡田園與自然風景的旅客；步道狀況依現場為準。",
+      "description_en": "Rice-terrace scenery near Ubud for travellers interested in rural landscapes. Check local path conditions.",
+      "url": "https://en.wikipedia.org/wiki/Tegallalang"
+    },
+    {
+      "name": "聖泉寺",
+      "name_en": "Tirta Empul",
+      "description": "以泉水與宗教儀式聞名的寺廟，可認識峇里島信仰文化，參訪時需尊重當地禮俗。",
+      "description_en": "A temple associated with spring water and religious rituals, offering an introduction to Balinese spiritual traditions.",
+      "url": "https://en.wikipedia.org/wiki/Tirta_Empul"
+    },
+    {
+      "name": "烏倫達努布拉坦寺",
+      "name_en": "Ulun Danu Beratan Temple",
+      "description": "位於布拉坦湖畔的寺廟景觀，結合湖面、山地與傳統建築，需規劃山區往返交通。",
+      "description_en": "A temple on Lake Beratan framed by highland scenery. Plan transport for a trip into Bali’s mountains.",
+      "url": "https://en.wikipedia.org/wiki/Ulun_Danu_Beratan_Temple"
+    },
+    {
+      "name": "象窟",
+      "name_en": "Goa Gajah",
+      "description": "以洞窟入口雕刻、庭院與宗教遺跡構成特色，可搭配烏布周邊認識峇里島歷史文化。",
+      "description_en": "A historic sanctuary near Ubud with a carved cave entrance, courtyards and religious remains.",
+      "url": "https://en.wikipedia.org/wiki/Goa_Gajah"
+    }
+  ],
+  "9": [
+    {
+      "name": "太平山頂",
+      "name_en": "The Peak",
+      "description": "香港著名的高處觀景區，可俯瞰城市高樓與維多利亞港，並安排山頂周邊步道散步。",
+      "description_en": "A hilltop area overlooking Hong Kong’s towers and Victoria Harbour, with walking routes around the Peak.",
+      "url": "https://www.discoverhongkong.com/eng/place-to-go/travel.guide-the-peak.html"
+    },
+    {
+      "name": "維多利亞港",
+      "name_en": "Victoria Harbour",
+      "description": "香港兩岸天際線的代表景觀，可沿海濱步道欣賞港灣、船隻與城市建築。",
+      "description_en": "The harbour frames Hong Kong’s skyline, with promenades offering views of boats, waterfronts and city buildings.",
+      "url": "https://www.discoverhongkong.com/eng/index.html"
+    },
+    {
+      "name": "昂坪",
+      "name_en": "Ngong Ping",
+      "description": "大嶼山的山地旅遊區，周邊有天壇大佛與寶蓮禪寺，可結合自然景觀與文化參訪。",
+      "description_en": "A mountain destination on Lantau Island near the Big Buddha and Po Lin Monastery, combining scenery and culture.",
+      "url": "https://www.discoverhongkong.com/eng/index.html"
+    },
+    {
+      "name": "星光大道",
+      "name_en": "Avenue of Stars, Hong Kong",
+      "description": "尖沙咀海濱的電影主題步道，可一邊認識香港電影文化，一邊欣賞維多利亞港。",
+      "description_en": "A film-themed promenade in Tsim Sha Tsui combining Hong Kong cinema heritage with harbour views.",
+      "url": "https://en.wikipedia.org/wiki/Avenue_of_Stars%2C_Hong_Kong"
+    },
+    {
+      "name": "香港歷史博物館",
+      "name_en": "Hong Kong Museum of History",
+      "description": "透過歷史文物與展覽認識香港發展，適合安排室內文化行程；展區內容需查看公告。",
+      "description_en": "Historical objects and exhibitions introduce Hong Kong’s development. Check current gallery arrangements before visiting.",
+      "url": "https://en.wikipedia.org/wiki/Hong_Kong_Museum_of_History"
+    },
+    {
+      "name": "赤柱",
+      "name_en": "Stanley, Hong Kong",
+      "description": "港島南部的海濱街區，結合市集、海景與步道，適合安排較悠閒的半日行程。",
+      "description_en": "A southern Hong Kong Island neighbourhood with markets, waterfront scenery and relaxed walking routes.",
+      "url": "https://en.wikipedia.org/wiki/Stanley%2C_Hong_Kong"
+    },
+    {
+      "name": "黃大仙祠",
+      "name_en": "Wong Tai Sin Temple",
+      "description": "香港具代表性的宗教場所，結合殿宇、庭園與在地信仰文化，參訪時需尊重禮拜秩序。",
+      "description_en": "A religious landmark of halls and gardens reflecting local spiritual traditions. Respect worshippers while visiting.",
+      "url": "https://en.wikipedia.org/wiki/Wong_Tai_Sin_Temple"
+    },
+    {
+      "name": "南蓮園池",
+      "name_en": "Nan Lian Garden",
+      "description": "以池塘、木構建築與園林設計構成景觀的城市花園，適合在觀光行程中安排安靜散步。",
+      "description_en": "A landscaped city garden of ponds and wooden structures, offering a quieter walk between sightseeing stops.",
+      "url": "https://en.wikipedia.org/wiki/Nan_Lian_Garden"
+    }
+  ],
+  "10": [
+    {
+      "name": "雪梨歌劇院",
+      "name_en": "Sydney Opera House",
+      "description": "位於港灣邊的表演藝術地標，以帆形屋頂聞名，可從海濱欣賞建築與雪梨港景觀。",
+      "description_en": "A performing-arts landmark on the harbour, recognised for its sail-like roof and waterfront setting.",
+      "url": "https://www.australia.com/en/places/sydney-and-surrounds.html"
+    },
+    {
+      "name": "雪梨港灣大橋",
+      "name_en": "Sydney Harbour Bridge",
+      "description": "橫跨雪梨港的鋼拱橋，是城市天際線的重要地標，可與環形碼頭周邊行程一同規劃。",
+      "description_en": "A steel arch bridge spanning Sydney Harbour and a defining part of the city skyline near Circular Quay.",
+      "url": "https://www.australia.com/en/places/sydney-and-surrounds.html"
+    },
+    {
+      "name": "邦代海灘",
+      "name_en": "Bondi Beach",
+      "description": "雪梨具代表性的海灘，結合沙岸、海浪與周邊海岸步道，適合喜歡戶外與海景的旅客。",
+      "description_en": "A well-known Sydney beach with sand, surf and nearby coastal walking routes for outdoor travellers.",
+      "url": "https://www.australia.com/en/places/sydney-and-surrounds.html"
+    },
+    {
+      "name": "皇家植物園",
+      "name_en": "Royal Botanic Garden, Sydney",
+      "description": "位於港灣旁的植物園，以綠地與水岸景觀串連市中心地標，適合步行探索。",
+      "description_en": "Harbourside gardens whose paths and green spaces connect with central Sydney’s waterfront landmarks.",
+      "url": "https://en.wikipedia.org/wiki/Royal_Botanic_Garden%2C_Sydney"
+    },
+    {
+      "name": "岩石區",
+      "name_en": "The Rocks, New South Wales",
+      "description": "雪梨港旁的歷史街區，石造建築、巷道與商店構成特色，可搭配環形碼頭散步。",
+      "description_en": "A historic harbour district of stone buildings, lanes and shops, close to Circular Quay.",
+      "url": "https://en.wikipedia.org/wiki/The_Rocks%2C_New_South_Wales"
+    },
+    {
+      "name": "塔朗加動物園",
+      "name_en": "Taronga Zoo",
+      "description": "位於港灣北岸的動物園，結合動物展示與城市海港景觀，需另留交通及參觀時間。",
+      "description_en": "A zoo on the harbour’s northern shore, combining animal exhibits with views across Sydney Harbour.",
+      "url": "https://en.wikipedia.org/wiki/Taronga_Zoo"
+    },
+    {
+      "name": "曼利海灘",
+      "name_en": "Manly Beach",
+      "description": "雪梨北部的海灘與海濱街區，可搭配渡輪及沿岸步道，安排較悠閒的戶外行程。",
+      "description_en": "A northern Sydney beach and seaside neighbourhood, suited to a relaxed outing with ferry travel and coastal walks.",
+      "url": "https://en.wikipedia.org/wiki/Manly_Beach"
+    },
+    {
+      "name": "達令港",
+      "name_en": "Darling Harbour",
+      "description": "市中心的水岸休閒區，聚集餐飲與文化設施，可沿港灣步道散步並依興趣選擇景點。",
+      "description_en": "A central waterfront precinct with dining and cultural venues, connected by harbour walking paths.",
+      "url": "https://en.wikipedia.org/wiki/Darling_Harbour"
+    }
+  ],
+  "11": [
+    {
+      "name": "艾菲爾鐵塔",
+      "name_en": "Eiffel Tower",
+      "description": "塞納河畔的巴黎地標，鐵構造與周邊公園景觀相互呼應，可安排河岸步行路線。",
+      "description_en": "Paris’s iron landmark by the Seine, surrounded by parkland and riverside walking routes.",
+      "url": "https://parisjetaime.com/eng/"
+    },
+    {
+      "name": "羅浮宮",
+      "name_en": "Louvre Museum",
+      "description": "由歷史宮殿轉變而來的大型博物館，館藏涵蓋多個文明與藝術時期，適合預先挑選參觀主題。",
+      "description_en": "A former palace housing collections across civilisations and artistic periods; choosing a theme helps plan a visit.",
+      "url": "https://parisjetaime.com/eng/"
+    },
+    {
+      "name": "蒙馬特",
+      "name_en": "Montmartre",
+      "description": "以丘陵街道、藝術氛圍與聖心堂周邊景觀著稱，適合透過步行探索巴黎街區。",
+      "description_en": "A hilltop district of winding streets, artistic associations and views around Sacré-Cœur.",
+      "url": "https://parisjetaime.com/eng/"
+    },
+    {
+      "name": "奧賽博物館",
+      "name_en": "Musée d'Orsay",
+      "description": "由舊火車站改建的藝術博物館，以十九世紀藝術館藏與車站建築空間聞名。",
+      "description_en": "An art museum in a former railway station, known for nineteenth-century collections and its historic interior.",
+      "url": "https://en.wikipedia.org/wiki/Mus%C3%A9e_d'Orsay"
+    },
+    {
+      "name": "巴黎聖母院",
+      "name_en": "Notre-Dame de Paris",
+      "description": "位於西堤島的哥德式教堂，是巴黎重要歷史地標；進入方式與開放區域請查官方公告。",
+      "description_en": "A Gothic cathedral on the Île de la Cité and a major Paris landmark. Check official access arrangements.",
+      "url": "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris"
+    },
+    {
+      "name": "盧森堡公園",
+      "name_en": "Jardin du Luxembourg",
+      "description": "結合庭園、池塘與林蔭步道的城市公園，適合在博物館與街區行程之間放鬆。",
+      "description_en": "A city garden with lawns, a pond and tree-lined paths for a pause between museums and neighbourhood walks.",
+      "url": "https://en.wikipedia.org/wiki/Jardin_du_Luxembourg"
+    },
+    {
+      "name": "凱旋門",
+      "name_en": "Arc de Triomphe",
+      "description": "位於戴高樂廣場的巴黎地標，以紀念建築與城市軸線景觀著稱，登台需確認入場安排。",
+      "description_en": "A monumental landmark on Place Charles de Gaulle, associated with Paris’s grand avenues. Check terrace access.",
+      "url": "https://en.wikipedia.org/wiki/Arc_de_Triomphe"
+    },
+    {
+      "name": "聖禮拜堂",
+      "name_en": "Sainte-Chapelle",
+      "description": "以高聳彩繪玻璃窗著稱的哥德式禮拜堂，可搭配西堤島周邊安排歷史建築行程。",
+      "description_en": "A Gothic chapel known for tall stained-glass windows, close to other historic sites on the Île de la Cité.",
+      "url": "https://en.wikipedia.org/wiki/Sainte-Chapelle"
+    }
+  ],
+  "12": [
+    {
+      "name": "大英博物館",
+      "name_en": "British Museum",
+      "description": "館藏涵蓋多個文明與歷史時期，可從考古文物與藝術品認識不同文化。",
+      "description_en": "Collections spanning many civilisations and periods introduce cultures through archaeology and art.",
+      "url": "https://www.britishmuseum.org/"
+    },
+    {
+      "name": "西敏寺",
+      "name_en": "Westminster Abbey",
+      "description": "與英國王室歷史關係密切的教堂，以哥德式建築與歷史紀念空間著稱。",
+      "description_en": "A Gothic church closely connected with British royal history, with significant memorials and ceremonial spaces.",
+      "url": "https://www.westminster-abbey.org/visit-us"
+    },
+    {
+      "name": "倫敦塔橋",
+      "name_en": "Tower Bridge",
+      "description": "泰晤士河上的經典橋梁地標，以雙塔與可開合橋面聞名，可結合河岸散步。",
+      "description_en": "A Thames landmark known for its twin towers and lifting roadway, easily combined with riverside walks.",
+      "url": "https://www.towerbridge.org.uk/"
+    },
+    {
+      "name": "白金漢宮",
+      "name_en": "Buckingham Palace",
+      "description": "英國王室相關的代表建築，可從周邊廣場與公園欣賞；內部參觀需確認季節與預約。",
+      "description_en": "A royal landmark viewed from surrounding squares and parks. Interior access depends on seasonal bookings.",
+      "url": "https://en.wikipedia.org/wiki/Buckingham_Palace"
+    },
+    {
+      "name": "倫敦眼",
+      "name_en": "London Eye",
+      "description": "泰晤士河南岸的大型觀景摩天輪，可與河岸步道及西敏周邊地標一同規劃。",
+      "description_en": "A large observation wheel on the South Bank, close to riverside paths and Westminster landmarks.",
+      "url": "https://en.wikipedia.org/wiki/London_Eye"
+    },
+    {
+      "name": "海德公園",
+      "name_en": "Hyde Park, London",
+      "description": "倫敦市中心的大型綠地，湖泊與步道適合散步休息，可安排在城市觀光行程之間。",
+      "description_en": "A large central London park with lakeside scenery and paths for a break from city sightseeing.",
+      "url": "https://en.wikipedia.org/wiki/Hyde_Park%2C_London"
+    },
+    {
+      "name": "倫敦塔",
+      "name_en": "Tower of London",
+      "description": "泰晤士河畔的歷史堡壘，結合城牆、王室歷史與展覽，可搭配倫敦塔橋一同參觀。",
+      "description_en": "A historic fortress beside the Thames, featuring walls, royal history and exhibitions near Tower Bridge.",
+      "url": "https://en.wikipedia.org/wiki/Tower_of_London"
+    },
+    {
+      "name": "國家藝廊",
+      "name_en": "National Gallery",
+      "description": "位於特拉法加廣場的美術館，館藏涵蓋多個時期的歐洲繪畫，適合藝術與室內行程。",
+      "description_en": "A gallery on Trafalgar Square with European paintings from different periods, suited to an indoor art visit.",
+      "url": "https://en.wikipedia.org/wiki/National_Gallery"
+    }
+  ],
+  "13": [
+    {
+      "name": "格里斐斯天文台",
+      "name_en": "Griffith Observatory",
+      "description": "位於山坡上的天文與科普地標，周邊可欣賞洛杉磯市景，適合結合展覽與戶外景觀。",
+      "description_en": "A hillside astronomy landmark with science exhibits and views across Los Angeles.",
+      "url": "https://www.discoverlosangeles.com/"
+    },
+    {
+      "name": "聖塔莫尼卡海灘",
+      "name_en": "Santa Monica Beach",
+      "description": "結合沙灘、碼頭與海濱生活的區域，可安排沿岸散步，感受南加州的海邊氛圍。",
+      "description_en": "A beach and pier area with coastal promenades that reflect Southern California’s seaside atmosphere.",
+      "url": "https://www.discoverlosangeles.com/"
+    },
+    {
+      "name": "蓋蒂中心",
+      "name_en": "Getty Center",
+      "description": "以藝術收藏、建築與花園聞名的文化園區，兼具室內展覽與山坡景觀。",
+      "description_en": "A cultural campus combining art collections, architecture, gardens and hillside views.",
+      "url": "https://www.discoverlosangeles.com/"
+    },
+    {
+      "name": "好萊塢星光大道",
+      "name_en": "Hollywood Walk of Fame",
+      "description": "以人行道上的名人星形標記著稱，可搭配好萊塢街區認識洛杉磯電影文化。",
+      "description_en": "A Hollywood streetscape of celebrity pavement stars, connected with Los Angeles’s entertainment heritage.",
+      "url": "https://en.wikipedia.org/wiki/Hollywood_Walk_of_Fame"
+    },
+    {
+      "name": "布洛德美術館",
+      "name_en": "The Broad",
+      "description": "洛杉磯市中心的當代藝術美術館，以館藏與建築吸引旅客，出發前應確認入場安排。",
+      "description_en": "A downtown contemporary art museum known for its collection and architecture. Check admission arrangements.",
+      "url": "https://en.wikipedia.org/wiki/The_Broad"
+    },
+    {
+      "name": "威尼斯海灘",
+      "name_en": "Venice, Los Angeles",
+      "description": "結合海灘、海濱步道與多元街頭文化的區域，適合喜歡戶外散步與海景的旅客。",
+      "description_en": "A coastal neighbourhood with beaches, a boardwalk and varied street culture for an outdoor visit.",
+      "url": "https://en.wikipedia.org/wiki/Venice%2C_Los_Angeles"
+    },
+    {
+      "name": "華特迪士尼音樂廳",
+      "name_en": "Walt Disney Concert Hall",
+      "description": "洛杉磯市中心的音樂廳，以金屬曲面建築聞名，可搭配藝術街區欣賞城市建築。",
+      "description_en": "A downtown concert hall recognised for curved metal architecture, close to other cultural landmarks.",
+      "url": "https://en.wikipedia.org/wiki/Walt_Disney_Concert_Hall"
+    },
+    {
+      "name": "洛杉磯郡立美術館",
+      "name_en": "Los Angeles County Museum of Art",
+      "description": "洛杉磯重要藝術館區，結合藝術收藏與戶外裝置，參觀前請確認目前開放展區。",
+      "description_en": "An art museum campus with collections and outdoor installations. Check current gallery access before visiting.",
+      "url": "https://en.wikipedia.org/wiki/Los_Angeles_County_Museum_of_Art"
+    }
+  ],
+  "14": [
+    {
+      "name": "史丹利公園",
+      "name_en": "Stanley Park",
+      "description": "鄰近溫哥華市中心的大型公園，森林與海堤相連，可欣賞港灣與城市景觀。",
+      "description_en": "A large park beside downtown Vancouver, combining woodland, a seawall and harbour views.",
+      "url": "https://www.destinationvancouver.com/"
+    },
+    {
+      "name": "固蘭湖島",
+      "name_en": "Granville Island",
+      "description": "以公共市場、藝術工作室與水岸空間著稱，可透過食物與工藝感受溫哥華生活。",
+      "description_en": "A waterfront district known for its public market, arts studios and local food culture.",
+      "url": "https://www.destinationvancouver.com/"
+    },
+    {
+      "name": "蓋斯鎮",
+      "name_en": "Gastown",
+      "description": "歷史街區保留磚造建築與石板街景，可欣賞特色店家與城市早期發展留下的風貌。",
+      "description_en": "A historic neighbourhood of brick buildings, distinctive shops and streets linked to Vancouver’s early development.",
+      "url": "https://www.destinationvancouver.com/"
+    },
+    {
+      "name": "卡皮拉諾吊橋（近郊）",
+      "name_en": "Capilano Suspension Bridge",
+      "description": "位於北溫哥華的森林吊橋景點，可體驗高處步道與山林景觀，需另留往返時間。",
+      "description_en": "A forest suspension bridge in North Vancouver with elevated paths. Allow time for travel from the city.",
+      "url": "https://en.wikipedia.org/wiki/Capilano_Suspension_Bridge"
+    },
+    {
+      "name": "加拿大廣場",
+      "name_en": "Canada Place",
+      "description": "以白色帆形屋頂著稱的濱水地標，可搭配港灣步道欣賞船隻與山海景觀。",
+      "description_en": "A waterfront landmark with white sail-shaped roofs, linked to harbour walks and mountain views.",
+      "url": "https://en.wikipedia.org/wiki/Canada_Place"
+    },
+    {
+      "name": "伊莉莎白女王公園",
+      "name_en": "Queen Elizabeth Park, British Columbia",
+      "description": "位於市區較高地勢的花園公園，結合園藝景觀與城市視野，適合慢步調散步。",
+      "description_en": "A hilltop city park combining landscaped gardens with views across Vancouver for a relaxed walk.",
+      "url": "https://en.wikipedia.org/wiki/Queen_Elizabeth_Park%2C_British_Columbia"
+    },
+    {
+      "name": "格勞斯山（近郊）",
+      "name_en": "Grouse Mountain",
+      "description": "位於北溫哥華的山地景點，可依季節與天氣選擇觀景或戶外活動，需另留交通時間。",
+      "description_en": "A mountain destination in North Vancouver with views and seasonal activities. Plan around weather and travel time.",
+      "url": "https://en.wikipedia.org/wiki/Grouse_Mountain"
+    },
+    {
+      "name": "英吉利灣",
+      "name_en": "English Bay, Vancouver",
+      "description": "鄰近溫哥華市中心的海灣與沙灘，可搭配海濱步道散步，欣賞城市與海岸風景。",
+      "description_en": "A bay and beach near central Vancouver, connected to waterfront paths with coastal and city scenery.",
+      "url": "https://en.wikipedia.org/wiki/English_Bay%2C_Vancouver"
+    }
+  ],
+  "15": [
+    {
+      "name": "吉薩金字塔（近郊）",
+      "name_en": "Giza Pyramids (nearby)",
+      "description": "位於開羅近郊的古埃及遺址，以金字塔群與獅身人面像著稱，是認識古代文明的代表地點。",
+      "description_en": "An ancient Egyptian site outside Cairo, known for its pyramids and the Great Sphinx.",
+      "url": "https://www.experienceegypt.eg/en"
+    },
+    {
+      "name": "埃及博物館",
+      "name_en": "Egyptian Museum",
+      "description": "位於開羅的歷史博物館，可透過古埃及文物了解王朝、藝術與生活文化。",
+      "description_en": "A historic Cairo museum whose ancient Egyptian collections introduce dynastic life, art and culture.",
+      "url": "https://www.experienceegypt.eg/en"
+    },
+    {
+      "name": "哈利利市集",
+      "name_en": "Khan el-Khalili",
+      "description": "開羅歷史悠久的市集街區，工藝、商店與巷弄交織，可感受城市的傳統商業氛圍。",
+      "description_en": "A long-established Cairo bazaar of craft shops and lanes, reflecting traditional urban trade.",
+      "url": "https://www.experienceegypt.eg/en"
+    },
+    {
+      "name": "開羅薩拉丁城堡",
+      "name_en": "Cairo Citadel",
+      "description": "位於高處的歷史堡壘建築群，可欣賞城市景觀並了解開羅不同時期的歷史。",
+      "description_en": "A historic fortified complex on elevated ground, with city views and buildings from different periods.",
+      "url": "https://en.wikipedia.org/wiki/Cairo_Citadel"
+    },
+    {
+      "name": "穆罕默德阿里清真寺",
+      "name_en": "Mosque of Muhammad Ali",
+      "description": "位於開羅城堡內的代表清真寺，以圓頂與宣禮塔構成特色，參訪需尊重宗教禮儀。",
+      "description_en": "A landmark mosque inside the Citadel, recognised for its domes and minarets. Observe religious etiquette.",
+      "url": "https://en.wikipedia.org/wiki/Mosque_of_Muhammad_Ali"
+    },
+    {
+      "name": "科普特開羅",
+      "name_en": "Coptic Cairo",
+      "description": "包含教堂與歷史街道的文化區域，可步行認識開羅的宗教多樣性與古老社區。",
+      "description_en": "A district of churches and historic streets introducing Cairo’s religious diversity and older communities.",
+      "url": "https://en.wikipedia.org/wiki/Coptic_Cairo"
+    },
+    {
+      "name": "開羅塔",
+      "name_en": "Cairo Tower",
+      "description": "尼羅河旁的觀景塔地標，可從高處認識開羅城市格局，登塔需查當日開放資訊。",
+      "description_en": "An observation tower near the Nile, offering a perspective on Cairo’s urban layout. Check current access.",
+      "url": "https://en.wikipedia.org/wiki/Cairo_Tower"
+    },
+    {
+      "name": "愛資哈爾公園",
+      "name_en": "Al-Azhar Park",
+      "description": "結合庭園、步道與城市景觀的綠地，可在歷史街區行程之間安排休息與散步。",
+      "description_en": "A landscaped park with paths and city views, offering a break between visits to historic neighbourhoods.",
+      "url": "https://en.wikipedia.org/wiki/Al-Azhar_Park"
+    }
+  ],
+  "16": [
+    {
+      "name": "桌山",
+      "name_en": "Table Mountain",
+      "description": "以平坦山頂輪廓成為開普敦地標，可欣賞山海與城市景觀；戶外活動需依天候安排。",
+      "description_en": "Cape Town’s flat-topped mountain offers city and coastal scenery; outdoor plans should account for weather.",
+      "url": "https://www.capetown.travel/"
+    },
+    {
+      "name": "維多利亞與阿爾弗雷德碼頭",
+      "name_en": "V&A Waterfront",
+      "description": "港灣邊結合商店、餐飲與公共空間的區域，可欣賞港口活動與桌山背景。",
+      "description_en": "A harbour precinct of shops, dining and public spaces, with working-port scenes and Table Mountain views.",
+      "url": "https://www.capetown.travel/"
+    },
+    {
+      "name": "好望角（近郊）",
+      "name_en": "Cape of Good Hope (nearby)",
+      "description": "位於開普半島的自然景區，可欣賞海岸與岬角地形，需預留近郊交通時間。",
+      "description_en": "A natural coastal area on the Cape Peninsula, with headland scenery that requires time for travel from the city.",
+      "url": "https://www.capetown.travel/"
+    },
+    {
+      "name": "柯斯坦博斯植物園",
+      "name_en": "Kirstenbosch National Botanical Garden",
+      "description": "位於桌山山麓的植物園，以南非本土植物與山景著稱，適合喜歡自然與園藝的旅客。",
+      "description_en": "A botanical garden at the foot of Table Mountain, known for South African plants and mountain scenery.",
+      "url": "https://en.wikipedia.org/wiki/Kirstenbosch_National_Botanical_Garden"
+    },
+    {
+      "name": "波卡普",
+      "name_en": "Bo-Kaap",
+      "description": "以彩色街屋與社區文化著稱的歷史街區，可透過散步欣賞建築並尊重居民日常。",
+      "description_en": "A historic neighbourhood of colourful houses and community heritage. Respect residents while walking its streets.",
+      "url": "https://en.wikipedia.org/wiki/Bo-Kaap"
+    },
+    {
+      "name": "羅本島",
+      "name_en": "Robben Island",
+      "description": "以歷史監獄與南非近代史聞名的島嶼，參訪涉及船班與導覽，需事先確認安排。",
+      "description_en": "An island associated with South Africa’s modern history and former prison. Check ferry and tour arrangements.",
+      "url": "https://en.wikipedia.org/wiki/Robben_Island"
+    },
+    {
+      "name": "博爾德斯海灘（近郊）",
+      "name_en": "Boulders Beach",
+      "description": "以非洲企鵝與海岸景觀聞名，可沿指定步道觀察生態，需遵守保護區規定。",
+      "description_en": "A coastal site known for African penguins. Observe wildlife from designated paths and follow conservation rules.",
+      "url": "https://en.wikipedia.org/wiki/Boulders_Beach"
+    },
+    {
+      "name": "坎普斯灣",
+      "name_en": "Camps Bay",
+      "description": "開普敦沿海的沙灘與餐飲街區，背後山景與海岸相映，適合戶外散步與放鬆。",
+      "description_en": "A seaside neighbourhood with a beach, dining and mountain scenery, suited to a relaxed coastal walk.",
+      "url": "https://en.wikipedia.org/wiki/Camps_Bay"
+    }
+  ],
+  "17": [
+    {
+      "name": "羅馬廣場",
+      "name_en": "Römerberg",
+      "description": "法蘭克福老城的代表廣場，傳統外觀建築環繞街區，適合認識城市歷史與市政地標。",
+      "description_en": "A central old-town square surrounded by traditional-looking buildings and historic civic landmarks.",
+      "url": "https://www.visitfrankfurt.travel/en/"
+    },
+    {
+      "name": "美茵河畔",
+      "name_en": "Main riverfront",
+      "description": "沿美茵河可欣賞橋梁、河岸與金融區天際線，適合串連散步與博物館行程。",
+      "description_en": "The Main riverfront combines bridges, skyline views and walking routes near the museum district.",
+      "url": "https://www.visitfrankfurt.travel/en/"
+    },
+    {
+      "name": "施泰德博物館",
+      "name_en": "Städel Museum",
+      "description": "法蘭克福的重要藝術博物館，館藏跨越不同時期，可依喜愛的畫派安排參觀。",
+      "description_en": "A major Frankfurt art museum with works from different periods, suitable for a themed art visit.",
+      "url": "https://www.visitfrankfurt.travel/en/"
+    },
+    {
+      "name": "法蘭克福大教堂",
+      "name_en": "Frankfurt Cathedral",
+      "description": "紅砂岩外觀的歷史教堂，與老城區地標相鄰，適合串連羅馬廣場步行探索。",
+      "description_en": "A historic red-sandstone church near the old town’s landmarks, easily combined with a Römerberg walk.",
+      "url": "https://en.wikipedia.org/wiki/Frankfurt_Cathedral"
+    },
+    {
+      "name": "美茵塔",
+      "name_en": "Main Tower",
+      "description": "法蘭克福天際線中的高樓地標，可從周邊街道欣賞金融區建築，登塔需確認開放。",
+      "description_en": "A high-rise landmark in Frankfurt’s skyline. Check observation-deck access before planning a tower visit.",
+      "url": "https://en.wikipedia.org/wiki/Main_Tower"
+    },
+    {
+      "name": "棕櫚園",
+      "name_en": "Palmengarten",
+      "description": "結合溫室與戶外園區的植物園，適合在城市行程之間安排植物觀察與散步。",
+      "description_en": "A botanical garden with greenhouses and outdoor grounds, offering a nature-focused break in the city.",
+      "url": "https://en.wikipedia.org/wiki/Palmengarten"
+    },
+    {
+      "name": "歌德故居",
+      "name_en": "Goethe House",
+      "description": "與文學家歌德成長經歷相關的歷史住宅，可透過室內陳設與展覽認識法蘭克福文化。",
+      "description_en": "A historic house associated with Goethe’s early life, introducing Frankfurt’s literary heritage through rooms and exhibits.",
+      "url": "https://en.wikipedia.org/wiki/Goethe_House"
+    },
+    {
+      "name": "鐵橋",
+      "name_en": "Eiserner Steg",
+      "description": "跨越美茵河的行人橋，可串連老城與河岸街區，欣賞水岸建築與法蘭克福天際線。",
+      "description_en": "A pedestrian bridge across the Main linking the old town with riverside neighbourhoods and skyline views.",
+      "url": "https://en.wikipedia.org/wiki/Eiserner_Steg"
+    }
+  ],
+  "18": [
+    {
+      "name": "羅馬競技場",
+      "name_en": "Colosseum",
+      "description": "古羅馬大型圓形競技場遺址，建築結構與歷史故事呈現羅馬帝國時期的城市文化。",
+      "description_en": "An ancient Roman amphitheatre whose architecture introduces public life in the Roman Empire.",
+      "url": "https://www.turismoroma.it/en"
+    },
+    {
+      "name": "古羅馬廣場",
+      "name_en": "Roman Forum",
+      "description": "由神廟、廣場與公共建築遺構組成，是認識古羅馬政治與日常生活的歷史區域。",
+      "description_en": "An archaeological area of temples, squares and public buildings linked to ancient Roman politics and daily life.",
+      "url": "https://www.turismoroma.it/en"
+    },
+    {
+      "name": "特雷維噴泉",
+      "name_en": "Trevi Fountain",
+      "description": "以巴洛克雕塑與水景著稱的城市噴泉，位於老城街道之間，可與周邊步行路線串連。",
+      "description_en": "A Baroque fountain framed by old-city streets, known for its sculpture and water features.",
+      "url": "https://www.turismoroma.it/en"
+    },
+    {
+      "name": "萬神殿",
+      "name_en": "Pantheon, Rome",
+      "description": "以圓頂與中央天窗聞名的古羅馬建築，是認識羅馬歷史與建築的重要景點。",
+      "description_en": "An ancient Roman building known for its dome and central oculus, important to the city’s architectural history.",
+      "url": "https://en.wikipedia.org/wiki/Pantheon%2C_Rome"
+    },
+    {
+      "name": "西班牙階梯",
+      "name_en": "Spanish Steps",
+      "description": "連接廣場與山丘教堂的階梯地標，可搭配周邊街道散步，停留時需遵守現場規定。",
+      "description_en": "A landmark staircase linking a square with a hilltop church. Follow local rules while visiting.",
+      "url": "https://en.wikipedia.org/wiki/Spanish_Steps"
+    },
+    {
+      "name": "納沃納廣場",
+      "name_en": "Piazza Navona",
+      "description": "以噴泉與巴洛克建築構成特色的廣場，適合步行感受羅馬歷史街區的公共空間。",
+      "description_en": "A square of fountains and Baroque buildings, offering a walk through Rome’s historic public spaces.",
+      "url": "https://en.wikipedia.org/wiki/Piazza_Navona"
+    },
+    {
+      "name": "聖天使堡",
+      "name_en": "Castel Sant'Angelo",
+      "description": "台伯河畔的歷史堡壘與博物館，可認識建築不同時期的用途，並搭配河岸步行。",
+      "description_en": "A historic fortress and museum beside the Tiber, illustrating changing uses across different periods.",
+      "url": "https://en.wikipedia.org/wiki/Castel_Sant'Angelo"
+    },
+    {
+      "name": "博爾蓋塞別墅公園",
+      "name_en": "Villa Borghese gardens",
+      "description": "羅馬市區的大型園林，結合綠地、步道與藝術設施，適合在古蹟行程之間放慢步調。",
+      "description_en": "A large landscaped park with paths and cultural venues, offering a slower-paced break from Rome’s monuments.",
+      "url": "https://en.wikipedia.org/wiki/Villa_Borghese_gardens"
+    }
+  ],
+  "19": [
+    {
+      "name": "普拉多博物館",
+      "name_en": "Prado Museum",
+      "description": "馬德里的代表藝術博物館，收藏西班牙與歐洲繪畫，可從經典作品認識藝術史。",
+      "description_en": "A leading Madrid museum of Spanish and European painting, offering an introduction to major artistic traditions.",
+      "url": "https://www.madridcitytourism.com/en"
+    },
+    {
+      "name": "麗池公園",
+      "name_en": "Retiro Park",
+      "description": "市中心的大型綠地，步道、湖泊與庭園形成放鬆空間，適合穿插在城市觀光之間。",
+      "description_en": "A large central park with paths, a lake and gardens, offering a green break during city sightseeing.",
+      "url": "https://www.madridcitytourism.com/en"
+    },
+    {
+      "name": "馬德里王宮",
+      "name_en": "Royal Palace of Madrid",
+      "description": "西班牙王室歷史的重要建築，宮殿外觀與周邊廣場呈現馬德里的王都風貌。",
+      "description_en": "A palace associated with Spain’s royal history, set among squares that reflect Madrid’s role as a royal capital.",
+      "url": "https://www.madridcitytourism.com/en"
+    },
+    {
+      "name": "太陽門廣場",
+      "name_en": "Puerta del Sol",
+      "description": "馬德里市中心的重要廣場，串連購物街與歷史街區，可作為城市步行的起點。",
+      "description_en": "A central Madrid square connecting shopping streets and historic neighbourhoods, useful as a walking starting point.",
+      "url": "https://en.wikipedia.org/wiki/Puerta_del_Sol"
+    },
+    {
+      "name": "馬約爾廣場",
+      "name_en": "Plaza Mayor, Madrid",
+      "description": "四周由連續拱廊建築圍繞的歷史廣場，可搭配老城區認識馬德里的城市風貌。",
+      "description_en": "A historic square enclosed by arcaded buildings, linked to Madrid’s old-town walking routes.",
+      "url": "https://en.wikipedia.org/wiki/Plaza_Mayor%2C_Madrid"
+    },
+    {
+      "name": "麗池水晶宮",
+      "name_en": "Palacio de Cristal del Retiro",
+      "description": "位於麗池公園內的玻璃與鐵構建築，可搭配園內湖畔與步道欣賞外觀，開放情況需查核。",
+      "description_en": "A glass-and-iron pavilion in Retiro Park, near lakeside paths. Check current access before visiting.",
+      "url": "https://en.wikipedia.org/wiki/Palacio_de_Cristal_del_Retiro"
+    },
+    {
+      "name": "索菲亞王后藝術中心",
+      "name_en": "Museo Nacional Centro de Arte Reina Sofía",
+      "description": "以近現代藝術館藏著稱的美術館，可搭配馬德里其他博物館規劃藝術主題路線。",
+      "description_en": "A museum of modern and contemporary art, suited to an art-focused route with Madrid’s other major museums.",
+      "url": "https://en.wikipedia.org/wiki/Museo_Nacional_Centro_de_Arte_Reina_Sof%C3%ADa"
+    },
+    {
+      "name": "德波神廟",
+      "name_en": "Temple of Debod",
+      "description": "位於馬德里公園中的古埃及神廟，可欣賞歷史建築與周邊景觀，入內需查官方安排。",
+      "description_en": "An ancient Egyptian temple set in a Madrid park, combining historic architecture with landscaped surroundings.",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Debod"
+    }
+  ],
+  "20": [
+    {
+      "name": "運河區",
+      "name_en": "Canal district",
+      "description": "運河、橋梁與沿岸街屋構成城市特色，適合步行觀察街區，也可依需求安排水上行程。",
+      "description_en": "Canals, bridges and canal houses define the city, offering neighbourhood walks and water-based sightseeing.",
+      "url": "https://www.iamsterdam.com/en"
+    },
+    {
+      "name": "國家博物館",
+      "name_en": "Rijksmuseum",
+      "description": "以荷蘭藝術與歷史收藏著稱，可透過繪畫、工藝與文物認識荷蘭文化。",
+      "description_en": "Collections of Dutch art and history introduce the Netherlands through painting, crafts and historical objects.",
+      "url": "https://www.iamsterdam.com/en"
+    },
+    {
+      "name": "梵谷博物館",
+      "name_en": "Van Gogh Museum",
+      "description": "以梵谷作品與相關研究為核心，可了解藝術家的創作風格與人生歷程。",
+      "description_en": "A museum devoted to Van Gogh’s work and artistic development, with collections and research on his life.",
+      "url": "https://www.iamsterdam.com/en"
+    },
+    {
+      "name": "安妮之家",
+      "name_en": "Anne Frank House",
+      "description": "以安妮法蘭克的藏身處與歷史故事為核心的博物館，參觀通常需提前確認預約。",
+      "description_en": "A museum centred on Anne Frank’s hiding place and history. Check advance reservation requirements.",
+      "url": "https://en.wikipedia.org/wiki/Anne_Frank_House"
+    },
+    {
+      "name": "水壩廣場",
+      "name_en": "Dam Square",
+      "description": "阿姆斯特丹市中心的歷史廣場，周圍有王宮與重要街道，適合城市步行探索。",
+      "description_en": "A historic central square near the Royal Palace and major streets, suitable for a city walking route.",
+      "url": "https://en.wikipedia.org/wiki/Dam_Square"
+    },
+    {
+      "name": "馮德爾公園",
+      "name_en": "Vondelpark",
+      "description": "市區知名的綠地與休閒公園，適合散步、休息，搭配博物館區行程放慢步調。",
+      "description_en": "A well-known urban park for walking and relaxing, easily combined with the nearby museum district.",
+      "url": "https://en.wikipedia.org/wiki/Vondelpark"
+    },
+    {
+      "name": "NEMO 科學博物館",
+      "name_en": "NEMO (museum)",
+      "description": "以互動科學展示與獨特建築著稱，適合喜歡實作體驗的旅客，參觀安排請查官方資訊。",
+      "description_en": "A science museum known for interactive exhibits and distinctive architecture. Check official visitor arrangements.",
+      "url": "https://en.wikipedia.org/wiki/NEMO_(museum)"
+    },
+    {
+      "name": "約旦區",
+      "name_en": "Jordaan",
+      "description": "由運河、巷弄與商店構成的歷史街區，適合步行探索阿姆斯特丹較細緻的城市風貌。",
+      "description_en": "A historic neighbourhood of canals, lanes and shops, suited to exploring Amsterdam at walking pace.",
+      "url": "https://en.wikipedia.org/wiki/Jordaan"
+    }
+  ],
+  "21": [
+    {
+      "name": "蘇黎世湖",
+      "name_en": "Lake Zurich",
+      "description": "湖畔與城市相連，步道可欣賞水岸、船隻與周邊山景，適合安排慢步調行程。",
+      "description_en": "The lake meets the city with waterfront paths, boat views and surrounding scenery for a slower-paced visit.",
+      "url": "https://www.zuerich.com/en"
+    },
+    {
+      "name": "蘇黎世老城",
+      "name_en": "Zurich Old Town",
+      "description": "沿利馬特河分布的歷史街區，巷弄、教堂與商店呈現蘇黎世的城市風貌。",
+      "description_en": "Historic streets along the Limmat combine lanes, churches and shops that reveal Zurich’s character.",
+      "url": "https://www.zuerich.com/en"
+    },
+    {
+      "name": "林登霍夫山",
+      "name_en": "Lindenhof",
+      "description": "老城中的高處綠地，可眺望河岸與市區屋頂，適合在步行探索中短暫停留。",
+      "description_en": "An elevated green space in the old town with views of the river and rooftops.",
+      "url": "https://www.zuerich.com/en"
+    },
+    {
+      "name": "蘇黎世大教堂",
+      "name_en": "Grossmünster",
+      "description": "以雙塔外觀著稱的歷史教堂，鄰近利馬特河，可搭配老城巷道欣賞建築與河景。",
+      "description_en": "A historic twin-towered church beside the Limmat, close to old-town lanes and river views.",
+      "url": "https://en.wikipedia.org/wiki/Grossm%C3%BCnster"
+    },
+    {
+      "name": "聖母大教堂",
+      "name_en": "Fraumünster",
+      "description": "蘇黎世老城的重要教堂，以藝術玻璃與歷史建築吸引旅客，入內規範請查官方資訊。",
+      "description_en": "An old-town church known for stained glass and historic architecture. Check official visitor rules.",
+      "url": "https://en.wikipedia.org/wiki/Fraum%C3%BCnster"
+    },
+    {
+      "name": "蘇黎世美術館",
+      "name_en": "Kunsthaus Zürich",
+      "description": "館藏涵蓋不同時期的藝術作品，適合喜歡繪畫、雕塑與室內文化行程的旅客。",
+      "description_en": "An art museum with works from different periods, suited to travellers interested in painting and sculpture.",
+      "url": "https://en.wikipedia.org/wiki/Kunsthaus_Z%C3%BCrich"
+    },
+    {
+      "name": "瑞士國家博物館",
+      "name_en": "Swiss National Museum",
+      "description": "鄰近蘇黎世中央車站的博物館，以歷史與文化展覽介紹瑞士社會，可安排室內行程。",
+      "description_en": "A museum near Zurich’s main station introducing Swiss history and culture through exhibitions.",
+      "url": "https://en.wikipedia.org/wiki/Swiss_National_Museum"
+    },
+    {
+      "name": "于特利山（近郊）",
+      "name_en": "Uetliberg",
+      "description": "蘇黎世附近的山地觀景區，可安排步道與城市遠景行程，需依季節和天氣調整。",
+      "description_en": "A hill near Zurich with walking routes and views across the city. Adjust plans for the season and weather.",
+      "url": "https://en.wikipedia.org/wiki/Uetliberg"
+    }
+  ],
+  "22": [
+    {
+      "name": "美泉宮",
+      "name_en": "Schönbrunn Palace",
+      "description": "哈布斯堡王朝的宮殿與花園地標，建築與園林展現維也納的皇室歷史。",
+      "description_en": "A Habsburg palace and garden complex that reflects Vienna’s imperial history.",
+      "url": "https://www.wien.info/en"
+    },
+    {
+      "name": "聖史蒂芬大教堂",
+      "name_en": "St. Stephen’s Cathedral",
+      "description": "位於維也納市中心的教堂地標，以屋頂圖案與哥德式建築構成鮮明城市景觀。",
+      "description_en": "A central Vienna landmark recognised for its patterned roof and Gothic architecture.",
+      "url": "https://www.wien.info/en"
+    },
+    {
+      "name": "美景宮",
+      "name_en": "Belvedere",
+      "description": "巴洛克宮殿與花園結合藝術收藏，可將建築、園林與奧地利藝術安排在同一行程。",
+      "description_en": "Baroque palaces and gardens house art collections, combining architecture and Austrian art in one visit.",
+      "url": "https://www.wien.info/en"
+    },
+    {
+      "name": "霍夫堡皇宮",
+      "name_en": "Hofburg",
+      "description": "維也納市中心的大型宮殿建築群，反映哈布斯堡王朝歷史，可依興趣選擇參觀區域。",
+      "description_en": "A central palace complex associated with Habsburg history, with different visitor areas to choose from.",
+      "url": "https://en.wikipedia.org/wiki/Hofburg"
+    },
+    {
+      "name": "維也納國家歌劇院",
+      "name_en": "Vienna State Opera",
+      "description": "維也納的重要表演藝術地標，可欣賞建築外觀，導覽或演出需依官方日程安排。",
+      "description_en": "A major performing-arts landmark. Tours and performances depend on the official programme.",
+      "url": "https://en.wikipedia.org/wiki/Vienna_State_Opera"
+    },
+    {
+      "name": "普拉特公園",
+      "name_en": "Prater",
+      "description": "結合綠地、步道與遊樂設施的休閒區，可依預算選擇散步或付費體驗。",
+      "description_en": "A leisure area of green spaces, paths and amusement rides, with both walking routes and paid activities.",
+      "url": "https://en.wikipedia.org/wiki/Prater"
+    },
+    {
+      "name": "維也納市政廳",
+      "name_en": "Vienna City Hall",
+      "description": "以新哥德式建築外觀著稱，周邊廣場與公園可串連散步，活動安排依官方日程為準。",
+      "description_en": "A neo-Gothic civic landmark with nearby squares and parks. Events depend on the official programme.",
+      "url": "https://en.wikipedia.org/wiki/Vienna_City_Hall"
+    },
+    {
+      "name": "納許市場",
+      "name_en": "Naschmarkt",
+      "description": "維也納知名飲食市場，攤位與餐廳呈現多元食材和料理，適合搭配城市步行安排用餐。",
+      "description_en": "A food market of stalls and restaurants featuring varied ingredients and cuisines, suitable for a meal during a city walk.",
+      "url": "https://en.wikipedia.org/wiki/Naschmarkt"
+    }
+  ],
+  "23": [
+    {
+      "name": "查理大橋",
+      "name_en": "Charles Bridge",
+      "description": "橫跨伏爾塔瓦河的歷史石橋，橋上雕像與兩岸景觀，是步行探索布拉格的經典路線。",
+      "description_en": "A historic stone bridge over the Vltava, with statues and river views along a classic Prague walking route.",
+      "url": "https://prague.eu/en/"
+    },
+    {
+      "name": "布拉格城堡",
+      "name_en": "Prague Castle",
+      "description": "大型城堡建築群，周邊有宮殿與教堂，可從高處觀察老城與河流景觀。",
+      "description_en": "A large castle complex of palaces and churches overlooking the old town and river.",
+      "url": "https://prague.eu/en/"
+    },
+    {
+      "name": "老城廣場",
+      "name_en": "Old Town Square",
+      "description": "布拉格歷史中心的廣場，教堂、老市政廳與街道相接，適合認識城市建築風格。",
+      "description_en": "A square in Prague’s historic centre, framed by churches, the Old Town Hall and traditional streets.",
+      "url": "https://prague.eu/en/"
+    },
+    {
+      "name": "聖維特主教座堂",
+      "name_en": "St. Vitus Cathedral",
+      "description": "位於布拉格城堡區的哥德式教堂，以高塔、雕飾與彩繪玻璃呈現歷史建築特色。",
+      "description_en": "A Gothic cathedral in Prague Castle, known for its towers, carved details and stained glass.",
+      "url": "https://en.wikipedia.org/wiki/St._Vitus_Cathedral"
+    },
+    {
+      "name": "跳舞的房子",
+      "name_en": "Dancing House",
+      "description": "伏爾塔瓦河畔的現代建築地標，造型與周邊歷史街景形成鮮明對比。",
+      "description_en": "A modern architectural landmark beside the Vltava, contrasting with surrounding historic streets.",
+      "url": "https://en.wikipedia.org/wiki/Dancing_House"
+    },
+    {
+      "name": "佩特任山",
+      "name_en": "Petřín",
+      "description": "鄰近老城的山丘綠地，步道與城市景觀適合戶外散步，需依體力安排坡道行程。",
+      "description_en": "A green hill near the historic centre, with paths and city views. Plan slopes according to your fitness.",
+      "url": "https://en.wikipedia.org/wiki/Pet%C5%99%C3%ADn"
+    },
+    {
+      "name": "高堡",
+      "name_en": "Vyšehrad",
+      "description": "布拉格南側的歷史高地，結合城牆、綠地與河景，適合喜歡較安靜路線的旅客。",
+      "description_en": "A historic fortified hill with green spaces and river views, offering a quieter route through Prague.",
+      "url": "https://en.wikipedia.org/wiki/Vy%C5%A1ehrad"
+    },
+    {
+      "name": "布拉格天文鐘",
+      "name_en": "Prague astronomical clock",
+      "description": "老城廣場上的歷史機械鐘，以鐘面設計與建築細節著稱，可搭配周邊街道步行。",
+      "description_en": "A historic mechanical clock on Old Town Square, known for its dial and architectural details.",
+      "url": "https://en.wikipedia.org/wiki/Prague_astronomical_clock"
+    }
+  ],
+  "24": [
+    {
+      "name": "天空塔",
+      "name_en": "Sky Tower",
+      "description": "奧克蘭天際線的代表高塔，可從市中心辨認這座地標，並依需求安排觀景體驗。",
+      "description_en": "A prominent tower on Auckland’s skyline, offering a central-city landmark and viewing experiences.",
+      "url": "https://www.aucklandnz.com/"
+    },
+    {
+      "name": "奧克蘭戰爭紀念博物館",
+      "name_en": "Auckland War Memorial Museum",
+      "description": "結合紐西蘭歷史、自然與毛利文化等主題，適合深入了解當地社會與環境。",
+      "description_en": "Collections on New Zealand’s history, nature and Māori culture introduce the country’s society and environment.",
+      "url": "https://www.aucklandnz.com/"
+    },
+    {
+      "name": "懷赫科島",
+      "name_en": "Waiheke Island",
+      "description": "位於奧克蘭外海的島嶼，以海灘、聚落與葡萄園景觀著稱，適合安排離島行程。",
+      "description_en": "An island off Auckland known for beaches, villages and vineyard landscapes, suited to a day away from the city.",
+      "url": "https://www.aucklandnz.com/"
+    },
+    {
+      "name": "伊甸山",
+      "name_en": "Mount Eden (volcano)",
+      "description": "奧克蘭的火山地形地標，可沿開放步道觀察火山口與城市景觀，需尊重文化保護規範。",
+      "description_en": "A volcanic landmark with crater scenery and city views. Stay on permitted paths and respect cultural protections.",
+      "url": "https://en.wikipedia.org/wiki/Mount_Eden_(volcano)"
+    },
+    {
+      "name": "奧克蘭美術館",
+      "name_en": "Auckland Art Gallery",
+      "description": "透過紐西蘭與國際藝術館藏認識不同創作，適合搭配市中心安排室內文化行程。",
+      "description_en": "A city-centre gallery featuring New Zealand and international art for an indoor cultural outing.",
+      "url": "https://en.wikipedia.org/wiki/Auckland_Art_Gallery"
+    },
+    {
+      "name": "高架橋港",
+      "name_en": "Viaduct Harbour",
+      "description": "奧克蘭市中心的港灣區域，結合船隻、餐廳與水岸步道，適合悠閒散步。",
+      "description_en": "A central harbour precinct with boats, restaurants and waterfront paths for a relaxed city walk.",
+      "url": "https://en.wikipedia.org/wiki/Viaduct_Harbour"
+    },
+    {
+      "name": "朗伊托托島",
+      "name_en": "Rangitoto Island",
+      "description": "奧克蘭近海的火山島，適合喜歡健行與自然地形的旅客，需先確認船班及步道路況。",
+      "description_en": "A volcanic island near Auckland for hiking and geological scenery. Check ferries and trail conditions in advance.",
+      "url": "https://en.wikipedia.org/wiki/Rangitoto_Island"
+    },
+    {
+      "name": "凱利塔頓海洋館",
+      "name_en": "SEA LIFE Kelly Tarlton's Aquarium",
+      "description": "以水下展示與海洋生態為主題的水族館，適合搭配奧克蘭海灣安排室內行程。",
+      "description_en": "An aquarium featuring underwater exhibits and marine life, suited to an indoor visit near Auckland’s waterfront.",
+      "url": "https://en.wikipedia.org/wiki/SEA_LIFE_Kelly_Tarlton's_Aquarium"
+    }
+  ],
+  "25": [
+    {
+      "name": "胡馬雍陵",
+      "name_en": "Humayun’s Tomb",
+      "description": "蒙兀兒時期的重要陵墓與花園建築，以對稱布局與紅砂岩外觀展現歷史特色。",
+      "description_en": "A Mughal-era garden tomb with a symmetrical layout and red-sandstone architecture.",
+      "url": "https://www.incredibleindia.gov.in/en"
+    },
+    {
+      "name": "古特卜塔",
+      "name_en": "Qutb Minar",
+      "description": "德里歷史建築群中的高塔地標，可欣賞石刻裝飾與周邊遺跡，認識城市早期歷史。",
+      "description_en": "A minaret within a historic Delhi complex, with carved stonework and surrounding ruins.",
+      "url": "https://www.incredibleindia.gov.in/en"
+    },
+    {
+      "name": "印度門",
+      "name_en": "India Gate",
+      "description": "新德里的紀念拱門地標，周邊道路與公共空間呈現首都的城市規劃風貌。",
+      "description_en": "A monumental arch in New Delhi, set among public spaces and avenues of the planned capital.",
+      "url": "https://www.incredibleindia.gov.in/en"
+    },
+    {
+      "name": "紅堡",
+      "name_en": "Red Fort",
+      "description": "以紅砂岩城牆聞名的蒙兀兒時期建築群，可認識德里歷史與宮殿空間。",
+      "description_en": "A Mughal-era complex known for red-sandstone walls and palace spaces linked to Delhi’s history.",
+      "url": "https://en.wikipedia.org/wiki/Red_Fort"
+    },
+    {
+      "name": "蓮花寺",
+      "name_en": "Lotus Temple",
+      "description": "以白色花瓣造型著稱的宗教建築，參訪時可欣賞外觀與庭園，並遵守安靜參觀規範。",
+      "description_en": "A religious building known for white petal-shaped forms and gardens. Observe quiet visitor rules.",
+      "url": "https://en.wikipedia.org/wiki/Lotus_Temple"
+    },
+    {
+      "name": "賈瑪清真寺",
+      "name_en": "Jama Masjid, Delhi",
+      "description": "舊德里的代表清真寺，庭院與宣禮塔構成壯觀建築，參訪需留意禮拜及服裝規範。",
+      "description_en": "A major Old Delhi mosque with a large courtyard and minarets. Respect prayer times and dress requirements.",
+      "url": "https://en.wikipedia.org/wiki/Jama_Masjid%2C_Delhi"
+    },
+    {
+      "name": "洛迪花園",
+      "name_en": "Lodi Gardens",
+      "description": "結合歷史陵墓與城市綠地的公園，可沿步道觀察建築，適合在德里安排較悠閒的散步。",
+      "description_en": "A park combining historic tombs with green spaces, offering a relaxed walk through Delhi’s architectural heritage.",
+      "url": "https://en.wikipedia.org/wiki/Lodi_Gardens"
+    },
+    {
+      "name": "阿克薩達姆神廟",
+      "name_en": "Swaminarayan Akshardham (Delhi)",
+      "description": "以雕刻建築與文化展示著稱的宗教園區，參訪前應確認安檢、隨身物品及開放規範。",
+      "description_en": "A religious complex known for carved architecture and cultural exhibits. Check security and visitor rules before arriving.",
+      "url": "https://en.wikipedia.org/wiki/Swaminarayan_Akshardham_(Delhi)"
+    }
+  ],
+  "26": [
+    {
+      "name": "聖索菲亞",
+      "name_en": "Hagia Sophia",
+      "description": "見證拜占庭與鄂圖曼歷史的宗教建築，以大型穹頂與室內空間著稱，參訪前應確認規範。",
+      "description_en": "A religious landmark linked to Byzantine and Ottoman history, recognised for its dome and interior spaces.",
+      "url": "https://goturkiye.com/istanbul"
+    },
+    {
+      "name": "托普卡匹皇宮",
+      "name_en": "Topkapi Palace",
+      "description": "鄂圖曼時期的宮殿建築群，庭院與展覽空間可幫助了解帝國時期的歷史與生活。",
+      "description_en": "An Ottoman palace complex whose courtyards and collections introduce imperial history and life.",
+      "url": "https://goturkiye.com/istanbul"
+    },
+    {
+      "name": "博斯普魯斯海峽",
+      "name_en": "Bosphorus",
+      "description": "分隔歐亞兩岸的海峽，沿岸可見宮殿、社區與橋梁，能從水岸觀察城市地理特色。",
+      "description_en": "The strait separates the European and Asian shores, with palaces, neighbourhoods and bridges along its banks.",
+      "url": "https://goturkiye.com/istanbul"
+    },
+    {
+      "name": "藍色清真寺",
+      "name_en": "Blue Mosque, Istanbul",
+      "description": "以圓頂、宣禮塔與室內裝飾聞名，仍作宗教用途，需配合禮拜與參觀規定。",
+      "description_en": "A mosque known for domes, minarets and interior decoration. Visits must respect prayer schedules.",
+      "url": "https://en.wikipedia.org/wiki/Blue_Mosque%2C_Istanbul"
+    },
+    {
+      "name": "地下水宮殿",
+      "name_en": "Basilica Cistern",
+      "description": "歷史蓄水空間以石柱與地下景觀形成特色，可搭配舊城區安排文化行程。",
+      "description_en": "A historic underground reservoir of stone columns, easily combined with an old-city cultural route.",
+      "url": "https://en.wikipedia.org/wiki/Basilica_Cistern"
+    },
+    {
+      "name": "大巴扎",
+      "name_en": "Grand Bazaar, Istanbul",
+      "description": "歷史悠久的室內市集，巷道聚集工藝與各式商店，適合觀察伊斯坦堡商業文化。",
+      "description_en": "A historic covered market of lanes, crafts and shops, reflecting Istanbul’s trading traditions.",
+      "url": "https://en.wikipedia.org/wiki/Grand_Bazaar%2C_Istanbul"
+    },
+    {
+      "name": "加拉達塔",
+      "name_en": "Galata Tower",
+      "description": "伊斯坦堡的歷史高塔地標，可搭配周邊坡道街區散步，登塔安排需查官方資訊。",
+      "description_en": "A historic tower above Galata’s sloping streets. Check official access arrangements for a tower visit.",
+      "url": "https://en.wikipedia.org/wiki/Galata_Tower"
+    },
+    {
+      "name": "多爾瑪巴切宮",
+      "name_en": "Dolmabahçe Palace",
+      "description": "位於博斯普魯斯海峽旁的宮殿建築群，以裝飾與水岸景觀呈現鄂圖曼晚期歷史。",
+      "description_en": "A palace on the Bosphorus whose decorated interiors and waterfront setting reflect late Ottoman history.",
+      "url": "https://en.wikipedia.org/wiki/Dolmabah%C3%A7e_Palace"
+    }
+  ],
+  "27": [
+    {
+      "name": "哈里發塔",
+      "name_en": "Burj Khalifa",
+      "description": "杜拜天際線的代表摩天大樓，結合城市建築與高處景觀，可依喜好安排周邊市區探索。",
+      "description_en": "A signature skyscraper on Dubai’s skyline, combining modern architecture and high-level city views.",
+      "url": "https://www.visitdubai.com/en"
+    },
+    {
+      "name": "阿法迪歷史街區",
+      "name_en": "Al Fahidi Historical Neighbourhood",
+      "description": "以傳統風塔建築與巷弄聞名的歷史街區，適合認識杜拜早期的城市生活。",
+      "description_en": "A historic district of wind-tower buildings and lanes that introduces Dubai’s earlier urban life.",
+      "url": "https://www.visitdubai.com/en"
+    },
+    {
+      "name": "朱美拉海灘",
+      "name_en": "Jumeirah Beach",
+      "description": "杜拜沿岸的海灘區域，可欣賞海景與城市建築，適合安排戶外放鬆時段。",
+      "description_en": "A coastal beach area with sea views and city architecture, suitable for a relaxed outdoor break.",
+      "url": "https://www.visitdubai.com/en"
+    },
+    {
+      "name": "杜拜購物中心",
+      "name_en": "Dubai Mall",
+      "description": "鄰近哈里發塔的大型商場，結合商店與餐飲，可依預算安排用餐、休息與室內行程。",
+      "description_en": "A large mall near Burj Khalifa with shops and dining, useful for indoor visits and breaks from the heat.",
+      "url": "https://en.wikipedia.org/wiki/Dubai_Mall"
+    },
+    {
+      "name": "朱美拉棕櫚島",
+      "name_en": "Palm Jumeirah",
+      "description": "以人工棕櫚形島嶼聞名，可從開放公共區域與水岸欣賞城市海岸開發景觀。",
+      "description_en": "A palm-shaped artificial island with public waterfront areas offering views of Dubai’s coastal development.",
+      "url": "https://en.wikipedia.org/wiki/Palm_Jumeirah"
+    },
+    {
+      "name": "杜拜河",
+      "name_en": "Dubai Creek",
+      "description": "串連老城商業與港口歷史的水道，可搭配兩岸街區，認識杜拜現代高樓以外的城市面貌。",
+      "description_en": "A waterway connected with the city’s older trade and port history, close to traditional neighbourhoods.",
+      "url": "https://en.wikipedia.org/wiki/Dubai_Creek"
+    },
+    {
+      "name": "杜拜相框",
+      "name_en": "Dubai Frame",
+      "description": "以大型畫框造型構成城市地標，可觀察杜拜新舊街區的空間關係，入場需確認安排。",
+      "description_en": "A frame-shaped landmark presenting a perspective on Dubai’s older and newer districts. Check admission arrangements.",
+      "url": "https://en.wikipedia.org/wiki/Dubai_Frame"
+    },
+    {
+      "name": "朱美拉清真寺",
+      "name_en": "Jumeirah Mosque",
+      "description": "以傳統建築形式與文化參訪活動著稱的清真寺，應依官方導覽及服裝規定安排行程。",
+      "description_en": "A mosque known for traditional architecture and cultural visits. Follow official tour and dress requirements.",
+      "url": "https://en.wikipedia.org/wiki/Jumeirah_Mosque"
+    }
+  ],
+  "28": [
+    {
+      "name": "貝倫塔",
+      "name_en": "Belém Tower",
+      "description": "位於塔霍河畔的歷史防禦塔，以石雕與河岸位置呈現葡萄牙航海時代的城市記憶。",
+      "description_en": "A historic defensive tower beside the Tagus, reflecting Lisbon’s maritime past through its waterfront setting and stonework.",
+      "url": "https://www.visitlisboa.com/en"
+    },
+    {
+      "name": "熱羅尼莫斯修道院",
+      "name_en": "Jerónimos Monastery",
+      "description": "以曼努埃爾式建築與精細石雕著稱的修道院，可與貝倫區的歷史景點一起規劃。",
+      "description_en": "A monastery known for Manueline architecture and detailed stone carving, part of Belém’s historic landscape.",
+      "url": "https://www.visitlisboa.com/en"
+    },
+    {
+      "name": "阿爾法瑪",
+      "name_en": "Alfama",
+      "description": "里斯本的傳統丘陵街區，狹窄巷弄、屋頂與在地文化形成適合步行探索的城市風景。",
+      "description_en": "A traditional hillside district of narrow lanes, tiled rooftops and local culture, best explored at walking pace.",
+      "url": "https://www.visitlisboa.com/en"
+    },
+    {
+      "name": "聖喬治城堡",
+      "name_en": "São Jorge Castle",
+      "description": "位於里斯本山丘上的歷史城堡，可欣賞城牆與城市屋頂景觀，步行需留意坡道。",
+      "description_en": "A hilltop castle with historic walls and views across Lisbon’s rooftops. Expect sloping walking routes.",
+      "url": "https://en.wikipedia.org/wiki/S%C3%A3o_Jorge_Castle"
+    },
+    {
+      "name": "商業廣場",
+      "name_en": "Praça do Comércio",
+      "description": "面向塔霍河的開闊廣場，拱廊與水岸構成經典里斯本景觀，可作為市中心步行起點。",
+      "description_en": "An open square facing the Tagus, framed by arcades and waterfront views, useful for a central walking route.",
+      "url": "https://en.wikipedia.org/wiki/Pra%C3%A7a_do_Com%C3%A9rcio"
+    },
+    {
+      "name": "里斯本海洋水族館",
+      "name_en": "Lisbon Oceanarium",
+      "description": "位於萬國公園區的海洋展示館，可認識海洋生態，適合搭配附近水岸安排室內行程。",
+      "description_en": "An ocean-themed aquarium in Parque das Nações, suited to an indoor visit combined with the nearby waterfront.",
+      "url": "https://en.wikipedia.org/wiki/Lisbon_Oceanarium"
+    },
+    {
+      "name": "發現者紀念碑",
+      "name_en": "Padrão dos Descobrimentos",
+      "description": "貝倫河岸的紀念建築，以雕塑群與航海歷史主題著稱，可搭配附近古蹟步行參觀。",
+      "description_en": "A riverside monument in Belém featuring sculptures associated with maritime history, close to other historic sites.",
+      "url": "https://en.wikipedia.org/wiki/Padr%C3%A3o_dos_Descobrimentos"
+    },
+    {
+      "name": "聖胡斯塔升降機",
+      "name_en": "Santa Justa Lift",
+      "description": "里斯本市中心的歷史升降機，以金屬結構與高低街區連接形成特色，使用情況需查核。",
+      "description_en": "A historic metal lift linking streets at different heights in central Lisbon. Check current operating arrangements.",
+      "url": "https://en.wikipedia.org/wiki/Santa_Justa_Lift"
+    }
+  ],
+  "29": [
+    {
+      "name": "憲法廣場",
+      "name_en": "Zócalo",
+      "description": "墨西哥城歷史中心的大型廣場，周邊匯集重要建築，可作為老城步行行程的起點。",
+      "description_en": "A large square in Mexico City’s historic centre, surrounded by landmarks and useful as a starting point for a walking route.",
+      "url": "https://en.wikipedia.org/wiki/Z%C3%B3calo"
+    },
+    {
+      "name": "國立人類學博物館",
+      "name_en": "National Museum of Anthropology (Mexico)",
+      "description": "以考古文物與文化展覽介紹墨西哥不同文明，適合喜歡歷史與室內行程的旅客。",
+      "description_en": "Archaeological objects and cultural exhibitions introduce Mexico’s civilisations, suitable for a history-focused indoor visit.",
+      "url": "https://en.wikipedia.org/wiki/National_Museum_of_Anthropology_(Mexico)"
+    },
+    {
+      "name": "美術宮",
+      "name_en": "Palacio de Bellas Artes",
+      "description": "以建築外觀、壁畫與表演藝術著稱的文化地標，可搭配市中心街區欣賞建築。",
+      "description_en": "A cultural landmark known for architecture, murals and performing arts, close to central city walking routes.",
+      "url": "https://en.wikipedia.org/wiki/Palacio_de_Bellas_Artes"
+    },
+    {
+      "name": "查普爾特佩克城堡",
+      "name_en": "Chapultepec Castle",
+      "description": "位於公園高處的歷史城堡，可認識墨西哥歷史並欣賞園區與城市景觀。",
+      "description_en": "A historic hilltop castle in Chapultepec Park, combining Mexican history with views over the gardens and city.",
+      "url": "https://en.wikipedia.org/wiki/Chapultepec_Castle"
+    },
+    {
+      "name": "芙烈達卡蘿博物館",
+      "name_en": "Frida Kahlo Museum",
+      "description": "位於科約阿坎的藝術家故居，可認識芙烈達卡蘿的生活與創作；參觀需查預約。",
+      "description_en": "An artist’s former home in Coyoacán introducing Frida Kahlo’s life and work. Check reservation arrangements.",
+      "url": "https://en.wikipedia.org/wiki/Frida_Kahlo_Museum"
+    },
+    {
+      "name": "大神廟遺址",
+      "name_en": "Templo Mayor",
+      "description": "歷史中心的考古遺址，展示城市形成以前的宗教與建築歷史，可搭配附近博物館參觀。",
+      "description_en": "An archaeological site in the historic centre introducing religious and architectural history predating the modern city.",
+      "url": "https://en.wikipedia.org/wiki/Templo_Mayor"
+    },
+    {
+      "name": "索奇米爾科",
+      "name_en": "Xochimilco",
+      "description": "以運河與傳統船隻聞名的地區，可依交通與時間安排水上文化體驗。",
+      "description_en": "A district known for canals and traditional boats, offering a different cultural outing with transport planned in advance.",
+      "url": "https://en.wikipedia.org/wiki/Xochimilco"
+    },
+    {
+      "name": "特奧蒂瓦坎（近郊）",
+      "name_en": "Teotihuacan",
+      "description": "墨西哥城近郊的大型古城遺址，可欣賞金字塔與城市布局，需另留交通及步行時間。",
+      "description_en": "A large archaeological city near Mexico City, known for pyramids and urban planning. Allow time for travel and walking.",
+      "url": "https://en.wikipedia.org/wiki/Teotihuacan"
+    }
+  ],
+  "30": [
+    {
+      "name": "故宮",
+      "name_en": "Forbidden City",
+      "description": "北京中軸線上的歷史宮殿建築群，可透過庭院與展覽認識明清歷史，參觀需確認預約。",
+      "description_en": "A historic palace complex on Beijing’s central axis, with courtyards and exhibitions on Ming and Qing history. Check bookings.",
+      "url": "https://en.wikipedia.org/wiki/Forbidden_City"
+    },
+    {
+      "name": "天壇",
+      "name_en": "Temple of Heaven",
+      "description": "以祈年殿與祭祀建築著稱的歷史園區，可結合建築欣賞與公園散步。",
+      "description_en": "A historic complex known for ceremonial buildings and the Hall of Prayer, combining architecture with park walks.",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Heaven"
+    },
+    {
+      "name": "頤和園",
+      "name_en": "Summer Palace",
+      "description": "結合昆明湖、園林與歷史建築的皇家園區，適合安排較長時間的步行行程。",
+      "description_en": "An imperial garden of lakes, landscaped grounds and historic buildings, suited to a longer walking visit.",
+      "url": "https://en.wikipedia.org/wiki/Summer_Palace"
+    },
+    {
+      "name": "慕田峪長城（近郊）",
+      "name_en": "Mutianyu",
+      "description": "北京近郊的長城段落，結合城牆與山地景觀，需依體力、天氣及交通規劃行程。",
+      "description_en": "A section of the Great Wall near Beijing with mountain scenery. Plan around fitness, weather and transport.",
+      "url": "https://en.wikipedia.org/wiki/Mutianyu"
+    },
+    {
+      "name": "景山公園",
+      "name_en": "Jingshan Park",
+      "description": "位於故宮北側的公園，可沿階梯欣賞古都屋頂與城市中軸線景觀。",
+      "description_en": "A park north of the Forbidden City with steps leading to views across historic rooftops and the central axis.",
+      "url": "https://en.wikipedia.org/wiki/Jingshan_Park"
+    },
+    {
+      "name": "北海公園",
+      "name_en": "Beihai Park",
+      "description": "以湖泊、白塔與園林建築構成特色的歷史公園，適合市中心的休閒散步。",
+      "description_en": "A historic central park of lakes, gardens and a white pagoda, offering a relaxed walking route.",
+      "url": "https://en.wikipedia.org/wiki/Beihai_Park"
+    },
+    {
+      "name": "雍和宮",
+      "name_en": "Yonghe Temple",
+      "description": "北京具代表性的佛教寺院，以殿宇與宗教藝術著稱，參觀時需尊重禮拜秩序。",
+      "description_en": "A Buddhist temple known for its halls and religious art. Respect worshippers and visitor rules.",
+      "url": "https://en.wikipedia.org/wiki/Yonghe_Temple"
+    },
+    {
+      "name": "什剎海",
+      "name_en": "Shichahai",
+      "description": "由湖面與周邊胡同構成的歷史街區，可透過步行感受北京的水岸與巷弄生活。",
+      "description_en": "A historic area of lakes and hutong lanes, suited to exploring Beijing’s waterfront and neighbourhood streets.",
+      "url": "https://en.wikipedia.org/wiki/Shichahai"
+    }
+  ],
+  "31": [
+    {
+      "name": "雅典衛城",
+      "name_en": "Acropolis of Athens",
+      "description": "高處的古希臘建築遺址群，可認識雅典歷史並欣賞城市景觀，需留意坡道與日曬。",
+      "description_en": "A hilltop group of ancient Greek monuments with city views. Plan for slopes and sun exposure.",
+      "url": "https://en.wikipedia.org/wiki/Acropolis_of_Athens"
+    },
+    {
+      "name": "衛城博物館",
+      "name_en": "Acropolis Museum",
+      "description": "透過雕塑與考古展示認識衛城文化，適合搭配遺址安排較完整的歷史行程。",
+      "description_en": "Sculptures and archaeological displays introduce the Acropolis, complementing a visit to the ancient site.",
+      "url": "https://en.wikipedia.org/wiki/Acropolis_Museum"
+    },
+    {
+      "name": "普拉卡",
+      "name_en": "Plaka",
+      "description": "衛城山腳的歷史街區，以巷道、商店與餐館構成特色，適合步行探索。",
+      "description_en": "A historic neighbourhood below the Acropolis, with lanes, shops and restaurants for an unhurried walk.",
+      "url": "https://en.wikipedia.org/wiki/Plaka"
+    },
+    {
+      "name": "雅典古市集",
+      "name_en": "Ancient Agora of Athens",
+      "description": "古雅典公共生活的重要遺址，可沿步道了解市場、政治與宗教空間的歷史。",
+      "description_en": "An archaeological site associated with ancient Athens’s civic life, markets and religious spaces.",
+      "url": "https://en.wikipedia.org/wiki/Ancient_Agora_of_Athens"
+    },
+    {
+      "name": "帕那辛納克體育場",
+      "name_en": "Panathenaic Stadium",
+      "description": "以大理石看台著稱的歷史體育場，可認識現代奧運與古典競技的連結。",
+      "description_en": "A historic marble stadium associated with the modern Olympic Games and classical sporting traditions.",
+      "url": "https://en.wikipedia.org/wiki/Panathenaic_Stadium"
+    },
+    {
+      "name": "利卡維多斯山",
+      "name_en": "Mount Lycabettus",
+      "description": "雅典市區的山丘地標，可依體力安排步道或其他交通，欣賞城市延伸的景觀。",
+      "description_en": "A hill within Athens with city views, reached by walking routes or other available transport.",
+      "url": "https://en.wikipedia.org/wiki/Mount_Lycabettus"
+    },
+    {
+      "name": "國家考古博物館",
+      "name_en": "National Archaeological Museum, Athens",
+      "description": "收藏多個時期的希臘考古文物，適合喜歡雕塑、工藝與古代文明的旅客。",
+      "description_en": "Collections of Greek archaeological objects introduce sculpture, craftsmanship and ancient civilisations.",
+      "url": "https://en.wikipedia.org/wiki/National_Archaeological_Museum%2C_Athens"
+    },
+    {
+      "name": "憲法廣場",
+      "name_en": "Syntagma Square",
+      "description": "雅典市中心的交通與公共空間，可串連國會周邊及主要街道安排步行行程。",
+      "description_en": "A central public square and transport hub, close to parliament and major walking routes.",
+      "url": "https://en.wikipedia.org/wiki/Syntagma_Square"
+    }
+  ],
+  "32": [
+    {
+      "name": "馬斯馬克堡",
+      "name_en": "Masmak Fort",
+      "description": "利雅德老城的重要歷史堡壘，可透過建築與展示認識城市及沙烏地歷史。",
+      "description_en": "A historic fortress in old Riyadh, introducing the city and Saudi history through architecture and displays.",
+      "url": "https://en.wikipedia.org/wiki/Masmak_Fort"
+    },
+    {
+      "name": "沙烏地國家博物館",
+      "name_en": "National Museum of Saudi Arabia",
+      "description": "以歷史與文化展示介紹阿拉伯半島，適合安排較完整的室內文化行程。",
+      "description_en": "Exhibitions introduce the history and culture of the Arabian Peninsula for an indoor cultural visit.",
+      "url": "https://en.wikipedia.org/wiki/National_Museum_of_Saudi_Arabia"
+    },
+    {
+      "name": "王國中心",
+      "name_en": "Kingdom Centre",
+      "description": "以高樓輪廓與高處景觀著稱的城市地標，可搭配周邊商業街區安排行程。",
+      "description_en": "A skyline landmark recognised for its tower profile and elevated views, close to commercial districts.",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_Centre"
+    },
+    {
+      "name": "阿圖賴夫（近郊）",
+      "name_en": "At-Turaif District",
+      "description": "德拉伊耶的歷史街區，以泥磚建築與地方歷史為特色，參訪需確認開放與票務。",
+      "description_en": "A historic district in Diriyah with mud-brick architecture. Check current access and ticket arrangements.",
+      "url": "https://en.wikipedia.org/wiki/At-Turaif_District"
+    },
+    {
+      "name": "穆拉巴宮",
+      "name_en": "Murabba Palace",
+      "description": "利雅德的歷史宮殿建築，可搭配周邊文化設施認識城市發展與傳統建築。",
+      "description_en": "A historic palace near cultural venues, introducing Riyadh’s development and traditional architecture.",
+      "url": "https://en.wikipedia.org/wiki/Murabba_Palace"
+    },
+    {
+      "name": "阿費薩利亞中心",
+      "name_en": "Al Faisaliyah Center",
+      "description": "市區高樓地標之一，以鮮明建築輪廓構成城市天際線，可欣賞周邊現代建築。",
+      "description_en": "A high-rise landmark with a distinctive silhouette, suitable for exploring the city’s modern architecture.",
+      "url": "https://en.wikipedia.org/wiki/Al_Faisaliyah_Center"
+    },
+    {
+      "name": "阿卜杜拉國王公園",
+      "name_en": "King Abdullah Park (Riyadh)",
+      "description": "結合綠地、步道與休閒空間的城市公園，適合在觀光行程中安排較輕鬆的散步。",
+      "description_en": "An urban park with green spaces and paths, offering a relaxed break from city sightseeing.",
+      "url": "https://en.wikipedia.org/wiki/King_Abdullah_Park_(Riyadh)"
+    },
+    {
+      "name": "世界盡頭（近郊）",
+      "name_en": "Jebel Fihrayn",
+      "description": "利雅德近郊的峭壁與沙漠地形景觀，需安排合適交通與在地導覽，並依天氣評估。",
+      "description_en": "A dramatic escarpment outside Riyadh. Arrange suitable transport and local guidance, and assess weather conditions.",
+      "url": "https://en.wikipedia.org/wiki/Jebel_Fihrayn"
+    }
+  ],
+  "33": [
+    {
+      "name": "華沙老城",
+      "name_en": "Warsaw Old Town",
+      "description": "重建後保留歷史風貌的街區，廣場與巷道適合步行認識華沙的城市故事。",
+      "description_en": "A reconstructed historic district whose squares and lanes introduce Warsaw’s urban history.",
+      "url": "https://en.wikipedia.org/wiki/Warsaw_Old_Town"
+    },
+    {
+      "name": "華沙皇家城堡",
+      "name_en": "Royal Castle, Warsaw",
+      "description": "位於老城旁的歷史宮殿，以室內空間與文化展示呈現波蘭王室及城市歷史。",
+      "description_en": "A palace beside the old town with interiors and exhibits connected to Polish royal and urban history.",
+      "url": "https://en.wikipedia.org/wiki/Royal_Castle%2C_Warsaw"
+    },
+    {
+      "name": "瓦津基公園",
+      "name_en": "Łazienki Park",
+      "description": "結合湖泊、宮殿與林蔭步道的城市公園，適合慢步調散步與建築欣賞。",
+      "description_en": "A landscaped city park of lakes, palaces and tree-lined paths for a relaxed walk.",
+      "url": "https://en.wikipedia.org/wiki/%C5%81azienki_Park"
+    },
+    {
+      "name": "文化科學宮",
+      "name_en": "Palace of Culture and Science",
+      "description": "華沙市中心的高樓地標，可認識城市不同時期的建築，觀景安排需查核。",
+      "description_en": "A central high-rise landmark reflecting Warsaw’s architectural history. Check observation access.",
+      "url": "https://en.wikipedia.org/wiki/Palace_of_Culture_and_Science"
+    },
+    {
+      "name": "華沙起義博物館",
+      "name_en": "Warsaw Uprising Museum",
+      "description": "透過歷史展示認識第二次世界大戰期間的城市經歷，適合安排較深入的文化行程。",
+      "description_en": "Historical displays explore Warsaw’s wartime experience, suited to a more in-depth cultural visit.",
+      "url": "https://en.wikipedia.org/wiki/Warsaw_Uprising_Museum"
+    },
+    {
+      "name": "維拉諾宮",
+      "name_en": "Wilanów Palace",
+      "description": "位於市區南側的宮殿與園林，可欣賞巴洛克建築，需另留往返及參觀時間。",
+      "description_en": "A palace and gardens south of the centre, known for Baroque architecture. Allow time for travel.",
+      "url": "https://en.wikipedia.org/wiki/Wilan%C3%B3w_Palace"
+    },
+    {
+      "name": "波蘭猶太人歷史博物館",
+      "name_en": "POLIN Museum of the History of Polish Jews",
+      "description": "介紹波蘭猶太社群的長期歷史與文化，適合透過展覽理解城市多元背景。",
+      "description_en": "A museum introducing the long history and culture of Jewish communities in Poland.",
+      "url": "https://en.wikipedia.org/wiki/POLIN_Museum_of_the_History_of_Polish_Jews"
+    },
+    {
+      "name": "哥白尼科學中心",
+      "name_en": "Copernicus Science Centre",
+      "description": "以科學展示與互動體驗著稱，可搭配維斯瓦河岸安排室內外行程。",
+      "description_en": "A science centre with interactive exhibits, close to the Vistula waterfront for a combined outing.",
+      "url": "https://en.wikipedia.org/wiki/Copernicus_Science_Centre"
+    }
+  ],
+  "34": [
+    {
+      "name": "新港",
+      "name_en": "Nyhavn",
+      "description": "彩色街屋沿著港灣排列，是哥本哈根的代表水岸景觀，適合安排步行與用餐。",
+      "description_en": "Colourful buildings line a historic harbour, offering a classic Copenhagen waterfront walk and dining area.",
+      "url": "https://en.wikipedia.org/wiki/Nyhavn"
+    },
+    {
+      "name": "蒂沃利花園",
+      "name_en": "Tivoli Gardens",
+      "description": "歷史悠久的遊樂花園，結合園藝與遊樂設施，營運季節及票種需查看官方公告。",
+      "description_en": "A historic amusement garden combining landscaped grounds and rides. Check operating seasons and ticket options.",
+      "url": "https://en.wikipedia.org/wiki/Tivoli_Gardens"
+    },
+    {
+      "name": "小美人魚雕像",
+      "name_en": "The Little Mermaid (statue)",
+      "description": "位於海濱的城市地標，可搭配周邊步道與堡壘區散步，欣賞哥本哈根港灣景觀。",
+      "description_en": "A small waterfront landmark, easily combined with harbour paths and the nearby fortress area.",
+      "url": "https://en.wikipedia.org/wiki/The_Little_Mermaid_(statue)"
+    },
+    {
+      "name": "羅森堡城堡",
+      "name_en": "Rosenborg Castle",
+      "description": "位於國王花園旁的歷史城堡，以王室收藏與建築著稱，適合搭配園區散步。",
+      "description_en": "A historic castle beside the King’s Garden, known for royal collections and architecture.",
+      "url": "https://en.wikipedia.org/wiki/Rosenborg_Castle"
+    },
+    {
+      "name": "阿馬林堡宮",
+      "name_en": "Amalienborg",
+      "description": "哥本哈根的王室宮殿廣場，可欣賞建築群，參觀安排需配合官方與王室活動。",
+      "description_en": "A royal palace square with surrounding historic buildings. Visitor access depends on official arrangements.",
+      "url": "https://en.wikipedia.org/wiki/Amalienborg"
+    },
+    {
+      "name": "圓塔",
+      "name_en": "Rundetaarn",
+      "description": "以螺旋坡道與高處城市景觀著稱的歷史高塔，可搭配老城區步行行程。",
+      "description_en": "A historic tower known for its spiral ramp and city views, close to old-town walking routes.",
+      "url": "https://en.wikipedia.org/wiki/Rundetaarn"
+    },
+    {
+      "name": "克里斯蒂安堡宮",
+      "name_en": "Christiansborg Palace",
+      "description": "結合國家機關與王室歷史空間的宮殿建築，開放參觀區域需確認官方資訊。",
+      "description_en": "A palace associated with government institutions and royal history. Check which visitor areas are open.",
+      "url": "https://en.wikipedia.org/wiki/Christiansborg_Palace"
+    },
+    {
+      "name": "丹麥國家博物館",
+      "name_en": "National Museum of Denmark",
+      "description": "透過考古與文化展覽認識丹麥歷史，適合在北歐城市行程中安排室內參觀。",
+      "description_en": "Archaeological and cultural exhibitions introduce Danish history for an indoor visit in the capital.",
+      "url": "https://en.wikipedia.org/wiki/National_Museum_of_Denmark"
+    }
+  ],
+  "35": [
+    {
+      "name": "傑馬夫納廣場",
+      "name_en": "Jemaa el-Fnaa",
+      "description": "馬拉喀什老城的重要公共廣場，周邊市集與餐飲聚集，可觀察城市日常文化。",
+      "description_en": "A major public square in the old city, surrounded by markets and dining reflecting everyday urban life.",
+      "url": "https://en.wikipedia.org/wiki/Jemaa_el-Fnaa"
+    },
+    {
+      "name": "馬若雷勒花園",
+      "name_en": "Majorelle Garden",
+      "description": "結合植物、庭園與鮮明建築色彩的花園，參觀需確認票務與預約時段。",
+      "description_en": "A garden of plants and vividly coloured architecture. Check tickets and reservation slots before visiting.",
+      "url": "https://en.wikipedia.org/wiki/Majorelle_Garden"
+    },
+    {
+      "name": "巴伊亞宮",
+      "name_en": "Bahia Palace",
+      "description": "以庭院、花園與裝飾工藝著稱的歷史宮殿，可欣賞摩洛哥傳統建築細節。",
+      "description_en": "A historic palace of courtyards, gardens and decorative craftsmanship, showcasing Moroccan architectural details.",
+      "url": "https://en.wikipedia.org/wiki/Bahia_Palace"
+    },
+    {
+      "name": "庫圖比亞清真寺",
+      "name_en": "Kutubiyya Mosque",
+      "description": "以宣禮塔構成老城地標的宗教建築，可在開放公共區域欣賞外觀並尊重宗教規範。",
+      "description_en": "A mosque whose minaret defines the old-city skyline. View from permitted public areas and respect religious rules.",
+      "url": "https://en.wikipedia.org/wiki/Kutubiyya_Mosque"
+    },
+    {
+      "name": "本優素福神學院",
+      "name_en": "Ben Youssef Madrasa",
+      "description": "歷史宗教教育建築，以庭院、雕刻與幾何裝飾著稱，適合文化建築行程。",
+      "description_en": "A historic educational building known for its courtyard, carved details and geometric decoration.",
+      "url": "https://en.wikipedia.org/wiki/Ben_Youssef_Madrasa"
+    },
+    {
+      "name": "薩阿德王朝陵墓",
+      "name_en": "Saadian Tombs",
+      "description": "歷史陵墓以裝飾與建築空間呈現王朝文化，參觀需尊重場所秩序。",
+      "description_en": "Historic tombs whose architecture and decoration reflect the Saadian dynasty’s cultural heritage.",
+      "url": "https://en.wikipedia.org/wiki/Saadian_Tombs"
+    },
+    {
+      "name": "巴迪宮",
+      "name_en": "El Badi Palace",
+      "description": "以庭院與遺構展現昔日宮殿規模的歷史遺址，適合結合老城文化散步。",
+      "description_en": "Palace ruins with courtyards and surviving structures that illustrate the scale of a former royal complex.",
+      "url": "https://en.wikipedia.org/wiki/El_Badi_Palace"
+    },
+    {
+      "name": "梅納拉花園",
+      "name_en": "Menara Gardens",
+      "description": "結合水池、涼亭與橄欖園的歷史園林，可安排較悠閒的戶外散步與觀景。",
+      "description_en": "Historic gardens of a reservoir, pavilion and olive groves, suited to a relaxed outdoor walk.",
+      "url": "https://en.wikipedia.org/wiki/Menara_Gardens"
+    }
+  ],
+  "36": [
+    {
+      "name": "杜布羅夫尼克城牆",
+      "name_en": "Walls of Dubrovnik",
+      "description": "環繞歷史城區的城牆步道，可欣賞紅瓦屋頂與海岸景觀，需留意階梯和日曬。",
+      "description_en": "Walls surrounding the historic centre offer rooftop and coastal views. Plan for steps and sun exposure.",
+      "url": "https://en.wikipedia.org/wiki/Walls_of_Dubrovnik"
+    },
+    {
+      "name": "史特拉敦大道",
+      "name_en": "Stradun (street)",
+      "description": "老城的主要步行街道，串連廣場與歷史建築，適合作為古城散步起點。",
+      "description_en": "The old town’s main pedestrian street connects squares and historic buildings for a city walk.",
+      "url": "https://en.wikipedia.org/wiki/Stradun_(street)"
+    },
+    {
+      "name": "洛克魯姆島",
+      "name_en": "Lokrum",
+      "description": "鄰近古城海岸的島嶼，可依船班與天氣安排自然散步，需確認回程交通。",
+      "description_en": "An island near the old town for nature walks. Check ferry schedules, weather and return transport.",
+      "url": "https://en.wikipedia.org/wiki/Lokrum"
+    },
+    {
+      "name": "洛夫里耶納克堡",
+      "name_en": "Lovrijenac",
+      "description": "位於海岸岩石上的歷史堡壘，可欣賞古城外觀與海灣景色，需依體力安排階梯。",
+      "description_en": "A historic fortress on a coastal rock with views of the old town and sea. Expect stairs.",
+      "url": "https://en.wikipedia.org/wiki/Lovrijenac"
+    },
+    {
+      "name": "總督宮",
+      "name_en": "Rector's Palace, Dubrovnik",
+      "description": "老城的重要公共建築，以庭院與歷史展示介紹城市政治和文化發展。",
+      "description_en": "A historic civic palace with a courtyard and exhibits connected to the city’s political and cultural history.",
+      "url": "https://en.wikipedia.org/wiki/Rector's_Palace%2C_Dubrovnik"
+    },
+    {
+      "name": "杜布羅夫尼克主教座堂",
+      "name_en": "Dubrovnik Cathedral",
+      "description": "老城內的歷史教堂，可欣賞建築與宗教藝術，參訪時需尊重禮拜安排。",
+      "description_en": "A historic cathedral in the old town, featuring architecture and religious art. Respect ongoing services.",
+      "url": "https://en.wikipedia.org/wiki/Dubrovnik_Cathedral"
+    },
+    {
+      "name": "斯爾季山",
+      "name_en": "Srđ",
+      "description": "古城後方的山地觀景區，可依開放交通及天氣安排，欣賞海岸與島嶼遠景。",
+      "description_en": "A hill behind Dubrovnik with coastal and island views. Plan around available transport and weather.",
+      "url": "https://en.wikipedia.org/wiki/Sr%C4%91"
+    },
+    {
+      "name": "斯蓬扎宮",
+      "name_en": "Sponza Palace",
+      "description": "歷史廣場旁的宮殿建築，以拱廊與石造立面呈現古城的建築特色。",
+      "description_en": "A historic palace beside the main square, known for its arcade and stone façade.",
+      "url": "https://en.wikipedia.org/wiki/Sponza_Palace"
+    }
+  ],
+  "37": [
+    {
+      "name": "紅場",
+      "name_en": "Red Square",
+      "description": "莫斯科市中心的歷史廣場，周邊匯集代表性建築，參觀需依現場管制安排。",
+      "description_en": "A historic central square surrounded by major landmarks. Access depends on current local restrictions.",
+      "url": "https://en.wikipedia.org/wiki/Red_Square"
+    },
+    {
+      "name": "聖瓦西里主教座堂",
+      "name_en": "Saint Basil's Cathedral",
+      "description": "以彩色洋蔥形圓頂著稱的歷史教堂，可欣賞建築外觀與宗教藝術特色。",
+      "description_en": "A historic church recognised for colourful onion-shaped domes and distinctive religious architecture.",
+      "url": "https://en.wikipedia.org/wiki/Saint_Basil's_Cathedral"
+    },
+    {
+      "name": "莫斯科克里姆林宮",
+      "name_en": "Moscow Kremlin",
+      "description": "結合城牆、教堂與政治歷史的建築群，開放參觀區域及票務需查看官方公告。",
+      "description_en": "A fortified complex associated with political history and churches. Check official visitor areas and ticket arrangements.",
+      "url": "https://en.wikipedia.org/wiki/Moscow_Kremlin"
+    },
+    {
+      "name": "特列季亞科夫畫廊",
+      "name_en": "Tretyakov Gallery",
+      "description": "以俄羅斯藝術館藏著稱的美術館，適合喜歡繪畫與文化展覽的旅客。",
+      "description_en": "A gallery known for Russian art collections, suited to travellers interested in painting and cultural exhibitions.",
+      "url": "https://en.wikipedia.org/wiki/Tretyakov_Gallery"
+    },
+    {
+      "name": "莫斯科大劇院",
+      "name_en": "Bolshoi Theatre",
+      "description": "重要的表演藝術建築，以歌劇與芭蕾文化著稱，演出和參訪安排需查核。",
+      "description_en": "A performing-arts landmark associated with opera and ballet. Check current performance and visitor arrangements.",
+      "url": "https://en.wikipedia.org/wiki/Bolshoi_Theatre"
+    },
+    {
+      "name": "普希金造型藝術博物館",
+      "name_en": "Pushkin Museum",
+      "description": "透過不同地區與時期的藝術館藏認識文化交流，可安排室內藝術行程。",
+      "description_en": "Art collections from different regions and periods introduce cultural exchange through an indoor museum visit.",
+      "url": "https://en.wikipedia.org/wiki/Pushkin_Museum"
+    },
+    {
+      "name": "高爾基公園",
+      "name_en": "Gorky Park (Moscow)",
+      "description": "莫斯科河旁的城市公園，結合步道與綠地，適合依季節安排戶外散步。",
+      "description_en": "An urban park beside the Moscow River with paths and green spaces, suitable for a seasonal outdoor walk.",
+      "url": "https://en.wikipedia.org/wiki/Gorky_Park_(Moscow)"
+    },
+    {
+      "name": "察里津諾宮苑",
+      "name_en": "Tsaritsyno Palace",
+      "description": "位於市區南側的宮殿與園林建築群，可結合公園步行欣賞歷史建築外觀。",
+      "description_en": "A palace and landscaped park south of the centre, combining historic architecture with walking routes.",
+      "url": "https://en.wikipedia.org/wiki/Tsaritsyno_Palace"
+    }
+  ]
+}
