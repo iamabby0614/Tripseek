@@ -225,7 +225,10 @@ async function streamAssistant(body, onDelta) {
       if (!line.trim()) return;
       const event = JSON.parse(line);
       if (event.error)
-        throw Object.assign(Error(event.error), { status: event.status });
+        throw Object.assign(Error(event.error), {
+          status: event.status,
+          unavailable: event.status >= 500 || event.code === 'assistant_unavailable',
+        });
       if (typeof event.delta === "string") onDelta(event.delta);
       if (event.done && event.result?.answer) {
         result = event.result;

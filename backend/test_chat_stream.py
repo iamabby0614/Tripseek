@@ -12,6 +12,14 @@ def completion(text='回答完成'):
 
 
 class ChatStreamTests(unittest.TestCase):
+    def test_internal_stream_failure_has_a_safe_fallback_status(self):
+        app = create_app({'TESTING':True,'SQLALCHEMY_DATABASE_URI':'sqlite://','SQLALCHEMY_ENGINE_OPTIONS':{}})
+        with patch.object(app.extensions['assistant'],'answer',side_effect=RuntimeError('private diagnostic')):
+            response=app.test_client().post('/api/chat',json={'question':'Hi'},headers={'Accept':'application/x-ndjson'})
+            event=json.loads(response.get_data(as_text=True).strip())
+        self.assertEqual(event['status'],503)
+        self.assertEqual(event['code'],'assistant_unavailable')
+        self.assertNotIn('private diagnostic',str(event))
     def test_provider_stream_emits_only_visible_text_before_final_completion(self):
         wire = (': keepalive\n\n'
                 'data: {"choices":[{"delta":{"reasoning":"private reasoning"}}]}\n\n'

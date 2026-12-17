@@ -367,11 +367,12 @@ def create_app(test_config=None):
                     result = assistant.answer(question, history, context, safety_check, on_delta=lambda text: queue.put({'delta':text}))
                     queue.put({'result':result, 'done':True})
                 except AssistantQuotaError as error:
-                    queue.put({'error':str(error), 'code':'ai_quota_exceeded', 'retry_after':error.retry_after, 'done':True})
+                    queue.put({'error':str(error), 'code':'ai_quota_exceeded', 'status':429, 'retry_after':error.retry_after, 'done':True})
                 except GeminiError as error:
-                    queue.put({'error':str(error), 'done':True})
-                except Exception:
-                    queue.put({'error':'智慧助手暫時無法回覆，請稍後重試。', 'done':True})
+                    queue.put({'error':str(error), 'status':503, 'code':'assistant_unavailable', 'done':True})
+                except Exception as error:
+                    app.logger.error('Assistant failed (%s)', type(error).__name__)
+                    queue.put({'error':'智慧助手暫時無法回覆，請稍後重試。', 'status':503, 'code':'assistant_unavailable', 'done':True})
             Thread(target=run_answer, daemon=True).start()
             def answer_events():
                 while True:
