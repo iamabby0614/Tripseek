@@ -59,3 +59,11 @@ class RecommendationTests(unittest.TestCase):
         self.assertEqual(self.client.post('/api/recommendations/ai',json={**self.form,'budget':True}).status_code,400)
         response=self.client.options('/api/recommendations/ai',headers={'Origin':'https://example.github.io'})
         self.assertEqual(response.headers['Access-Control-Allow-Origin'],'https://example.github.io')
+
+    def test_tolerates_trailing_model_text_without_accepting_unknown_ids(self):
+        result=model_result([{'id':1,'reason':'適合城市旅行'}])
+        result['candidates'][0]['content']['parts'][0]['text'] += '\n}'
+        with patch.object(self.assistant,'fetch',return_value=result):
+            response=self.client.post('/api/recommendations/ai',json=self.form)
+            self.assertEqual(response.status_code,200)
+            self.assertEqual(response.json['recommendations'][0]['id'],1)

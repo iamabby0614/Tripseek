@@ -20,13 +20,15 @@ def recommend(assistant, candidates, payload):
             'Choose up to 12 suitable destinations, best fit first. Use only supplied integer IDs, once each. '
             'Consider origin, dates, season and trip length. Prices are fictional round-trip airfare display fixtures, '
             'NOT live quotes, total travel budgets, or verified availability. Never invent prices, safety, entry rules or current events. '
-            'Do not repeat any price in the reason. Write each reason in '+language+', at most 100 characters.'},
+            'Do not discuss airfare or costs in the reason. Use destination attractions and trip pace instead. Write each reason in '+language+', at most 100 characters.'},
             {'role':'user','content':json.dumps({'trip':payload,'allowed_destinations':rows},ensure_ascii=False)}]})
     try:
         text = result['candidates'][0]['content']['parts'][0]['text'].strip()
         if text.startswith('```'):
             text = text.split('\n',1)[1].rsplit('```',1)[0].strip()
-        selected = json.loads(text)['recommendations']
+        # Some free models append a redundant closing brace or explanation.
+        # Decode the first JSON object, then strictly validate every selected ID.
+        selected = json.JSONDecoder().raw_decode(text[text.index('{'):])[0]['recommendations']
         if not isinstance(selected,list) or not 1 <= len(selected) <= min(12,len(candidates)):
             raise ValueError()
         allowed={d['id'] for d in candidates}
