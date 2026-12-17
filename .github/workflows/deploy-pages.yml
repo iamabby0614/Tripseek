@@ -33,9 +33,10 @@ jobs:
       - name: Install dependencies
         run: npm ci
       - name: Build demonstration site
-        run: npm run build:demo
+        run: npm run build:hybrid
         env:
           VITE_BASE_PATH: /${{ github.event.repository.name }}/
+          VITE_API_BASE_URL: ${{ vars.VITE_API_BASE_URL }}
       - name: Upload site
         uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:

@@ -16,6 +16,7 @@ from flights import FlightSearch, FlightError
 from gemini import GeminiAssistant, GeminiError, AssistantQuotaError, validate_history
 from destination_catalog import recommended_catalog
 from annual_catalog import AnnualCatalog
+from daily_usage import DailyUsage
 
 db = SQLAlchemy()
 ROOT = Path(__file__).resolve().parent
@@ -81,6 +82,9 @@ def create_app(test_config=None):
         SERPAPI_RELOAD_ENV=not bool(test_config),
         OPENROUTER_API_KEY=os.getenv("OPENROUTER_API_KEY", "").strip(),
         OPENROUTER_MODEL=os.getenv("OPENROUTER_MODEL", "openrouter/free").strip(),
+        AI_DAILY_LIMIT=None if test_config else int(os.getenv('AI_DAILY_LIMIT', '20')),
+        AI_USAGE_PATH=os.getenv('AI_USAGE_PATH') or str(ROOT / 'instance' / 'ai-usage.sqlite3'),
+        FRONTEND_ORIGINS=os.getenv('FRONTEND_ORIGINS', ''),
     )
     if test_config:
         app.config.update(test_config)
@@ -96,6 +100,22 @@ def create_app(test_config=None):
     from travel_web import TravelWeb
     assistant.web_search = TravelWeb(flights.fetch)
     app.extensions['assistant'] = assistant
+    usage = DailyUsage(app.config['AI_USAGE_PATH'], app.config['AI_DAILY_LIMIT']) if app.config['AI_DAILY_LIMIT'] is not None else None
+
+    @app.after_request
+    def frontend_cors(response):
+        allowed = {value.strip() for value in app.config['FRONTEND_ORIGINS'].split(',') if value.strip()}
+        origin = request.headers.get('Origin')
+        if origin in allowed and request.path in ('/api/chat', '/api/guides'):
+            response.headers['Access-Control-Allow-Origin'] = origin
+            response.headers['Access-Control-Allow-Headers'] = 'Content-Type'
+            response.headers['Access-Control-Allow-Methods'] = 'POST, OPTIONS'
+            response.vary.add('Origin')
+        return response
+
+    def reserve_ai_request():
+        if usage and not usage.reserve():
+            raise AssistantQuotaError(60)
 
     def current_bundle():
         return getattr(g, 'catalog_bundle', annual_catalog.snapshot())
@@ -336,6 +356,7 @@ def create_app(test_config=None):
                                ('id','country','city','price','currency','date','days','stops','duration')} for d in result['destinations']])
             except FlightError:
                 context['notice'] = '本次快照不存在或已過期；不要使用歷史票價。安全與網站問題仍可回答。'
+        reserve_ai_request()
         if request.headers.get('Accept') == 'application/x-ndjson':
             from flask import Response
             from queue import Queue, Empty
@@ -378,5 +399,6 @@ def create_app(test_config=None):
             if chosen<date.today():raise ValueError('請選擇今天或以後的日期。')
         context={'response_locale':'en' if payload.get('locale') == 'en' else 'zh-TW','live_results':[],'guide_request':{'country':country.strip(),'days':days,'departure':departure,'preferences':preferences,
             'instruction':'請提供較完整的分段攻略：推薦區域與景點、適合天數的行程安排、當地交通、飲食文化與禮儀、行李季節準備、出發前注意事項。依旅行偏好調整，約 500 字。費用為估算，簽證與安全以有日期的官方來源為準。'}}
+        reserve_ai_request()
         return jsonify(assistant.answer(country.strip()+'智慧行程規劃',[],context,True))
     return app

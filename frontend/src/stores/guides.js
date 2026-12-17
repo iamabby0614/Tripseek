@@ -1,6 +1,7 @@
 import { defineStore } from "pinia";
 import { ref, reactive } from "vue";
 import { i18n } from "../i18n";
+import { apiUrl } from "../services/apiUrl";
 import {
   demoGuide,
   useDemoNow,
@@ -32,7 +33,7 @@ export const useGuidesStore = defineStore("guides", () => {
         submitted.value = input;
         return;
       }
-      const response = await fetch("/api/guides", {
+      const response = await fetch(apiUrl("/guides"), {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(input),

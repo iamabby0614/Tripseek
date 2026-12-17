@@ -4,9 +4,10 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite --host 127.0.0.1",
-    "build": "vite build",
+    "dev": "vite --mode hybrid --host 127.0.0.1",
+    "build": "vite build --mode hybrid",
     "build:demo": "vite build --mode demo",
+    "build:hybrid": "vite build --mode hybrid",
     "preview": "vite preview --host 127.0.0.1",
     "test": "vitest run"
   },

@@ -1,4 +1,5 @@
 import { i18n } from "../i18n";
+import { apiUrl } from "./apiUrl";
 import {
   demoSearch,
   demoAnswer,
@@ -13,7 +14,7 @@ async function request(path, { timeoutMs = 210000, signal, ...options } = {}) {
   if (signal?.aborted) abort();
   else signal?.addEventListener("abort", abort, { once: true });
   try {
-    const response = await fetch(`/api${path}`, {
+    const response = await fetch(apiUrl(path), {
       ...options,
       headers: { "Content-Type": "application/json" },
       signal: controller.signal,
@@ -196,7 +197,7 @@ async function streamAssistant(body, onDelta) {
     timer = setTimeout(() => controller.abort(), 150000);
   let reader;
   try {
-    const response = await fetch("/api/chat", {
+    const response = await fetch(apiUrl("/chat"), {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
