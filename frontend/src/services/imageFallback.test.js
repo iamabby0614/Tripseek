@@ -1,16 +1,24 @@
-import { afterEach, expect, it } from "vitest";
+import { afterEach, expect, it, vi } from "vitest";
 import { effectScope, nextTick, reactive } from "vue";
 import { useImageFallback } from "./imageFallback";
 
 let scope;
 afterEach(() => {
   scope?.stop();
+  vi.unstubAllEnvs();
 });
 function setup(values) {
   const props = reactive(values);
   scope = effectScope();
   return { props, ...scope.run(() => useImageFallback(props)) };
 }
+it("resolves saved local photos and stops retrying the same fallback on GitHub Pages", () => {
+  vi.stubEnv("BASE_URL", "/TripSeek-AI-Travel/");
+  const state = setup({ src: "", fallbackSrc: "/images/seoul.jpg" });
+  expect(state.imageSrc.value).toBe("/TripSeek-AI-Travel/images/seoul.jpg");
+  state.retryImage();
+  expect(state.failed.value).toBe(true);
+});
 it("switches to an alternative on error and stops retrying after both URLs fail", () => {
   const state = setup({ src: "primary.jpg", fallbackSrc: "fallback.jpg" });
   expect(state.imageSrc.value).toBe("primary.jpg");

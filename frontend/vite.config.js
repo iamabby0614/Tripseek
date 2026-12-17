@@ -3,6 +3,7 @@ import vue from "@vitejs/plugin-vue";
 import tailwindcss from "@tailwindcss/vite";
 
 export default defineConfig({
+  base: process.env.VITE_BASE_PATH || "/",
   plugins: [
     // Public image URLs remain URLs, including during server-rendered tests on Windows.
     vue({ template: { transformAssetUrls: { includeAbsolute: false } } }),

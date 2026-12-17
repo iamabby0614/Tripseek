@@ -1,10 +1,13 @@
 import { computed, ref, watch } from "vue";
+import { assetUrl } from "./assetUrl";
 
 export function useImageFallback(props) {
   const failed = ref(false),
     fallback = ref(false);
   const imageSrc = computed(() =>
-    fallback.value ? props.fallbackSrc : props.src || props.fallbackSrc,
+    assetUrl(
+      fallback.value ? props.fallbackSrc : props.src || props.fallbackSrc,
+    ),
   );
   watch(
     () => [props.src, props.fallbackSrc],
@@ -14,7 +17,7 @@ export function useImageFallback(props) {
     },
   );
   function retryImage() {
-    if (props.fallbackSrc && imageSrc.value !== props.fallbackSrc)
+    if (props.fallbackSrc && imageSrc.value !== assetUrl(props.fallbackSrc))
       fallback.value = true;
     else failed.value = true;
   }

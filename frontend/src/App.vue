@@ -1,6 +1,7 @@
 <script setup>
 import { translate as tr } from "./i18n";
 import LanguageSwitcher from "./components/LanguageSwitcher.vue";
+import { assetUrl } from "./services/assetUrl";
 import { onMounted } from "vue";
 import { useRoute } from "vue-router";
 import { storeToRefs } from "pinia";
@@ -40,7 +41,7 @@ onMounted(() => store.initialize(route.name === "home"));
             class="flex items-center gap-1.5 text-logo"
           >
             <img
-              src="/images/ai-logo.png"
+              :src="assetUrl('/images/ai-logo.png')"
               :alt="tr('TripSeek 智慧助手')"
               class="w-12 h-12 object-contain"
             />

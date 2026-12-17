@@ -2,6 +2,7 @@
 import { translate as tr } from "../i18n";
 import { storeToRefs } from "pinia";
 import { useTravelStore } from "../stores/travel";
+import { assetUrl } from "../services/assetUrl";
 defineProps({ expanded: { type: Boolean, default: false } });
 
 const travel = useTravelStore();
@@ -49,7 +50,7 @@ function parts(message) {
     >
       <h2 class="flex items-center gap-2 font-black text-logo">
         <img
-          src="/images/ai-logo.png"
+          :src="assetUrl('/images/ai-logo.png')"
           :alt="tr('TripSeek 智慧助手')"
           class="w-12 h-12 object-contain"
         />
@@ -147,7 +148,7 @@ function parts(message) {
         class="flex items-center gap-2 rounded-xl bg-soft p-4 text-sm text-logo"
       >
         <img
-          src="/images/ai-logo.png"
+          :src="assetUrl('/images/ai-logo.png')"
           alt=""
           class="h-7 w-7 animate-pulse object-contain"
         />

@@ -4,6 +4,7 @@ import { computed, watch } from "vue";
 import { useRoute } from "vue-router";
 import LocalizedDateInput from "../components/LocalizedDateInput.vue";
 import { useGuidesStore } from "../stores/guides";
+import { assetUrl } from "../services/assetUrl";
 import catalog from "../../../shared/explore.json";
 const ai = useGuidesStore();
 const route = useRoute();
@@ -44,7 +45,11 @@ const countryInput = computed({
 <template>
   <main class="mx-auto max-w-6xl px-5 py-12">
     <div class="mb-6 flex items-center gap-4">
-      <img src="/images/cat2.png" alt="cat" class="w-18 h-18 object-contain" />
+      <img
+        :src="assetUrl('/images/cat2.png')"
+        alt="cat"
+        class="w-18 h-18 object-contain"
+      />
       <div>
         <p class="text-sm font-bold tracking-widest text-brand">
           {{ tr("旅行筆記") }}
