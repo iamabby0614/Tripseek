@@ -16,7 +16,7 @@ from flights import FlightSearch, FlightError
 from gemini import GeminiAssistant, GeminiError, AssistantQuotaError, validate_history
 from destination_catalog import recommended_catalog
 from annual_catalog import AnnualCatalog
-from daily_usage import DailyUsage
+from daily_usage import DailyUsage, RedisDailyUsage, UsageUnavailable
 
 db = SQLAlchemy()
 ROOT = Path(__file__).resolve().parent
@@ -85,6 +85,9 @@ def create_app(test_config=None):
         AI_DAILY_LIMIT=None if test_config else int(os.getenv('AI_DAILY_LIMIT', '20')),
         AI_USAGE_PATH=os.getenv('AI_USAGE_PATH') or str(ROOT / 'instance' / 'ai-usage.sqlite3'),
         FRONTEND_ORIGINS=os.getenv('FRONTEND_ORIGINS', ''),
+        AI_USAGE_BACKEND=os.getenv('AI_USAGE_BACKEND', 'sqlite'),
+        UPSTASH_REDIS_REST_URL=os.getenv('UPSTASH_REDIS_REST_URL', ''),
+        UPSTASH_REDIS_REST_TOKEN=os.getenv('UPSTASH_REDIS_REST_TOKEN', ''),
     )
     if test_config:
         app.config.update(test_config)
@@ -100,7 +103,15 @@ def create_app(test_config=None):
     from travel_web import TravelWeb
     assistant.web_search = TravelWeb(flights.fetch)
     app.extensions['assistant'] = assistant
-    usage = DailyUsage(app.config['AI_USAGE_PATH'], app.config['AI_DAILY_LIMIT']) if app.config['AI_DAILY_LIMIT'] is not None else None
+    usage = None
+    if app.config['AI_DAILY_LIMIT'] is not None:
+        if app.config['AI_USAGE_BACKEND'] == 'redis':
+            usage = RedisDailyUsage(app.config['UPSTASH_REDIS_REST_URL'],
+                                    app.config['UPSTASH_REDIS_REST_TOKEN'], app.config['AI_DAILY_LIMIT'])
+        elif app.config['AI_USAGE_BACKEND'] == 'sqlite':
+            usage = DailyUsage(app.config['AI_USAGE_PATH'], app.config['AI_DAILY_LIMIT'])
+        else:
+            raise ValueError('Unsupported AI_USAGE_BACKEND')
 
     @app.after_request
     def frontend_cors(response):
@@ -114,8 +125,11 @@ def create_app(test_config=None):
         return response
 
     def reserve_ai_request():
-        if usage and not usage.reserve():
-            raise AssistantQuotaError(60)
+        try:
+            if usage and not usage.reserve():
+                raise AssistantQuotaError(60)
+        except UsageUnavailable:
+            raise GeminiError('智慧助手暫時無法回覆，請稍後重試。') from None
 
     def current_bundle():
         return getattr(g, 'catalog_bundle', annual_catalog.snapshot())
@@ -128,6 +142,8 @@ def create_app(test_config=None):
 
     @app.before_request
     def catalog_snapshot():
+        if request.path == '/api/live':
+            return
         g.catalog_bundle = annual_catalog.snapshot()
         flights.catalog = current_popular()
         annual_catalog.maybe_refresh()
@@ -187,6 +203,10 @@ def create_app(test_config=None):
         """Create missing tables without changing existing data."""
         db.create_all()
         click.echo("TripSeek database tables are ready.")
+
+    @app.get('/api/live')
+    def live():
+        return jsonify(status='ok')
 
     @app.get("/api/health")
     def health():

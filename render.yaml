@@ -1,0 +1,26 @@
+# Free web service. Store quota counts outside Render's ephemeral filesystem.
+services:
+  - type: web
+    name: tripseek-api
+    runtime: python
+    plan: free
+    buildCommand: pip install -r backend/requirements-cloud.txt
+    startCommand: gunicorn --chdir backend 'app:create_app()' --bind 0.0.0.0:$PORT --workers 1 --threads 4 --timeout 180
+    healthCheckPath: /api/live
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
+      - key: OPENROUTER_MODEL
+        value: openrouter/free
+      - key: OPENROUTER_API_KEY
+        sync: false
+      - key: AI_DAILY_LIMIT
+        value: "20"
+      - key: AI_USAGE_BACKEND
+        value: redis
+      - key: UPSTASH_REDIS_REST_URL
+        sync: false
+      - key: UPSTASH_REDIS_REST_TOKEN
+        sync: false
+      - key: FRONTEND_ORIGINS
+        value: https://iamabby0614.github.io

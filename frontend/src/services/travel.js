@@ -3,6 +3,7 @@ import { apiUrl } from "./apiUrl";
 import {
   demoSearch,
   demoAnswer,
+  demoOnly,
   useDemoNow,
   fallbackAllowed,
   pauseUnavailableService,
@@ -171,9 +172,18 @@ export async function getBudgetProgress(searchId, budget, { signal } = {}) {
   return result;
 }
 export { getFavorites, addFavorite, removeFavorite } from "./favorites";
+let assistantFallbackReason = 'unavailable';
+function assistantExample(question, reason) {
+  const locale = i18n.global.locale.value;
+  const messages = locale === 'en'
+    ? {demo:'This site is running in demo mode; no LLM request was made.', quota:'The AI quota or daily allowance has been reached.', unavailable:'The AI backend could not be reached or could not complete the response. Please try again later.'}
+    : {demo:'此網站目前為純展示模式，這次沒有呼叫 LLM。', quota:'AI 額度或每日體驗次數已達上限。', unavailable:'AI 後端未連線或暫時無法完成回覆，請稍後再試。'};
+  const result = demoAnswer(question, locale);
+  return {...result, fallback_reason:reason, answer:`${messages[reason]}\n\n${result.answer}`};
+}
 export async function askAssistant(question, searchId, history = [], onDelta) {
   if (useDemoNow("assistant"))
-    return demoAnswer(question, i18n.global.locale.value);
+    return assistantExample(question, demoOnly() ? 'demo' : assistantFallbackReason);
   const body = JSON.stringify({
     question,
     search_id: searchId,
@@ -188,8 +198,9 @@ export async function askAssistant(question, searchId, history = [], onDelta) {
     });
   } catch (error) {
     if (!fallbackAllowed(error)) throw error;
+    assistantFallbackReason = [402,429].includes(error.status) || /額度|使用上限/.test(error.message) ? 'quota' : 'unavailable';
     pauseUnavailableService("assistant");
-    return demoAnswer(question, i18n.global.locale.value);
+    return assistantExample(question, assistantFallbackReason);
   }
 }
 async function streamAssistant(body, onDelta) {
