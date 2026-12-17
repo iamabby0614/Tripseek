@@ -38,9 +38,6 @@ onUnmounted(() => clearInterval(catalogTimer));
       <h1 class="text-3xl font-black tracking-wide text-white sm:text-4xl">
         {{ tr("知道預算，還沒決定去哪裡？") }}
       </h1>
-      <p class="mt-4 max-w-2xl text-sm leading-7 text-white">
-        {{ tr("輸入來回機票預算，探索符合票價條件的目的地與景點。") }}
-      </p>
       <form
         @submit.prevent="travel.search()"
         class="mt-7 grid items-end gap-4 rounded-2xl bg-white p-5 shadow-lg sm:grid-cols-2 xl:grid-cols-[1fr_1fr_1fr_1fr_1fr_auto]"
@@ -72,21 +69,23 @@ onUnmounted(() => clearInterval(catalogTimer));
           </select></label
         >
         <label class="text-xs text-muted"
-          >{{ tr("出發日期")
-          }}<LocalizedDateInput
+          >{{ tr("出發日期") }}
+          <LocalizedDateInput
             v-model="form.start"
             :min="travel.today"
             required
             class="block w-full rounded-lg border border-gray-300 p-3 text-sm text-ink"
-        /></label>
+          />
+        </label>
         <label class="text-xs text-muted"
-          >{{ tr("回程日期")
-          }}<LocalizedDateInput
+          >{{ tr("回程日期") }}
+          <LocalizedDateInput
             v-model="form.end"
             :min="form.start || travel.today"
             required
             class="block w-full rounded-lg border border-gray-300 p-3 text-sm text-ink"
-        /></label>
+          />
+        </label>
         <label class="text-xs text-muted"
           >{{ tr("每人來回機票預算（NT$）")
           }}<input
@@ -129,14 +128,15 @@ onUnmounted(() => clearInterval(catalogTimer));
           class="grid gap-4 sm:grid-cols-2 xl:grid-cols-4"
           :aria-busy="searching"
         >
-          <template v-if="searching"
-            ><DestinationCardSkeleton v-for="n in 4" :key="n" /></template
-          ><template v-else
-            ><DestinationCard
+          <template v-if="searching">
+            <DestinationCardSkeleton v-for="n in 4" :key="n" /> </template
+          ><template v-else>
+            <DestinationCard
               v-for="trip in visibleDestinations"
               :key="trip.id"
               :trip="trip"
-          /></template>
+            />
+          </template>
         </div>
         <p
           v-if="

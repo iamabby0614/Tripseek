@@ -37,6 +37,41 @@ async function render(component, pinia = createPinia()) {
 }
 
 describe("Chinese and English", () => {
+  it("does not restore retired total-budget summaries or produce NaN with airfare-only counts", async () => {
+    const pinia = createPinia(),
+      store = useTravelStore(pinia);
+    const result = demoSearch({ ...store.form, country: "", budget: 100000 });
+    store.destinations = result.destinations;
+    store.searchMeta = {
+      ...result,
+      notice: "",
+      counts: {
+        fits: 8,
+        over_budget: 2,
+        no_flight: 0,
+        pending_flight: 0,
+        unavailable: 0,
+      },
+    };
+    const html = await render(HomePage, pinia);
+    expect(html).toContain("適合你預算的國家");
+    expect(html).toContain("每人來回機票預算（NT$）");
+    for (const text of [
+      "NaN",
+      "已確認符合預算的目的地",
+      "超出預算",
+      "尚待確認",
+      "未查到可用航班",
+      "暫時查詢失敗",
+      "按下搜尋後",
+      "每人整趟預算",
+      "旅行主題",
+      "搜尋中…",
+    ])
+      expect(html).not.toContain(text);
+    expect(html).toContain("◀");
+    expect(html).toContain("▶");
+  });
   it("clearly labels demo prices and does not present them as real provider quotes", async () => {
     const pinia = createPinia(),
       store = useTravelStore(pinia);
