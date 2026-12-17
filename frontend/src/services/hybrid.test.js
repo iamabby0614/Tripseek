@@ -6,7 +6,7 @@ afterEach(() => {
   vi.unstubAllEnvs();
   vi.unstubAllGlobals();
 });
-it("uses example flights but sends assistant questions to the configured real backend", async () => {
+it("uses initial-page examples without spending AI calls but sends assistant questions to the backend", async () => {
   vi.stubEnv("MODE", "hybrid");
   vi.stubEnv("VITE_API_BASE_URL", "https://backend.example");
   const fetch = vi
@@ -23,7 +23,7 @@ it("uses example flights but sends assistant questions to the configured real ba
     country: "日本",
     days: 5,
     budget: 20000,
-  });
+  }, { recommend: false });
   expect(flights.demo).toBe(true);
   expect(fetch).not.toHaveBeenCalled();
   const response = await askAssistant("推薦大阪景點");

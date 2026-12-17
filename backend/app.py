@@ -82,7 +82,7 @@ def create_app(test_config=None):
         SERPAPI_RELOAD_ENV=not bool(test_config),
         OPENROUTER_API_KEY=os.getenv("OPENROUTER_API_KEY", "").strip(),
         OPENROUTER_MODEL=os.getenv("OPENROUTER_MODEL", "openrouter/free").strip(),
-        AI_DAILY_LIMIT=None if test_config else int(os.getenv('AI_DAILY_LIMIT', '20')),
+        AI_DAILY_LIMIT=None if test_config else int(os.getenv('AI_DAILY_LIMIT', '50')),
         AI_USAGE_PATH=os.getenv('AI_USAGE_PATH') or str(ROOT / 'instance' / 'ai-usage.sqlite3'),
         FRONTEND_ORIGINS=os.getenv('FRONTEND_ORIGINS', ''),
         AI_USAGE_BACKEND=os.getenv('AI_USAGE_BACKEND', 'sqlite'),
@@ -117,7 +117,7 @@ def create_app(test_config=None):
     def frontend_cors(response):
         allowed = {value.strip() for value in app.config['FRONTEND_ORIGINS'].split(',') if value.strip()}
         origin = request.headers.get('Origin')
-        if origin in allowed and request.path in ('/api/chat', '/api/guides'):
+        if origin in allowed and request.path in ('/api/chat', '/api/guides', '/api/recommendations/ai'):
             response.headers['Access-Control-Allow-Origin'] = origin
             response.headers['Access-Control-Allow-Headers'] = 'Content-Type'
             response.headers['Access-Control-Allow-Methods'] = 'POST, OPTIONS'
@@ -212,6 +212,28 @@ def create_app(test_config=None):
     def health():
         db.session.execute(select(LiveFavorite.destination_id).limit(1))
         return jsonify(status="ok", storage=db.engine.dialect.name, demo=app.config['FLIGHT_PROVIDER'] == 'demo')
+
+    from response_cache import ResponseCache
+    from ai_recommendations import eligible_destinations, recommend
+    recommendation_cache = ResponseCache(ttl=300, capacity=30)
+
+    @app.post('/api/recommendations/ai')
+    def ai_recommendations():
+        payload = json_body()
+        validate_search(payload)
+        start, end = date.fromisoformat(payload['start']), date.fromisoformat(payload['end'])
+        if start < date.today() or not 2 <= (end-start).days+1 <= 60:
+            raise ValueError('請選擇今天以後的日期，旅行天數須為 2 至 60 天。')
+        form = {k:payload.get(k,'') for k in ('origin','start','end','budget','country','locale')}
+        candidates = eligible_destinations(current_popular(), payload)
+        if not candidates:
+            return jsonify(recommendations=[], recommendation_source='display', airfare_source='demo-catalog')
+        key = json.dumps([form, [d['id'] for d in candidates]], sort_keys=True, ensure_ascii=False)
+        def generate():
+            reserve_ai_request()
+            return recommend(assistant, candidates, form)
+        return jsonify(recommendations=recommendation_cache.get(key,generate),
+                       recommendation_source='openrouter', airfare_source='demo-catalog')
 
     @app.post('/api/recommendations/search')
     def recommend_by_airfare():

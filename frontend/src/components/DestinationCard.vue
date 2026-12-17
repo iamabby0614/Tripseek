@@ -51,6 +51,7 @@ const tags = computed(() =>
           >{{ tag }}</span
         >
       </div>
+      <p v-if="trip.recommendation_reason" class="mt-3 rounded-xl bg-soft p-3 text-xs leading-6 text-brand">{{ trip.recommendation_reason }}</p>
       <p class="mt-4 text-xs font-bold">{{ tr("景點靈感") }}</p>
       <ul class="mt-2 space-y-1 text-xs leading-6 text-muted">
         <li v-for="place in highlights.slice(0, 3)" :key="place">
