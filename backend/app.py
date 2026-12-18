@@ -117,10 +117,11 @@ def create_app(test_config=None):
     def frontend_cors(response):
         allowed = {value.strip() for value in app.config['FRONTEND_ORIGINS'].split(',') if value.strip()}
         origin = request.headers.get('Origin')
-        if origin in allowed and request.path in ('/api/chat', '/api/guides'):
+        public_api = request.path in ('/api/chat', '/api/guides', '/api/catalog', '/api/recommendations/search') or request.path.startswith('/api/recommendations/progress/')
+        if origin in allowed and public_api:
             response.headers['Access-Control-Allow-Origin'] = origin
             response.headers['Access-Control-Allow-Headers'] = 'Content-Type'
-            response.headers['Access-Control-Allow-Methods'] = 'POST, OPTIONS'
+            response.headers['Access-Control-Allow-Methods'] = 'GET, POST, OPTIONS'
             response.vary.add('Origin')
         return response
 

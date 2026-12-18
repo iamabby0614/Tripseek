@@ -1,3 +1,4 @@
+import { apiUrl } from "./apiUrl";
 import { reactive } from "vue";
 import { registerTranslations } from "../i18n";
 import catalog from "../../../shared/explore.json";
@@ -128,7 +129,7 @@ export function refreshCatalog() {
     const controller = new AbortController(),
       timer = setTimeout(() => controller.abort(), 7000);
     try {
-      const response = await fetch("/api/catalog", {
+      const response = await fetch(apiUrl("/catalog"), {
         signal: controller.signal,
       });
       if (!response.ok) throw Error("Catalog unavailable");

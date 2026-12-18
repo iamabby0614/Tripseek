@@ -55,14 +55,22 @@ async function request(path, { timeoutMs = 210000, signal, ...options } = {}) {
 const budgetSearchCache = new Map(),
   pendingBudgetSearches = new Map();
 const searchForms = new Map();
+function flightExample(form, quota = false) {
+  const result = demoSearch(form);
+  const en = i18n.global.locale.value === 'en';
+  return {...result, notice: en
+    ? (quota ? 'Quota exhausted. These are demonstration data.' : 'Live flight data unavailable. These are demonstration data.')
+    : (quota ? '額度不足，此為展示資料。' : '暫時無法查詢航班，此為展示資料。')};
+}
 function budgetFallback(result, form) {
   if (
     result?.search_status === "failed" &&
     (result.fallback_reason === "quota" || /額度/.test(result.notice || ""))
   ) {
     pauseUnavailableService("flights");
-    return demoSearch(form);
+    return flightExample(form, true);
   }
+  if (result?.search_status === "failed") return flightExample(form);
   return result;
 }
 function validAirfareRecommendations(result, budget) {
@@ -115,7 +123,7 @@ export async function searchBudgetTrips(form, { signal } = {}) {
     } catch (error) {
       if (signal?.aborted || !fallbackAllowed(error)) throw error;
       pauseUnavailableService("flights");
-      return demoSearch(payload);
+      return flightExample(payload, [402,429].includes(error.status));
     }
     const fallback = budgetFallback(result, payload);
     if (fallback !== result) return fallback;
@@ -161,7 +169,7 @@ export async function getBudgetProgress(searchId, budget, { signal } = {}) {
   } catch (error) {
     if (signal?.aborted || !form || !fallbackAllowed(error)) throw error;
     pauseUnavailableService("flights");
-    return demoSearch({ ...form, budget });
+    return flightExample({ ...form, budget }, [402,429].includes(error.status));
   }
   if (form) {
     const fallback = budgetFallback(result, { ...form, budget });

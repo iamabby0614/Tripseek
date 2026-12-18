@@ -11,7 +11,7 @@ const cooldowns = {};
 export const demoOnly = () =>
   import.meta.env.MODE === "demo" || import.meta.env.VITE_DATA_MODE === "demo";
 export const useDemoNow = (kind) =>
-  (import.meta.env.MODE === "hybrid" ? kind === "flights" : demoOnly()) ||
+  demoOnly() ||
   Date.now() < (cooldowns[kind] || 0);
 export function fallbackAllowed(error) {
   return !!(

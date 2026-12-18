@@ -6,31 +6,22 @@ afterEach(() => {
   vi.unstubAllEnvs();
   vi.unstubAllGlobals();
 });
-it("uses display-only budget searches without any API calls while keeping the assistant live", async () => {
-  vi.stubEnv("MODE", "hybrid");
-  vi.stubEnv("VITE_API_BASE_URL", "https://backend.example");
-  const fetch = vi
-    .fn()
-    .mockResolvedValue({
-      ok: true,
-      json: async () => ({ answer: "Model response", demo: false }),
-    });
-  vi.stubGlobal("fetch", fetch);
-  expect(useDemoNow("flights")).toBe(true);
-  expect(useDemoNow("assistant")).toBe(false);
-  const flights = await searchBudgetTrips({
-    origin: "台北 (TPE)",
-    country: "日本",
-    days: 5,
-    budget: 20000,
-  });
-  expect(flights.demo).toBe(true);
-  await searchBudgetTrips({origin:'台北 (TPE)',country:'',days:5,budget:5000});
-  await searchBudgetTrips({origin:'台北 (TPE)',country:'日本',days:5,budget:50000});
-  expect(fetch).not.toHaveBeenCalled();
-  const response = await askAssistant("推薦大阪景點");
-  expect(response.demo).toBe(false);
-  expect(fetch.mock.calls[0][0]).toBe("https://backend.example/api/chat");
+it("prefers live flight prices and real assistant replies in hybrid mode", async () => {
+  vi.stubEnv('MODE','hybrid');
+  vi.stubEnv('VITE_API_BASE_URL','https://backend.example');
+  const fetch=vi.fn()
+    .mockResolvedValueOnce({ok:true,json:async()=>({budget_type:'airfare',demo:false,partial:false,pending_count:0,
+      search_status:'complete',destinations:[{id:1,status:'fits',currency:'TWD',price:12000}],comparisons:[]})})
+    .mockResolvedValueOnce({ok:true,json:async()=>({answer:'Model response',demo:false})});
+  vi.stubGlobal('fetch',fetch);
+  expect(useDemoNow('flights')).toBe(false);
+  expect(useDemoNow('assistant')).toBe(false);
+  const flights=await searchBudgetTrips({origin:'台北 (TPE)',country:'日本',start:'2099-12-01',end:'2099-12-06',days:6,budget:20000});
+  expect(flights.demo).toBe(false);
+  expect(flights.destinations[0].price).toBe(12000);
+  expect(fetch.mock.calls[0][0]).toBe('https://backend.example/api/recommendations/search');
+  expect((await askAssistant('推薦大阪景點')).demo).toBe(false);
+  expect(fetch.mock.calls[1][0]).toBe('https://backend.example/api/chat');
 });
 it("switches to labeled examples when the backend daily allowance is exhausted", async () => {
   vi.stubEnv("MODE", "hybrid");
