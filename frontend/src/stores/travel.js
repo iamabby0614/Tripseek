@@ -97,10 +97,9 @@ export const useTravelStore = defineStore("travel", () => {
     const byId = new Map(editorial.destinations.map((d) => [d.id, d]));
     return {
       ...result,
-      destinations: result.recommendation_source === 'openrouter'
-        ? result.destinations.map((d) => ({ ...byId.get(d.id), ...d }))
-        : result.destinations.map((d) => ({ ...byId.get(d.id), ...d }))
-            .sort((a, b) => a.price - b.price || a.id - b.id),
+      destinations: result.destinations
+        .map((d) => ({ ...byId.get(d.id), ...d }))
+        .sort((a, b) => a.price - b.price || a.id - b.id),
     };
   }
   function failSearch(message) {
@@ -186,7 +185,7 @@ export const useTravelStore = defineStore("travel", () => {
       /* optional storage */
     }
   }
-  async function search({ recommend = true } = {}) {
+  async function search() {
     if (loading.value || chatting.value) return;
     stopRefresh();
     const version = ++searchSequence;
@@ -215,7 +214,7 @@ export const useTravelStore = defineStore("travel", () => {
       form.days = days;
       const snapshot = { ...form, budget, days };
       const editorial = recommendDestinations(snapshot);
-      const result = decorate(await searchBudgetTrips(snapshot, { recommend }), editorial);
+      const result = decorate(await searchBudgetTrips(snapshot), editorial);
       if (result.pending_count) {
         searchMeta.value = result;
         followProgress(snapshot, editorial, version);
@@ -390,7 +389,7 @@ export const useTravelStore = defineStore("travel", () => {
       await initializing;
     }
     // Apply each caller's search intent after the shared setup completes.
-    if (autoSearch && initialized && !hasSearched.value) await search({ recommend:false });
+    if (autoSearch && initialized && !hasSearched.value) await search();
   }
   let favoriteRetryTimer, favoriteExpiryTimer;
   function removeExpiredFavorites() {

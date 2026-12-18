@@ -6,7 +6,7 @@ afterEach(() => {
   vi.unstubAllEnvs();
   vi.unstubAllGlobals();
 });
-it("uses initial-page examples without spending AI calls but sends assistant questions to the backend", async () => {
+it("uses display-only budget searches without any API calls while keeping the assistant live", async () => {
   vi.stubEnv("MODE", "hybrid");
   vi.stubEnv("VITE_API_BASE_URL", "https://backend.example");
   const fetch = vi
@@ -23,8 +23,10 @@ it("uses initial-page examples without spending AI calls but sends assistant que
     country: "日本",
     days: 5,
     budget: 20000,
-  }, { recommend: false });
+  });
   expect(flights.demo).toBe(true);
+  await searchBudgetTrips({origin:'台北 (TPE)',country:'',days:5,budget:5000});
+  await searchBudgetTrips({origin:'台北 (TPE)',country:'日本',days:5,budget:50000});
   expect(fetch).not.toHaveBeenCalled();
   const response = await askAssistant("推薦大阪景點");
   expect(response.demo).toBe(false);

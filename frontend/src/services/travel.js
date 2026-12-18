@@ -82,45 +82,12 @@ function validAirfareRecommendations(result, budget) {
     )
   );
 }
-// Prices and catalog content stay local; the model supplies only IDs and reasons.
-const aiRecommendationCache = new Map();
-async function searchAiDestinations(payload, signal) {
-  const display = demoSearch(payload);
-  const en = payload.locale === 'en';
-  const fallback = (quota = false) => ({...display, recommendation_source:'display',
-    notice:en ? (quota ? 'AI allowance reached. Showing demo recommendations and sample airfares.' : 'AI unavailable. Showing demo recommendations and sample airfares.')
-      : (quota ? 'AI 額度不足，改用展示推薦；機票為展示價。' : 'AI 暫時無法連線，改用展示推薦；機票為展示價。')});
-  if (!display.destinations.length) return display;
-  const key = JSON.stringify(payload);
-  const cached = aiRecommendationCache.get(key);
-  if (cached && Date.now()-cached.at < 300000) return structuredClone(cached.result);
-  try {
-    const response = await request('/recommendations/ai', {method:'POST',body:JSON.stringify(payload),signal,timeoutMs:120000});
-    const allowed = new Map(display.destinations.map(d=>[d.id,d]));
-    if (response.recommendation_source !== 'openrouter' || !Array.isArray(response.recommendations) ||
-        !response.recommendations.length || response.recommendations.length > 12 ||
-        new Set(response.recommendations.map(r=>r.id)).size !== response.recommendations.length ||
-        response.recommendations.some(r=>!allowed.has(r.id)||typeof r.reason !== 'string'||!r.reason.trim()||r.reason.length>180))
-      throw Object.assign(Error('Invalid AI recommendation'),{unavailable:true});
-    const result = {...display, recommendation_source:'openrouter',
-      destinations:response.recommendations.map(r=>({...allowed.get(r.id),recommendation_reason:r.reason})),
-      notice:en ? 'AI recommendations · Airfares are display samples, not live quotes.' : 'AI 推薦・機票為展示價，非即時報價。'};
-    if (aiRecommendationCache.size >= 30) aiRecommendationCache.delete(aiRecommendationCache.keys().next().value);
-    aiRecommendationCache.set(key,{at:Date.now(),result});
-    return structuredClone(result);
-  } catch (error) {
-    if (signal?.aborted || !fallbackAllowed(error)) throw error;
-    return fallback([402,429].includes(error.status));
-  }
-}
-export async function searchBudgetTrips(form, { signal, recommend = true } = {}) {
+export async function searchBudgetTrips(form, { signal } = {}) {
   const payload = {
     ...form,
     budget_type: "airfare",
     locale: i18n.global.locale.value,
   };
-  if (import.meta.env.MODE === "hybrid" && !demoOnly())
-    return recommend ? searchAiDestinations(payload, signal) : demoSearch(payload);
   if (useDemoNow("flights")) return demoSearch(payload);
   const key = JSON.stringify([
     payload.origin,
